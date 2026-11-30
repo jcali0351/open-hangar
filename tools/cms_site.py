@@ -27,7 +27,7 @@ def wiki_html(lead, url, title):
             + f'<p><small>From the Wikipedia article <a href="{esc(url)}">{esc(title)}</a>, licensed {WP_LIC}. Read the full article for its sources.</small></p>')
 
 # ----------------------------------------------------------------------------------------- content types
-CATS = ["Airliners", "Business and utility", "General aviation", "Military jets", "Military transport and support", "Helicopters", "Historic and warbirds"]
+CATS = ["Airliners", "Business and utility", "General aviation", "Military jets", "Military transport and support", "Helicopters", "Historic and warbirds", "Experimental and unmanned"]
 T_FIELDS = ([{"name": "picture", "label": "Photograph", "type": "media"}] + [{"name": f"picture_{i}", "label": f"Photograph {i}", "type": "media", "show": False} for i in range(2, 6)] + [
     {"name": "category", "label": "Category", "type": "select", "options": CATS, "filter": True, "show": False},
     {"name": "use", "label": "Civil or military", "type": "select", "options": ["Civil", "Military"], "show": False},
@@ -193,16 +193,20 @@ def timeline_html():
 
 ICAO_LINES = "\n".join(f'{t["icao"]} = aircraft-{t["slug"]}' for t in TYPES if t["icao"])
 n_types, n_photos, n_pic_types = len(TYPES), len(PHOTOS), sum(1 for t in TYPES if t["photos"])
+_ff = sorted((t for t in TYPES if t["first_flight_iso"]), key=lambda t: t["first_flight_iso"])
+FIRST, LAST = _ff[0], _ff[-1]
+N_CATS = len({t["category"] for t in TYPES})
+WORDS = {7: "seven", 8: "eight", 9: "nine"}
 
 DATA = {"content": CONTENT, "types": [type_entry(t) for t in TYPES], "photos": [photo_entry(p) for p in PHOTOS], "makers": [maker_entry(m) for m in MAKERS],
         "museums": [museum_entry(u) for u in MUSEUMS], "upload": upload, "compare": compare_html(), "timeline": timeline_html(), "icao": ICAO_LINES,
-        "hero": HERO[0], "counts": {"types": n_types, "photos": n_photos, "makers": len(MAKERS), "museums": len(MUSEUMS), "pic_types": n_pic_types}}
+        "hero": HERO[0], "counts": {"types": n_types, "photos": n_photos, "makers": len(MAKERS), "museums": len(MUSEUMS), "pic_types": n_pic_types, "cats": WORDS.get(N_CATS, str(N_CATS)), "y0": FIRST["year"], "y1": LAST["year"], "t0": FIRST["title"], "t1": LAST["title"], "span": (LAST["year"] - FIRST["year"]) // 10 * 10}}
 
 PAGES_JS = r"""
   const C = DATA.counts;
   order.push(await page("index", "Home", [
     nb("hero", { kicker: "A public gallery of aircraft images and specifications", heading: "Open Hangar",
-      text: "Look at the airplane, read the plate, compare the numbers, and reuse what the license allows. " + C.types + " aircraft types, from the Boeing-Stearman biplane to the F-35, each with a sourced spec sheet and " + C.photos + " openly licensed photographs, every one of them credited.",
+      text: "Look at the airplane, read the plate, compare the numbers, and reuse what the license allows. " + C.types + " aircraft types, from the " + C.t0 + " (" + C.y0 + ") to the " + C.t1 + " (" + C.y1 + "), each with a sourced spec sheet and " + C.photos + " openly licensed photographs, every one of them credited.",
       button_text: "Browse the gallery", button_link: "gallery", call_button: false, image: media[DATA.hero] || "", layout: "background" }),
     nb("gallery", { heading: "", source: "tag", tag: "hero-slide", layout: "grid", columns: "4", captions: true, lightbox: true, limit: 8 }),
     nb("text", { heading: "Look first, then read the plate", body: "<p>Open Hangar is a free, public visual repository of aircraft. Open the <a href=\"gallery.html\">gallery</a> and filter by subject or by how a photo may be reused. Open any of the " + C.types + " <a href=\"aircraft.html\">aircraft types</a> for a photo carousel beside a spec sheet: first flight, makers, engines, dimensions and the number built, every value with its source. Set two types <a href=\"compare.html\">side by side</a>, walk ninety years of first flights on the <a href=\"timeline.html\">timeline</a>, or watch the aircraft overhead right now on the <a href=\"air-traffic.html\">live air traffic map</a>.</p>" }),
@@ -221,7 +225,7 @@ PAGES_JS = r"""
     coll("photos", { heading: "All photographs", columns: "4", filters: true, search: true }),
   ], { seo_description: C.photos + " openly licensed aircraft photographs, each credited, filterable by subject and by reuse terms." }));
   order.push(await page("aircraft", "Aircraft types", [
-    nb("text", { heading: "Aircraft types", body: "<p>" + C.types + " types in seven categories, from 1934 to 2015 by first flight. Every type page puts a photo carousel beside its spec sheet, and every value on the sheet comes from Wikidata with a link to the item; where no source gives a value, the field says so. " + C.pic_types + " of the types already have photographs.</p>" }),
+    nb("text", { heading: "Aircraft types", body: "<p>" + C.types + " types in " + C.cats + " categories, from " + C.y0 + " to " + C.y1 + " by first flight. Every type page puts a photo carousel beside its spec sheet, and every value on the sheet comes from Wikidata with a link to the item; where no source gives a value, the field says so. " + C.pic_types + " of the types already have photographs.</p>" }),
     coll("types", { heading: "All types", filters: true, search: true }),
   ], { seo_description: C.types + " aircraft types with photographs and sourced spec sheets: airliners, business jets, general aviation, military jets, transports, helicopters and warbirds." }));
   order.push(await page("compare", "Compare", [
@@ -229,9 +233,9 @@ PAGES_JS = r"""
     nb("html", { html: DATA.compare }),
   ], { seo_description: "Compare two aircraft types side by side: first flight, engines, dimensions, weights, range and the number built, every value sourced." }));
   order.push(await page("timeline", "Timeline", [
-    nb("text", { heading: "First flights", body: "<p>Ninety years of aviation by the day each type first flew, from the Boeing-Stearman Model 75 in 1934 to the KC-46 Pegasus in 2015. Filter by category, and open any type for its photographs and spec sheet. Dates come from Wikidata.</p>" }),
+    nb("text", { heading: "First flights", body: "<p>More than " + C.span + " years of aviation by the day each type first flew, from the " + C.t0 + " in " + C.y0 + " to the " + C.t1 + " in " + C.y1 + ". Filter by category, and open any type for its photographs and spec sheet. Dates come from Wikidata.</p>" }),
     nb("html", { html: DATA.timeline }),
-  ], { seo_description: "A timeline of first flights, 1934 to 2015, for every aircraft type in Open Hangar." }));
+  ], { seo_description: "A timeline of first flights, " + C.y0 + " to " + C.y1 + ", for every aircraft type in Open Hangar." }));
   order.push(await page("manufacturers", "Manufacturers", [
     nb("text", { heading: "Manufacturers", body: "<p>The companies and design bureaus behind the types in the hangar, with where and when they were founded and the types they built. Many changed names or merged; each record follows Wikidata.</p>" }),
     coll("makers", { heading: "All manufacturers", search: true, filters: false, sort: "title" }),

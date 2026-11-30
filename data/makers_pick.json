@@ -402,5 +402,1490 @@
    "id": "Q1554299",
    "label": "Gulfstream Aerospace"
   }
+ ],
+ "Boeing 737": [
+  {
+   "id": "Q8793",
+   "label": "Boeing Commercial Airplanes"
+  }
+ ],
+ "Mikoyan MiG-29": [
+  {
+   "id": "Q188508",
+   "label": "Russian Aircraft Corporation MiG"
+  }
+ ],
+ "Boeing 707": [
+  {
+   "id": "Q8793",
+   "label": "Boeing Commercial Airplanes"
+  }
+ ],
+ "Mikoyan-Gurevich MiG-21": [
+  {
+   "id": "Q560441",
+   "label": "Chengdu Aircraft Industry Group"
+  }
+ ],
+ "Antonov An-225 Mriya": [
+  {
+   "id": "Q722976",
+   "label": "Antonov Serial Production Plant"
+  }
+ ],
+ "Boeing 727": [
+  {
+   "id": "Q8793",
+   "label": "Boeing Commercial Airplanes"
+  }
+ ],
+ "Tupolev Tu-154": [
+  {
+   "id": "Q194009",
+   "label": "Tupolev"
+  }
+ ],
+ "Sukhoi Su-30": [
+  {
+   "id": "Q193007",
+   "label": "Sukhoi"
+  }
+ ],
+ "Boeing 767": [
+  {
+   "id": "Q8793",
+   "label": "Boeing Commercial Airplanes"
+  }
+ ],
+ "Mil Mi-24": [
+  {
+   "id": "Q898825",
+   "label": "Mil Moscow Helicopter Plant"
+  }
+ ],
+ "Dassault Mirage 2000": [
+  {
+   "id": "Q460487",
+   "label": "Dassault Aviation"
+  }
+ ],
+ "Tupolev Tu-144": [
+  {
+   "id": "Q392451",
+   "label": "Voronezh Aircraft Production Association"
+  }
+ ],
+ "Airbus A340": [
+  {
+   "id": "Q67",
+   "label": "Airbus Commercial Aircraft"
+  }
+ ],
+ "Grumman F-14 Tomcat": [
+  {
+   "id": "Q463261",
+   "label": "Grumman"
+  }
+ ],
+ "Lockheed F-117 Nighthawk": [
+  {
+   "id": "Q11083177",
+   "label": "Skunk Works"
+  }
+ ],
+ "Tupolev Tu-95": [
+  {
+   "id": "Q4449551",
+   "label": "Taganrog aviation"
+  }
+ ],
+ "Saab JAS 39 Gripen": [
+  {
+   "id": "Q219501",
+   "label": "Saab Group"
+  }
+ ],
+ "Airbus A300": [
+  {
+   "id": "Q67",
+   "label": "Airbus Commercial Aircraft"
+  }
+ ],
+ "McDonnell Douglas F-4 Phantom II": [
+  {
+   "id": "Q750141",
+   "label": "McDonnell Aircraft Corporation"
+  }
+ ],
+ "Sukhoi Su-35": [
+  {
+   "id": "Q193007",
+   "label": "Sukhoi"
+  }
+ ],
+ "Mikoyan-Gurevich MiG-15": [
+  {
+   "id": "Q420843",
+   "label": "Komsomolsk-on-Amur Aircraft Production Association"
+  }
+ ],
+ "Sukhoi Su-24": [
+  {
+   "id": "Q193007",
+   "label": "Sukhoi"
+  }
+ ],
+ "Messerschmitt Bf 109": [
+  {
+   "id": "Q154470",
+   "label": "Messerschmitt"
+  }
+ ],
+ "Mikoyan-Gurevich MiG-25": [
+  {
+   "id": "Q1572992",
+   "label": "Sokol"
+  }
+ ],
+ "Mikoyan MiG-31": [
+  {
+   "id": "Q188508",
+   "label": "Russian Aircraft Corporation MiG"
+  }
+ ],
+ "Tupolev Tu-160": [
+  {
+   "id": "Q1105851",
+   "label": "Kazan Aircraft Production Association"
+  }
+ ],
+ "Mikoyan-Gurevich MiG-23": [
+  {
+   "id": "Q188508",
+   "label": "Russian Aircraft Corporation MiG"
+  }
+ ],
+ "Sukhoi Su-57": [
+  {
+   "id": "Q420843",
+   "label": "Komsomolsk-on-Amur Aircraft Production Association"
+  }
+ ],
+ "Ilyushin Il-76": [
+  {
+   "id": "Q899438",
+   "label": "Tashkent Mechanical Plant"
+  }
+ ],
+ "Mil Mi-8": [
+  {
+   "id": "Q392438",
+   "label": "Ulan-Ude Aviation Plant"
+  }
+ ],
+ "Sukhoi Su-25": [
+  {
+   "id": "Q193007",
+   "label": "Sukhoi"
+  }
+ ],
+ "Antonov An-124 Ruslan": [
+  {
+   "id": "Q4055810",
+   "label": "Aviastar-SP"
+  }
+ ],
+ "Lockheed SR-71 Blackbird": [
+  {
+   "id": "Q11083177",
+   "label": "Skunk Works"
+  }
+ ],
+ "Mikoyan-Gurevich MiG-17": [
+  {
+   "id": "Q188508",
+   "label": "Russian Aircraft Corporation MiG"
+  }
+ ],
+ "Mitsubishi A6M Zero": [
+  {
+   "id": "Q648280",
+   "label": "Mitsubishi Heavy Industries"
+  }
+ ],
+ "North American F-86 Sabre": [
+  {
+   "id": "Q429877",
+   "label": "Canadair"
+  }
+ ],
+ "Airbus A310": [
+  {
+   "id": "Q67",
+   "label": "Airbus Commercial Aircraft"
+  }
+ ],
+ "Sukhoi Su-34": [
+  {
+   "id": "Q193007",
+   "label": "Sukhoi"
+  }
+ ],
+ "Antonov An-2": [
+  {
+   "id": "Q212268",
+   "label": "Antonov"
+  }
+ ],
+ "ATR 72": [
+  {
+   "id": "Q459083",
+   "label": "ATR"
+  }
+ ],
+ "Messerschmitt Me 262": [
+  {
+   "id": "Q154470",
+   "label": "Messerschmitt"
+  }
+ ],
+ "Junkers Ju 87": [
+  {
+   "id": "Q161168",
+   "label": "Junkers"
+  }
+ ],
+ "Ilyushin Il-2": [
+  {
+   "id": "Q221419",
+   "label": "Ilyushin"
+  }
+ ],
+ "Mikoyan-Gurevich MiG-19": [
+  {
+   "id": "Q188508",
+   "label": "Russian Aircraft Corporation MiG"
+  }
+ ],
+ "Junkers Ju 88": [
+  {
+   "id": "Q469704",
+   "label": "Siebel"
+  }
+ ],
+ "Airbus Beluga": [
+  {
+   "id": "Q67",
+   "label": "Airbus Commercial Aircraft"
+  }
+ ],
+ "Mikoyan MiG-35": [
+  {
+   "id": "Q188508",
+   "label": "Russian Aircraft Corporation MiG"
+  }
+ ],
+ "Tupolev Tu-134": [
+  {
+   "id": "Q194009",
+   "label": "Tupolev"
+  }
+ ],
+ "Airbus A400M Atlas": [
+  {
+   "id": "Q888608",
+   "label": "Airbus Military"
+  }
+ ],
+ "Heinkel He 111": [
+  {
+   "id": "Q155296",
+   "label": "Heinkel"
+  }
+ ],
+ "General Atomics MQ-9 Reaper": [
+  {
+   "id": "Q4549939",
+   "label": "General Atomics Aeronautical Systems"
+  }
+ ],
+ "Baykar Bayraktar TB2": [],
+ "Mikoyan-Gurevich MiG-3": [
+  {
+   "id": "Q136426",
+   "label": "Progress State Research and Production Rocket Space Center"
+  }
+ ],
+ "Curtiss P-40 Warhawk": [
+  {
+   "id": "Q1138291",
+   "label": "Curtiss-Wright"
+  }
+ ],
+ "De Havilland Mosquito": [
+  {
+   "id": "Q283666",
+   "label": "de Havilland Aircraft Company"
+  }
+ ],
+ "Mil Mi-28": [
+  {
+   "id": "Q898825",
+   "label": "Mil Moscow Helicopter Plant"
+  }
+ ],
+ "Lockheed C-5 Galaxy": [
+  {
+   "id": "Q7233",
+   "label": "Lockheed Corporation"
+  }
+ ],
+ "McDonnell Douglas DC-10": [
+  {
+   "id": "Q201815",
+   "label": "McDonnell Douglas"
+  }
+ ],
+ "ATR 42": [
+  {
+   "id": "Q459083",
+   "label": "ATR"
+  }
+ ],
+ "McDonnell Douglas F-15E Strike Eagle": [
+  {
+   "id": "Q795324",
+   "label": "Boeing Defense, Space & Security"
+  }
+ ],
+ "Bell–Boeing V-22 Osprey": [
+  {
+   "id": "Q66",
+   "label": "Boeing"
+  }
+ ],
+ "Panavia Tornado": [
+  {
+   "id": "Q571429",
+   "label": "Panavia Aircraft GmbH"
+  }
+ ],
+ "Eurocopter Tiger": [
+  {
+   "id": "Q155573",
+   "label": "Airbus Helicopters"
+  }
+ ],
+ "Mikoyan MiG-27": [
+  {
+   "id": "Q188508",
+   "label": "Russian Aircraft Corporation MiG"
+  }
+ ],
+ "Douglas DC-8": [
+  {
+   "id": "Q651778",
+   "label": "Douglas"
+  }
+ ],
+ "Antonov An-12": [
+  {
+   "id": "Q212268",
+   "label": "Antonov"
+  }
+ ],
+ "Mil Mi-26": [
+  {
+   "id": "Q898825",
+   "label": "Mil Moscow Helicopter Plant"
+  }
+ ],
+ "Lockheed F-104 Starfighter": [
+  {
+   "id": "Q7233",
+   "label": "Lockheed Corporation"
+  }
+ ],
+ "Antonov An-26": [
+  {
+   "id": "Q722976",
+   "label": "Antonov Serial Production Plant"
+  }
+ ],
+ "Ilyushin Il-62": [
+  {
+   "id": "Q1105851",
+   "label": "Kazan Aircraft Production Association"
+  }
+ ],
+ "General Atomics MQ-1 Predator": [
+  {
+   "id": "Q1501547",
+   "label": "General Atomics"
+  }
+ ],
+ "North American X-15": [
+  {
+   "id": "Q519560",
+   "label": "North American Aviation"
+  }
+ ],
+ "Grumman F6F Hellcat": [
+  {
+   "id": "Q463261",
+   "label": "Grumman"
+  }
+ ],
+ "Tupolev Tu-22M": [
+  {
+   "id": "Q194009",
+   "label": "Tupolev"
+  }
+ ],
+ "Consolidated B-24 Liberator": [
+  {
+   "id": "Q815695",
+   "label": "Bell Aircraft Corporation"
+  }
+ ],
+ "Messerschmitt Bf 110": [
+  {
+   "id": "Q154470",
+   "label": "Messerschmitt"
+  }
+ ],
+ "Focke-Wulf Fw 190": [
+  {
+   "id": "Q165994",
+   "label": "Focke-Wulf"
+  }
+ ],
+ "Tupolev Tu-16": [
+  {
+   "id": "Q194009",
+   "label": "Tupolev"
+  }
+ ],
+ "Sukhoi Su-33": [
+  {
+   "id": "Q193007",
+   "label": "Sukhoi"
+  }
+ ],
+ "Tupolev Tu-204": [
+  {
+   "id": "Q1105851",
+   "label": "Kazan Aircraft Production Association"
+  }
+ ],
+ "Antonov An-32": [
+  {
+   "id": "Q212268",
+   "label": "Antonov"
+  }
+ ],
+ "Junkers Ju 52": [
+  {
+   "id": "Q1713670",
+   "label": "Junkers Motorenbau und Junkers Flugzeugwerk"
+  }
+ ],
+ "Lockheed AC-130": [
+  {
+   "id": "Q7240",
+   "label": "Lockheed Martin"
+  }
+ ],
+ "Ilyushin Il-96": [
+  {
+   "id": "Q392451",
+   "label": "Voronezh Aircraft Production Association"
+  }
+ ],
+ "McDonnell Douglas MD-11": [
+  {
+   "id": "Q201815",
+   "label": "McDonnell Douglas"
+  }
+ ],
+ "Ilyushin Il-86": [
+  {
+   "id": "Q392451",
+   "label": "Voronezh Aircraft Production Association"
+  }
+ ],
+ "Sukhoi Su-17": [
+  {
+   "id": "Q420843",
+   "label": "Komsomolsk-on-Amur Aircraft Production Association"
+  }
+ ],
+ "Mikoyan-Gurevich MiG-1": [
+  {
+   "id": "Q188508",
+   "label": "Russian Aircraft Corporation MiG"
+  }
+ ],
+ "Chengdu J-20": [
+  {
+   "id": "Q560441",
+   "label": "Chengdu Aircraft Industry Group"
+  }
+ ],
+ "Northrop Grumman B-21 Raider": [
+  {
+   "id": "Q329953",
+   "label": "Northrop Grumman Corporation"
+  }
+ ],
+ "Mil Mi-17": [
+  {
+   "id": "Q1737487",
+   "label": "Kazan Helicopters"
+  }
+ ],
+ "Lockheed L-1011 TriStar": [
+  {
+   "id": "Q7233",
+   "label": "Lockheed Corporation"
+  }
+ ],
+ "Yakovlev Yak-40": [
+  {
+   "id": "Q4408460",
+   "label": "Saratov Aviation Plant"
+  }
+ ],
+ "Dassault Mirage III": [
+  {
+   "id": "Q460487",
+   "label": "Dassault Aviation"
+  }
+ ],
+ "Airbus A320neo family": [
+  {
+   "id": "Q67",
+   "label": "Airbus Commercial Aircraft"
+  }
+ ],
+ "Sukhoi Su-7": [
+  {
+   "id": "Q420843",
+   "label": "Komsomolsk-on-Amur Aircraft Production Association"
+  }
+ ],
+ "Antonov An-22": [
+  {
+   "id": "Q899438",
+   "label": "Tashkent Mechanical Plant"
+  }
+ ],
+ "Bell X-1": [
+  {
+   "id": "Q815695",
+   "label": "Bell Aircraft Corporation"
+  }
+ ],
+ "Mikoyan-Gurevich MiG-9": [],
+ "McDonnell Douglas MD-80": [
+  {
+   "id": "Q8793",
+   "label": "Boeing Commercial Airplanes"
+  }
+ ],
+ "Grumman F4F Wildcat": [
+  {
+   "id": "Q463261",
+   "label": "Grumman"
+  }
+ ],
+ "Antonov An-24": [
+  {
+   "id": "Q722976",
+   "label": "Antonov Serial Production Plant"
+  }
+ ],
+ "Boeing 737 MAX": [
+  {
+   "id": "Q66",
+   "label": "Boeing"
+  }
+ ],
+ "Dassault Mirage F1": [
+  {
+   "id": "Q460487",
+   "label": "Dassault Aviation"
+  }
+ ],
+ "Messerschmitt Me 163 Komet": [
+  {
+   "id": "Q154470",
+   "label": "Messerschmitt"
+  }
+ ],
+ "Lockheed P-3 Orion": [
+  {
+   "id": "Q776146",
+   "label": "Kawasaki Aerospace Systems Company"
+  }
+ ],
+ "McDonnell Douglas DC-9": [
+  {
+   "id": "Q651778",
+   "label": "Douglas"
+  }
+ ],
+ "Yakovlev Yak-9": [
+  {
+   "id": "Q4466787",
+   "label": "Tushino Machine-Building Plant"
+  }
+ ],
+ "De Havilland Comet": [
+  {
+   "id": "Q283666",
+   "label": "de Havilland Aircraft Company"
+  }
+ ],
+ "Northrop F-5": [
+  {
+   "id": "Q912979",
+   "label": "Northrop"
+  }
+ ],
+ "Sukhoi Su-15": [
+  {
+   "id": "Q193007",
+   "label": "Sukhoi"
+  }
+ ],
+ "Kamov Ka-50": [
+  {
+   "id": "Q241828",
+   "label": "Kamov"
+  }
+ ],
+ "General Dynamics F-111 Aardvark": [
+  {
+   "id": "Q502940",
+   "label": "General Dynamics"
+  }
+ ],
+ "HAL Tejas": [
+  {
+   "id": "Q357095",
+   "label": "Hindustan Aeronautics Limited"
+  }
+ ],
+ "Consolidated PBY Catalina": [
+  {
+   "id": "Q1032384",
+   "label": "Canadian Vickers"
+  }
+ ],
+ "Bell AH-1 Cobra": [
+  {
+   "id": "Q815723",
+   "label": "Bell Textron"
+  }
+ ],
+ "Bristol Blenheim": [
+  {
+   "id": "Q654907",
+   "label": "Bristol Aeroplane Company"
+  }
+ ],
+ "Tupolev Tu-22": [
+  {
+   "id": "Q194009",
+   "label": "Tupolev"
+  }
+ ],
+ "Fokker F27 Friendship": [
+  {
+   "id": "Q155896",
+   "label": "Fokker"
+  }
+ ],
+ "Yakovlev Yak-42": [
+  {
+   "id": "Q734775",
+   "label": "Smolensk Aviation Plant"
+  }
+ ],
+ "Douglas SBD Dauntless": [
+  {
+   "id": "Q651778",
+   "label": "Douglas"
+  }
+ ],
+ "Polikarpov I-16": [
+  {
+   "id": "Q314035",
+   "label": "Nikolai Polikarpov"
+  }
+ ],
+ "Boeing 747-8": [
+  {
+   "id": "Q8793",
+   "label": "Boeing Commercial Airplanes"
+  }
+ ],
+ "Douglas C-47 Skytrain": [
+  {
+   "id": "Q651778",
+   "label": "Douglas"
+  }
+ ],
+ "Grumman TBF Avenger": [
+  {
+   "id": "Q463261",
+   "label": "Grumman"
+  }
+ ],
+ "De Havilland Canada Dash 8": [
+  {
+   "id": "Q285246",
+   "label": "de Havilland Canada"
+  }
+ ],
+ "Douglas A-4 Skyhawk": [
+  {
+   "id": "Q651778",
+   "label": "Douglas"
+  }
+ ],
+ "Gloster Meteor": [
+  {
+   "id": "Q1532217",
+   "label": "Gloster Aircraft Company"
+  }
+ ],
+ "Mitsubishi F-2": [
+  {
+   "id": "Q183275",
+   "label": "Mitsubishi"
+  }
+ ],
+ "Yakovlev Yak-1": [
+  {
+   "id": "Q4408460",
+   "label": "Saratov Aviation Plant"
+  }
+ ],
+ "Beriev A-50": [
+  {
+   "id": "Q642622",
+   "label": "Beriev"
+  }
+ ],
+ "Dornier Do 17": [
+  {
+   "id": "Q165765",
+   "label": "Dornier"
+  }
+ ],
+ "SEPECAT Jaguar": [
+  {
+   "id": "Q176035",
+   "label": "Breguet Aviation"
+  }
+ ],
+ "Bell P-39 Airacobra": [
+  {
+   "id": "Q815695",
+   "label": "Bell Aircraft Corporation"
+  }
+ ],
+ "Ilyushin Il-14": [
+  {
+   "id": "Q884087",
+   "label": "EADS EFW"
+  }
+ ],
+ "Arado Ar 234 Blitz": [
+  {
+   "id": "Q624899",
+   "label": "Arado Flugzeugwerke"
+  }
+ ],
+ "Antonov An-148": [
+  {
+   "id": "Q392451",
+   "label": "Voronezh Aircraft Production Association"
+  }
+ ],
+ "Boeing P-8 Poseidon": [
+  {
+   "id": "Q795324",
+   "label": "Boeing Defense, Space & Security"
+  }
+ ],
+ "Chengdu J-10": [
+  {
+   "id": "Q560441",
+   "label": "Chengdu Aircraft Industry Group"
+  }
+ ],
+ "CAC/PAC JF-17 Thunder": [
+  {
+   "id": "Q560441",
+   "label": "Chengdu Aircraft Industry Group"
+  }
+ ],
+ "Sukhoi Su-9": [
+  {
+   "id": "Q193007",
+   "label": "Sukhoi"
+  }
+ ],
+ "Fokker F28 Fellowship": [
+  {
+   "id": "Q155896",
+   "label": "Fokker"
+  }
+ ],
+ "Boeing B-47 Stratojet": [
+  {
+   "id": "Q66",
+   "label": "Boeing"
+  }
+ ],
+ "Fokker 100": [
+  {
+   "id": "Q155896",
+   "label": "Fokker"
+  }
+ ],
+ "Saab 35 Draken": [
+  {
+   "id": "Q219501",
+   "label": "Saab Group"
+  }
+ ],
+ "Heinkel He 178": [
+  {
+   "id": "Q155296",
+   "label": "Heinkel"
+  }
+ ],
+ "Antonov An-30": [
+  {
+   "id": "Q212268",
+   "label": "Antonov"
+  }
+ ],
+ "Bell 206": [
+  {
+   "id": "Q815723",
+   "label": "Bell Textron"
+  }
+ ],
+ "Vickers Wellington": [
+  {
+   "id": "Q763052",
+   "label": "Vickers-Armstrongs"
+  }
+ ],
+ "Comac C919": [
+  {
+   "id": "Q1115363",
+   "label": "Comac"
+  }
+ ],
+ "Grumman A-6 Intruder": [
+  {
+   "id": "Q463261",
+   "label": "Grumman"
+  }
+ ],
+ "Kamov Ka-27": [
+  {
+   "id": "Q241828",
+   "label": "Kamov"
+  }
+ ],
+ "Sud Aviation Caravelle": [
+  {
+   "id": "Q1428793",
+   "label": "Sud-Aviation"
+  }
+ ],
+ "Yakovlev Yak-3": [
+  {
+   "id": "Q287734",
+   "label": "Tbilisi Aircraft Manufacturing"
+  }
+ ],
+ "Aichi D3A": [
+  {
+   "id": "Q94094",
+   "label": "Aichi"
+  }
+ ],
+ "Saab 37 Viggen": [
+  {
+   "id": "Q219501",
+   "label": "Saab Group"
+  }
+ ],
+ "Hawker Hunter": [
+  {
+   "id": "Q952062",
+   "label": "Hawker Siddeley"
+  }
+ ],
+ "Fairey Swordfish": [
+  {
+   "id": "Q1393142",
+   "label": "Fairey Aviation Company"
+  }
+ ],
+ "Convair B-36 Peacemaker": [
+  {
+   "id": "Q836947",
+   "label": "Convair"
+  }
+ ],
+ "Gloster Gladiator": [
+  {
+   "id": "Q1532217",
+   "label": "Gloster Aircraft Company"
+  }
+ ],
+ "Sikorsky SH-60 Seahawk": [
+  {
+   "id": "Q549189",
+   "label": "Sikorsky Aircraft Corporation"
+  }
+ ],
+ "Dassault Mirage IV": [
+  {
+   "id": "Q460487",
+   "label": "Dassault Aviation"
+  }
+ ],
+ "Sukhoi Su-37": [
+  {
+   "id": "Q193007",
+   "label": "Sukhoi"
+  }
+ ],
+ "KAI T-50 Golden Eagle": [
+  {
+   "id": "Q488470",
+   "label": "Korea Aerospace Industries"
+  }
+ ],
+ "Vought F-8 Crusader": [
+  {
+   "id": "Q644459",
+   "label": "Vought"
+  }
+ ],
+ "Aero L-39 Albatros": [
+  {
+   "id": "Q381202",
+   "label": "AERO Vodochody Aerospace"
+  }
+ ],
+ "Fokker Dr.I": [
+  {
+   "id": "Q155896",
+   "label": "Fokker"
+  }
+ ],
+ "Heinkel He 162 Volksjäger": [
+  {
+   "id": "Q155296",
+   "label": "Heinkel"
+  }
+ ],
+ "Let L-410 Turbolet": [
+  {
+   "id": "Q302544",
+   "label": "LET Aircraft Industries"
+  }
+ ],
+ "Northrop Grumman RQ-4 Global Hawk": [
+  {
+   "id": "Q4500864",
+   "label": "Rolls-Royce North America"
+  }
+ ],
+ "Grumman E-2 Hawkeye": [
+  {
+   "id": "Q463261",
+   "label": "Grumman"
+  }
+ ],
+ "Douglas A-1 Skyraider": [
+  {
+   "id": "Q651778",
+   "label": "Douglas"
+  }
+ ],
+ "Saab 340": [
+  {
+   "id": "Q219501",
+   "label": "Saab Group"
+  }
+ ],
+ "Aérospatiale Alouette III": [
+  {
+   "id": "Q650639",
+   "label": "Aérospatiale"
+  }
+ ],
+ "De Havilland Vampire": [
+  {
+   "id": "Q283666",
+   "label": "de Havilland Aircraft Company"
+  }
+ ],
+ "McDonnell Douglas AV-8B Harrier II": [
+  {
+   "id": "Q739416",
+   "label": "BAE Systems"
+  }
+ ],
+ "BAE Systems Hawk": [
+  {
+   "id": "Q952062",
+   "label": "Hawker Siddeley"
+  }
+ ],
+ "Nakajima B5N": [
+  {
+   "id": "Q1476227",
+   "label": "Nakajima"
+  }
+ ],
+ "Short Stirling": [
+  {
+   "id": "Q1656412",
+   "label": "Short Brothers"
+  }
+ ],
+ "Yakovlev MC-21": [
+  {
+   "id": "Q641230",
+   "label": "Irkutsk Aviation Plant"
+  }
+ ],
+ "Mil Mi-1": [
+  {
+   "id": "Q2582531",
+   "label": "PZL-Świdnik"
+  }
+ ],
+ "North American F-100 Super Sabre": [
+  {
+   "id": "Q519560",
+   "label": "North American Aviation"
+  }
+ ],
+ "Fieseler Fi 156 Storch": [
+  {
+   "id": "Q11454",
+   "label": "Fieseler"
+  }
+ ],
+ "Ilyushin Il-38": [
+  {
+   "id": "Q221419",
+   "label": "Ilyushin"
+  }
+ ],
+ "Antonov An-72": [
+  {
+   "id": "Q212268",
+   "label": "Antonov"
+  }
+ ],
+ "Airbus C295": [
+  {
+   "id": "Q1128353",
+   "label": "Airbus Defence and Space S.A."
+  }
+ ],
+ "Tupolev Tu-334": [
+  {
+   "id": "Q1136226",
+   "label": "United Aircraft Corporation"
+  }
+ ],
+ "Convair B-58 Hustler": [
+  {
+   "id": "Q836947",
+   "label": "Convair"
+  }
+ ],
+ "Hawker Typhoon": [
+  {
+   "id": "Q952062",
+   "label": "Hawker Siddeley"
+  }
+ ],
+ "Douglas DC-4": [
+  {
+   "id": "Q651778",
+   "label": "Douglas"
+  }
+ ],
+ "NHIndustries NH90": [
+  {
+   "id": "Q155573",
+   "label": "Airbus Helicopters"
+  }
+ ],
+ "Brewster F2A Buffalo": [
+  {
+   "id": "Q911456",
+   "label": "Brewster Aeronautical Corporation"
+  }
+ ],
+ "Mil Mi-6": [
+  {
+   "id": "Q1197016",
+   "label": "Khrunichev State Research and Production Space Center"
+  }
+ ],
+ "Lockheed P-80 Shooting Star": [
+  {
+   "id": "Q7233",
+   "label": "Lockheed Corporation"
+  }
+ ],
+ "Hawker Tempest": [
+  {
+   "id": "Q1992531",
+   "label": "Hawker Aircraft"
+  }
+ ],
+ "Republic F-105 Thunderchief": [
+  {
+   "id": "Q950095",
+   "label": "Republic Aviation Corporation"
+  }
+ ],
+ "North American XB-70 Valkyrie": [
+  {
+   "id": "Q519560",
+   "label": "North American Aviation"
+  }
+ ],
+ "Airbus A319": [
+  {
+   "id": "Q67",
+   "label": "Airbus Commercial Aircraft"
+  }
+ ],
+ "Boeing 314 Clipper": [
+  {
+   "id": "Q66",
+   "label": "Boeing"
+  }
+ ],
+ "Polikarpov Po-2": [
+  {
+   "id": "Q856331",
+   "label": "Polikarpov"
+  }
+ ],
+ "Northrop P-61 Black Widow": [
+  {
+   "id": "Q912979",
+   "label": "Northrop"
+  }
+ ],
+ "Yakovlev Yak-38": [
+  {
+   "id": "Q4408460",
+   "label": "Saratov Aviation Plant"
+  }
+ ],
+ "Tupolev Tu-124": [
+  {
+   "id": "Q3543800",
+   "label": "KhAZ"
+  }
+ ],
+ "AgustaWestland AW109": [
+  {
+   "id": "Q910379",
+   "label": "Leonardo"
+  }
+ ],
+ "Agusta A129 Mangusta": [
+  {
+   "id": "Q398878",
+   "label": "AgustaWestland"
+  }
+ ],
+ "English Electric Lightning": [
+  {
+   "id": "Q1342845",
+   "label": "English Electric"
+  }
+ ],
+ "Eurocopter AS350 Écureuil": [
+  {
+   "id": "Q650639",
+   "label": "Aérospatiale"
+  }
+ ],
+ "IAI Kfir": [
+  {
+   "id": "Q876017",
+   "label": "Israel Aerospace Industries Ltd"
+  }
+ ],
+ "Sopwith Camel": [
+  {
+   "id": "Q1426219",
+   "label": "Sopwith Aviation Company"
+  }
+ ],
+ "Mil Mi-2": [
+  {
+   "id": "Q2582531",
+   "label": "PZL-Świdnik"
+  }
+ ],
+ "Dassault-Breguet Super Étendard": [
+  {
+   "id": "Q460487",
+   "label": "Dassault Aviation"
+  }
+ ],
+ "Tupolev Tu-4": [
+  {
+   "id": "Q1105851",
+   "label": "Kazan Aircraft Production Association"
+  }
+ ],
+ "Polikarpov I-15": [
+  {
+   "id": "Q856331",
+   "label": "Polikarpov"
+  }
+ ],
+ "Sikorsky Ilya Muromets": [
+  {
+   "id": "Q2177339",
+   "label": "Russo-Balt"
+  }
+ ],
+ "Fokker 70": [
+  {
+   "id": "Q155896",
+   "label": "Fokker"
+  }
+ ],
+ "Hawker Siddeley Harrier": [
+  {
+   "id": "Q912979",
+   "label": "Northrop"
+  }
+ ],
+ "Curtiss SB2C Helldiver": [
+  {
+   "id": "Q1138291",
+   "label": "Curtiss-Wright"
+  }
+ ],
+ "Douglas A-20 Havoc": [
+  {
+   "id": "Q651778",
+   "label": "Douglas"
+  }
+ ],
+ "Douglas DC-2": [
+  {
+   "id": "Q651778",
+   "label": "Douglas"
+  }
+ ],
+ "Dornier 228": [
+  {
+   "id": "Q165765",
+   "label": "Dornier"
+  }
+ ],
+ "Handley Page Victor": [
+  {
+   "id": "Q965204",
+   "label": "Handley Page"
+  }
+ ],
+ "Douglas DC-6": [
+  {
+   "id": "Q651778",
+   "label": "Douglas"
+  }
+ ],
+ "McDonnell Douglas KC-10 Extender": [
+  {
+   "id": "Q201815",
+   "label": "McDonnell Douglas"
+  }
+ ],
+ "Airbus A330 MRTT": [],
+ "Mil Mi-4": [
+  {
+   "id": "Q898825",
+   "label": "Mil Moscow Helicopter Plant"
+  }
+ ],
+ "Eurocopter EC135": [
+  {
+   "id": "Q155573",
+   "label": "Airbus Helicopters"
+  }
+ ],
+ "Petlyakov Pe-2": [
+  {
+   "id": "Q11253118",
+   "label": "Petlyakov"
+  }
+ ],
+ "Saab 29 Tunnan": [
+  {
+   "id": "Q219501",
+   "label": "Saab Group"
+  }
+ ],
+ "Yakovlev Yak-130": [
+  {
+   "id": "Q333780",
+   "label": "Yakovlev"
+  }
+ ],
+ "Mitsubishi G4M": [
+  {
+   "id": "Q648280",
+   "label": "Mitsubishi Heavy Industries"
+  }
+ ],
+ "Bristol Beaufighter": [
+  {
+   "id": "Q654907",
+   "label": "Bristol Aeroplane Company"
+  }
+ ],
+ "Ilyushin Il-10": [
+  {
+   "id": "Q221419",
+   "label": "Ilyushin"
+  }
+ ],
+ "Convair F-106 Delta Dart": [
+  {
+   "id": "Q836947",
+   "label": "Convair"
+  }
+ ],
+ "Sukhoi Su-2": [
+  {
+   "id": "Q4449551",
+   "label": "Taganrog aviation"
+  }
+ ],
+ "Fiat CR.42 Falco": [
+  {
+   "id": "Q3071233",
+   "label": "Fiat Aviazione"
+  }
+ ],
+ "Heinkel He 177 Greif": [
+  {
+   "id": "Q155296",
+   "label": "Heinkel"
+  }
+ ],
+ "Dassault/Dornier Alpha Jet": [
+  {
+   "id": "Q460487",
+   "label": "Dassault Aviation"
+  }
+ ],
+ "Douglas A-26 Invader": [
+  {
+   "id": "Q651778",
+   "label": "Douglas"
+  }
+ ],
+ "Chengdu J-7": [
+  {
+   "id": "Q560441",
+   "label": "Chengdu Aircraft Industry Group"
+  }
+ ],
+ "Ilyushin Il-114": [
+  {
+   "id": "Q188508",
+   "label": "Russian Aircraft Corporation MiG"
+  }
+ ],
+ "Fokker D.VII": [
+  {
+   "id": "Q155896",
+   "label": "Fokker"
+  }
+ ],
+ "Tupolev Tu-2": [
+  {
+   "id": "Q194009",
+   "label": "Tupolev"
+  }
+ ],
+ "De Havilland Tiger Moth": [
+  {
+   "id": "Q283666",
+   "label": "de Havilland Aircraft Company"
+  }
+ ],
+ "Convair F-102 Delta Dagger": [
+  {
+   "id": "Q836947",
+   "label": "Convair"
+  }
+ ],
+ "Sukhoi Su-11": [
+  {
+   "id": "Q193007",
+   "label": "Sukhoi"
+  }
+ ],
+ "Boeing 777X": [
+  {
+   "id": "Q66",
+   "label": "Boeing"
+  }
+ ],
+ "Boeing F-47": [
+  {
+   "id": "Q795324",
+   "label": "Boeing Defense, Space & Security"
+  }
+ ],
+ "De Havilland Canada DHC-6 Twin Otter": [
+  {
+   "id": "Q285246",
+   "label": "de Havilland Canada"
+  }
+ ],
+ "Morane-Saulnier M.S.406": [
+  {
+   "id": "Q1891895",
+   "label": "Morane-Saulnier"
+  }
+ ],
+ "Nakajima Ki-43 Hayabusa": [
+  {
+   "id": "Q1476227",
+   "label": "Nakajima"
+  }
  ]
 }

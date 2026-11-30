@@ -14,6 +14,9 @@ def run(body):
             print(e.code, e.read()[:800])
             if e.code in (429, 500, 502, 503, 504): time.sleep(15 * (i + 1)); continue
             raise
+        except OSError as e:                      # timeouts and dropped connections: wait and try again
+            print("retry:", e); time.sleep(15 * (i + 1))
+    raise RuntimeError("the Query Service kept failing")
 LBL = 'SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }'
 facts = {q: {"qid": q, "title": t} for t, q in Q.items()}
 def qid(b, k): return b[k]["value"].rsplit("/", 1)[1] if k in b else None
@@ -59,7 +62,11 @@ for f in facts.values():
 ids = sorted(ids); labels = {}
 for i in range(0, len(ids), 200):
     q = "SELECT ?x ?l ?d WHERE { VALUES ?x { %s } ?x rdfs:label ?l FILTER(lang(?l)='en') OPTIONAL { ?x schema:description ?d FILTER(lang(?d)='en') } }" % " ".join("wd:" + x for x in ids[i:i+200])
-    r = json.load(urllib.request.urlopen(urllib.request.Request("https://query.wikidata.org/sparql", data=urllib.parse.urlencode({"query": q}).encode(), headers={**UA, "Content-Type": "application/x-www-form-urlencoded"}), timeout=90))
+    for attempt in range(6):
+        try:
+            r = json.load(urllib.request.urlopen(urllib.request.Request("https://query.wikidata.org/sparql", data=urllib.parse.urlencode({"query": q}).encode(), headers={**UA, "Content-Type": "application/x-www-form-urlencoded"}), timeout=120)); break
+        except (urllib.error.HTTPError, OSError) as e:
+            print("retry labels:", e); time.sleep(15 * (attempt + 1))
     for b in r["results"]["bindings"]: labels[qid(b, "x")] = {"label": b["l"]["value"], "desc": b.get("d", {}).get("value", "")}
     time.sleep(1)
 json.dump(labels, open("data/wd/labels.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

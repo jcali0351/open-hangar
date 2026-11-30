@@ -64,3 +64,253 @@ North American T-6 Texan
 Supermarine Spitfire
 Vought F4U Corsair
 Lockheed Hudson
+Boeing 737
+Mikoyan MiG-29
+Boeing 707
+Mikoyan-Gurevich MiG-21
+Antonov An-225 Mriya
+Boeing 727
+Tupolev Tu-154
+Sukhoi Su-30
+Boeing 767
+Mil Mi-24
+Dassault Mirage 2000
+Tupolev Tu-144
+Airbus A340
+Grumman F-14 Tomcat
+Lockheed F-117 Nighthawk
+Tupolev Tu-95
+Saab JAS 39 Gripen
+Airbus A300
+McDonnell Douglas F-4 Phantom II
+Sukhoi Su-35
+Mikoyan-Gurevich MiG-15
+Sukhoi Su-24
+Messerschmitt Bf 109
+Mikoyan-Gurevich MiG-25
+Mikoyan MiG-31
+Tupolev Tu-160
+Mikoyan-Gurevich MiG-23
+Sukhoi Su-57
+Ilyushin Il-76
+Mil Mi-8
+Sukhoi Su-25
+Antonov An-124 Ruslan
+Lockheed SR-71 Blackbird
+Mikoyan-Gurevich MiG-17
+Mitsubishi A6M Zero
+North American F-86 Sabre
+Airbus A310
+Sukhoi Su-34
+Antonov An-2
+ATR 72
+Messerschmitt Me 262
+Junkers Ju 87
+Ilyushin Il-2
+Mikoyan-Gurevich MiG-19
+Junkers Ju 88
+Airbus Beluga
+Mikoyan MiG-35
+Tupolev Tu-134
+Airbus A400M Atlas
+Heinkel He 111
+General Atomics MQ-9 Reaper
+Baykar Bayraktar TB2
+Mikoyan-Gurevich MiG-3
+Curtiss P-40 Warhawk
+De Havilland Mosquito
+Mil Mi-28
+Lockheed C-5 Galaxy
+McDonnell Douglas DC-10
+ATR 42
+McDonnell Douglas F-15E Strike Eagle
+Bell–Boeing V-22 Osprey
+Panavia Tornado
+Eurocopter Tiger
+Mikoyan MiG-27
+Douglas DC-8
+Antonov An-12
+Mil Mi-26
+Lockheed F-104 Starfighter
+Antonov An-26
+Ilyushin Il-62
+General Atomics MQ-1 Predator
+North American X-15
+Grumman F6F Hellcat
+Tupolev Tu-22M
+Consolidated B-24 Liberator
+Messerschmitt Bf 110
+Focke-Wulf Fw 190
+Tupolev Tu-16
+Sukhoi Su-33
+Tupolev Tu-204
+Antonov An-32
+Junkers Ju 52
+Lockheed AC-130
+Ilyushin Il-96
+McDonnell Douglas MD-11
+Ilyushin Il-86
+Sukhoi Su-17
+Mikoyan-Gurevich MiG-1
+Chengdu J-20
+Northrop Grumman B-21 Raider
+Mil Mi-17
+Lockheed L-1011 TriStar
+Yakovlev Yak-40
+Dassault Mirage III
+Airbus A320neo family
+Sukhoi Su-7
+Antonov An-22
+Bell X-1
+Mikoyan-Gurevich MiG-9
+McDonnell Douglas MD-80
+Grumman F4F Wildcat
+Antonov An-24
+Boeing 737 MAX
+Dassault Mirage F1
+Messerschmitt Me 163 Komet
+Lockheed P-3 Orion
+McDonnell Douglas DC-9
+Yakovlev Yak-9
+De Havilland Comet
+Northrop F-5
+Sukhoi Su-15
+Kamov Ka-50
+General Dynamics F-111 Aardvark
+HAL Tejas
+Consolidated PBY Catalina
+Bell AH-1 Cobra
+Bristol Blenheim
+Tupolev Tu-22
+Fokker F27 Friendship
+Yakovlev Yak-42
+Douglas SBD Dauntless
+Polikarpov I-16
+Boeing 747-8
+Douglas C-47 Skytrain
+Grumman TBF Avenger
+De Havilland Canada Dash 8
+Douglas A-4 Skyhawk
+Gloster Meteor
+Mitsubishi F-2
+Yakovlev Yak-1
+Beriev A-50
+Dornier Do 17
+SEPECAT Jaguar
+Bell P-39 Airacobra
+Ilyushin Il-14
+Arado Ar 234 Blitz
+Antonov An-148
+Boeing P-8 Poseidon
+Chengdu J-10
+CAC/PAC JF-17 Thunder
+Sukhoi Su-9
+Fokker F28 Fellowship
+Boeing B-47 Stratojet
+Fokker 100
+Saab 35 Draken
+Heinkel He 178
+Antonov An-30
+Bell 206
+Vickers Wellington
+Comac C919
+Grumman A-6 Intruder
+Kamov Ka-27
+Sud Aviation Caravelle
+Yakovlev Yak-3
+Aichi D3A
+Saab 37 Viggen
+Hawker Hunter
+Fairey Swordfish
+Convair B-36 Peacemaker
+Gloster Gladiator
+Sikorsky SH-60 Seahawk
+Dassault Mirage IV
+Sukhoi Su-37
+KAI T-50 Golden Eagle
+Vought F-8 Crusader
+Aero L-39 Albatros
+Fokker Dr.I
+Heinkel He 162 Volksjäger
+Let L-410 Turbolet
+Northrop Grumman RQ-4 Global Hawk
+Grumman E-2 Hawkeye
+Douglas A-1 Skyraider
+Saab 340
+Aérospatiale Alouette III
+De Havilland Vampire
+McDonnell Douglas AV-8B Harrier II
+BAE Systems Hawk
+Nakajima B5N
+Short Stirling
+Yakovlev MC-21
+Mil Mi-1
+North American F-100 Super Sabre
+Fieseler Fi 156 Storch
+Ilyushin Il-38
+Antonov An-72
+Airbus C295
+Tupolev Tu-334
+Convair B-58 Hustler
+Hawker Typhoon
+Douglas DC-4
+NHIndustries NH90
+Brewster F2A Buffalo
+Mil Mi-6
+Lockheed P-80 Shooting Star
+Hawker Tempest
+Republic F-105 Thunderchief
+North American XB-70 Valkyrie
+Airbus A319
+Boeing 314 Clipper
+Polikarpov Po-2
+Northrop P-61 Black Widow
+Yakovlev Yak-38
+Tupolev Tu-124
+AgustaWestland AW109
+Agusta A129 Mangusta
+English Electric Lightning
+Eurocopter AS350 Écureuil
+IAI Kfir
+Sopwith Camel
+Mil Mi-2
+Dassault-Breguet Super Étendard
+Tupolev Tu-4
+Polikarpov I-15
+Sikorsky Ilya Muromets
+Fokker 70
+Hawker Siddeley Harrier
+Curtiss SB2C Helldiver
+Douglas A-20 Havoc
+Douglas DC-2
+Dornier 228
+Handley Page Victor
+Douglas DC-6
+McDonnell Douglas KC-10 Extender
+Airbus A330 MRTT
+Mil Mi-4
+Eurocopter EC135
+Petlyakov Pe-2
+Saab 29 Tunnan
+Yakovlev Yak-130
+Mitsubishi G4M
+Bristol Beaufighter
+Ilyushin Il-10
+Convair F-106 Delta Dart
+Sukhoi Su-2
+Fiat CR.42 Falco
+Heinkel He 177 Greif
+Dassault/Dornier Alpha Jet
+Douglas A-26 Invader
+Chengdu J-7
+Ilyushin Il-114
+Fokker D.VII
+Tupolev Tu-2
+De Havilland Tiger Moth
+Convair F-102 Delta Dagger
+Sukhoi Su-11
+Boeing 777X
+Boeing F-47
+De Havilland Canada DHC-6 Twin Otter
+Morane-Saulnier M.S.406
+Nakajima Ki-43 Hayabusa

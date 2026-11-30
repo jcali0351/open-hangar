@@ -10,6 +10,12 @@ F, L, WIKI = R("data/wd/facts.json"), R("data/wd/labels.json"), R("data/wd/wiki.
 WIKI2, MAKERS, PICK = R("data/wd/wiki2.json"), R("data/wd/makers.json"), R("data/makers_pick.json")
 PHOTOS, COMMONS = R("data/photos.json"), R("data/commons.json")
 MUSEUMS, MPHOTOS = R("data/wd/museums.json"), {m["qid"]: m for m in R("data/museum_photos.json")}
+# types added from Wikidata by tools/wd_candidates.py, with photos picked by tools/commons_photos.py
+CAND = R("data/wd/candidates.json") if os.path.exists("data/wd/candidates.json") else {}
+AUTO_PHOTOS = R("data/photos_auto.json") if os.path.exists("data/photos_auto.json") else []
+AUTO_SHOWS = R("data/auto_shows.json") if os.path.exists("data/auto_shows.json") else {}
+if os.path.exists("data/commons_auto.json"): COMMONS.update(R("data/commons_auto.json"))
+PHOTOS = PHOTOS + AUTO_PHOTOS
 lab = lambda i: L.get(i, {}).get("label", "")
 NS = "Not sourced"
 
@@ -40,8 +46,10 @@ CAT = {
     "Historic and warbirds": ["Boeing B-29 Superfortress", "Republic P-47 Thunderbolt", "Avro Lancaster", "Boeing B-17 Flying Fortress", "Boeing-Stearman Model 75",
                               "Douglas DC-3", "Hawker Hurricane", "North American P-51 Mustang", "Lockheed P-38 Lightning", "North American B-25 Mitchell",
                               "North American T-6 Texan", "Supermarine Spitfire", "Vought F4U Corsair", "Lockheed Hudson"],
+    "Experimental and unmanned": [],
 }
 CAT_OF = {t: c for c, ts in CAT.items() for t in ts}
+CAT_OF.update({"Antonov An-225 Mriya": "Airliners"})   # a civil outsize freighter (Antonov Airlines), though the auto rule reads "airlift" as military
 CIVIL_CATS = {"Airliners", "Business and utility", "General aviation"}
 CIVIL_EXTRA = {"Eurocopter EC145", "Robinson R44", "Douglas DC-3"}
 NAME = {"Eurocopter EC145": "Eurocopter EC145 and Airbus H145", "British Aerospace 146": "British Aerospace 146 (Avro RJ)",
@@ -109,6 +117,9 @@ SHOWS = [  # (photo id prefix, type title) in the order the type page shows them
 ]
 shows = {}
 photo_type = {}
+for title, ids in AUTO_SHOWS.items():
+    for pid in ids:
+        if pid not in photo_type: photo_type[pid] = title; shows.setdefault(title, []).append(pid)
 for prefix, title in SHOWS:
     ids = [p["id"] for p in PHOTOS if p["id"].startswith(prefix)]
     assert ids, prefix
@@ -224,6 +235,20 @@ def reuse_group(lic):
     if "sa" in l.replace("cc by-sa", "sa").split()[0] or "by-sa" in l: return "CC BY-SA (share-alike)"
     return "CC BY (credit)"
 
+# ----------------------------------------------------------------------------------------- automatic category (types from wd_candidates.py)
+def auto_cat(f, year):
+    text = " ".join([lab(x["id"]) for x in f.get("subclass", [])] + [f.get("desc", ""), f["title"]]).lower()
+    if re.search(r"unmanned|drone|uav|ucav|experimental|research aircraft|rocket plane|rocket-powered|x-plane|technology demonstrator", text): return "Experimental and unmanned"
+    if re.search(r"helicopter|rotorcraft|gyro|tiltrotor|autogyro", text): return "Helicopters"
+    if year and year < 1950: return "Historic and warbirds"
+    if re.search(r"fighter|bomber|attack|interceptor|strike|multirole|combat|reconnaissance|stealth|jet trainer|advanced trainer", text): return "Military jets"
+    if re.search(r"airliner|wide-body|narrow-body|regional|passenger|supersonic transport|jetliner", text): return "Airliners"
+    if re.search(r"business jet|executive|bizjet", text): return "Business and utility"
+    if re.search(r"tanker|airlifter|military transport|early warning|aew|patrol|maritime|anti-submarine|electronic|military", text): return "Military transport and support"
+    if re.search(r"cargo|freighter|transport", text): return "Airliners"
+    if re.search(r"utility|bush|stol|agricultur|commuter", text): return "Business and utility"
+    return "General aviation"
+
 # ----------------------------------------------------------------------------------------- types
 types = []
 for f in F.values():
@@ -234,7 +259,7 @@ for f in F.values():
     year = int(ffs[0]["v"][:4]) if ffs else None
     makers = [m["label"] for m in PICK.get(t, [])]
     countries = list(dict.fromkeys(lab(c["id"]) for c in f.get("country", []) if lab(c["id"])))
-    cat = CAT_OF[t]
+    cat = CAT_OF.get(t) or auto_cat(f, year)
     w = WIKI.get(t, {})
     pics = shows.get(t, [])
     spec = {"length": measure(f, "length", "len"), "wingspan": measure(f, "wingspan", "len"), "height": measure(f, "height", "len"),
@@ -257,7 +282,7 @@ for f in F.values():
         "title": name, "slug": slugify(name), "wd_title": t, "qid": f["qid"], "category": cat, "use": "Civil" if cat in CIVIL_CATS or t in CIVIL_EXTRA else "Military",
         "role": r, "manufacturer": ", ".join(makers), "country": ", ".join(countries), "first_flight": ff_text, "first_flight_iso": ffs[0]["v"] if ffs else "",
         "year": year, "era": f"{year // 10 * 10}s" if year else "", "engines": engines(f) or NS, "produced": built or NS, **spec,
-        "icao": ICAO.get(t, ""), "summary": " ".join(sent), "wiki_lead": lead(w.get("extract")), "wiki_url": w.get("url", ""),
+        "icao": ICAO.get(t) or ", ".join(CAND.get(t, {}).get("icao", [])), "summary": " ".join(sent), "wiki_lead": lead(w.get("extract")), "wiki_url": w.get("url", ""),
         "photos": [credit(p) for p in pics], "desc": f.get("desc", ""),
     })
 types.sort(key=lambda x: (list(CAT).index(x["category"]), x["year"] or 9999))
@@ -298,7 +323,12 @@ TITLE_FIX = {
 PCAT = {"commercial-airliners": "Airliners", "military-jets": "Military jets", "vintage-warbirds": "Warbirds", "general-aviation": "General aviation",
         "helicopters": "Helicopters", "airshows": "Airshows", "airports-runways": "Airports and runways", "scenic-sky": "Sky and sunsets"}
 type_by_wd = {x["wd_title"]: x for x in types}
+CAT_PCAT = {"Airliners": "commercial-airliners", "Business and utility": "general-aviation", "General aviation": "general-aviation", "Military jets": "military-jets",
+            "Military transport and support": "military-jets", "Helicopters": "helicopters", "Historic and warbirds": "vintage-warbirds", "Experimental and unmanned": "military-jets"}
 photos = []
+for p in AUTO_PHOTOS:
+    t = type_by_wd.get(p["type_title"])
+    p["category"] = CAT_PCAT[t["category"]] if t else "military-jets"
 for p in PHOTOS:
     c = COMMONS[p["id"]]
     t = type_by_wd.get(photo_type.get(p["id"], ""))
