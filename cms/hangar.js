@@ -105,9 +105,11 @@
     var facts = entry.querySelector(".tw-entry-facts");
     var slug = (location.pathname.match(/aircraft-([a-z0-9-]+?)(\.html)?$/) || [])[1];
     if (facts && slug) {
+      var side = document.createElement("div"); side.className = "oh-side";
+      facts.parentNode.insertBefore(side, facts); side.appendChild(facts);
       var tools = document.createElement("p"); tools.className = "oh-typetools";
       tools.innerHTML = '<a class="btn" href="' + esc(link("compare")) + "?a=" + esc(slug) + '">Compare with another type</a>';
-      facts.parentNode.insertBefore(tools, facts.nextSibling);
+      side.appendChild(tools);
     }
     if (!pics.length) return;
     var fig = entry.querySelector(".tw-entry-pic");

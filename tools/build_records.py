@@ -262,6 +262,38 @@ for f in F.values():
     })
 types.sort(key=lambda x: (list(CAT).index(x["category"]), x["year"] or 9999))
 
+
+ABBR = {"mar", "feb", "jan", "apr", "aug", "sept", "sep", "oct", "nov", "dec", "colo", "ft", "mo", "reg", "w", "st", "no", "mk", "u.s", "s.c", "d.c", "calif", "fla", "lt", "maj", "capt", "col", "gen", "sgt", "jr", "inc"}
+def first_sentence(t):
+    t = (t or "").strip()
+    for m in re.finditer(r"\.\s+(?=[A-Z0-9“\"'(])", t):
+        before = re.split(r"[\s(]", t[:m.start()])[-1].lower()
+        if before in ABBR or before.endswith(("u.s", "a.f")) or len(before) == 1: continue
+        head = t[:m.start()]
+        if head.count("(") > head.count(")"): continue
+        return head.strip()
+    return t.rstrip(". ")
+# plain titles for photos whose Commons description isn't a usable English title (from their own file name or description)
+TITLE_FIX = {
+    "military-helicopter-at-air-show": "Military helicopter at an air show",
+    "airbus-helicopter-h145-i-leaf-taking-off": "Airbus Helicopters H145 I-LEAF taking off",
+    "plane-landing-on-wonder-lake": "Plane landing on Wonder Lake",
+    "cessna-172-lv-hgu-apenas-llegado-al-aeroclub-mercedes": "Cessna 172 LV-HGU just arrived at the Aeroclub Mercedes",
+    "an-airplane-takes-off-in-the-sunset": "An airplane takes off at sunset at Xi'an Xianyang International Airport",
+    "bratislava-castle-helicopter-01": "Helicopter over Bratislava Castle",
+    "planes-sunset-semnoz-01": "Planes at sunset, seen from the Semnoz, Haute-Savoie, France",
+    "boeing-e-3-sentry-awac": "Boeing E-3 Sentry AWACS landing at Mildenhall",
+    "starr-170913-0193-cocos-nucifera-takeoff-aerial-view-reef-runway-airport-ho": "Takeoff over the Reef Runway at Honolulu Airport, Oahu, Hawaii",
+    "jp-okinawa-from-naha-airport-airasia-airplant-taking-off-view-sunset-evenin": "AirAsia airliner taking off from Naha Airport, Okinawa, at sunset",
+    "egyptair-landing-cairo-airport": "Landing at Cairo airport at sunset (two photos merged)",
+    "pretty-sunset-rj-narrow-body-in-landing-pattern": "Regional jet in the landing pattern at sunset",
+    "rj-in-landing-pattern-narrow-body-taking-off-to-right": "Regional jet in the landing pattern, a narrow-body taking off to the right",
+    "southwest-737-canyon-blue-sunset-takeoff": "Southwest Boeing 737-700 in Canyon Blue taking off at sunset",
+    "great-colorado-air-show": "VFA-122 West Rhino Demo Team at the Great Colorado Air Show",
+    "red-arrows-visit-front-range": "Red Arrows Hawk T1 aircraft after landing at Peterson Air Force Base, Colorado",
+    "flickr-official-u-s-navy-imagery-blue-angel-f-a-18-hornet-refueling-in-flig": "Blue Angels F/A-18 Hornet refueling in flight",
+}
+
 # ----------------------------------------------------------------------------------------- photos
 PCAT = {"commercial-airliners": "Airliners", "military-jets": "Military jets", "vintage-warbirds": "Warbirds", "general-aviation": "General aviation",
         "helicopters": "Helicopters", "airshows": "Airshows", "airports-runways": "Airports and runways", "scenic-sky": "Sky and sunsets"}
@@ -275,6 +307,17 @@ for p in PHOTOS:
     title = p["original"].rsplit("/", 1)[1].rsplit(".", 1)[0].replace("-", " ")
     title = re.sub(r"\b(md\d|rm|ank kuma|geograph org uk \d+|panoramio \d+|16x9 r \S+|\d{6,}|siae\d+)\b", "", title).strip()
     title = c["title"].replace("File:", "").rsplit(".", 1)[0].replace("_", " ")
+    title = re.sub(r"\s*\((IMG[^)]*|\d[^)]*|cropped|[A-Z]{2,5}\d{3,}[^)]*)\)", "", title)
+    title = re.sub(r"\s+(md\d|rm|-\s*\d+)$|\s+\d{6,}.*$", "", title).strip(" -")
+    first = first_sentence(desc)
+    fix = next((v for k, v in TITLE_FIX.items() if p["id"].startswith(k[:40])), None)
+    if fix:
+        title = fix
+    elif 18 <= len(first) <= 120 and not re.search(r"[぀-鿿]|^(it was taken|taken|photographed|this is|the following|as seen|landing runway|a picture of)|\d{4}-\d{2}-\d{2}$", first, re.I):
+        title = first
+    elif len(title) > 90:
+        title = title[:90].rsplit(" ", 1)[0]
+    title = re.sub(r"\s+(L\d{5,}|\d{1,2})$|\.{2,}$|…$", "", title).strip(" -,")
     photos.append({"id": p["id"], "title": title[:150], "category": PCAT[p["category"]], "type": t["title"] if t else "", "type_slug": t["slug"] if t else "",
                    "author": artist(c["artist"] or p["photographer"]), "license": c["license"], "license_url": c["license_url"], "reuse": reuse_group(c["license"]),
                    "page": p["url"], "caption": desc[:600], "personality": "personality" in (c["restrictions"] or "").lower(), "width": p["width"], "height": p["height"]})

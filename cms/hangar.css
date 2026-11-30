@@ -116,6 +116,9 @@ ul.oh-credits { padding-left: 1.1em; font-size: .9rem; }
 .oh-chip { display: inline-block; padding: 3px 9px; border-radius: 3px; font-size: .78rem; font-weight: 700; letter-spacing: .04em; background: var(--oh-green); color: #fff; }
 
 /* the carousel on a type page */
+body .tw-entry-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(300px, 2fr); gap: 28px; align-items: start; }
+body .tw-entry-grid > .oh-car { min-width: 0; }
+@media (max-width: 860px) { body .tw-entry-grid { grid-template-columns: 1fr; } }
 .oh-car { background: #fff; border: 1px solid var(--oh-line); border-radius: 4px; padding: 10px; }
 .oh-car:focus-visible { outline: 3px solid var(--oh-gold); }
 .oh-car-stage { position: relative; aspect-ratio: 3 / 2; background: #E7E3DA; overflow: hidden; border-radius: 2px; }
@@ -178,6 +181,12 @@ ul.oh-credits { padding-left: 1.1em; font-size: .9rem; }
 /* lists on the compare page without JavaScript */
 .oh-compare-list ul { columns: 3 220px; padding-left: 1.1em; }
 .oh-compare-list h3 { margin-top: 18px; }
+
+/* call to action band: navy, not gold */
+body .cta { background: var(--oh-navy) !important; color: #fff; }
+body .cta h2, body .cta p { color: #fff; }
+body .cta .btn { background: var(--oh-gold); color: var(--oh-ink); border-color: var(--oh-gold); }
+body .cta .btn:hover { background: #D6B76B; border-color: #D6B76B; }
 
 /* footer */
 body .bottom, body .tc-footer { background: #13253C; color: #C9D3DE; }
