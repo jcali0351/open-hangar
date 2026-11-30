@@ -12,10 +12,10 @@
   function $$(s, el) { return Array.prototype.slice.call((el || document).querySelectorAll(s)); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function base() { return location.pathname.replace(/[^/]*$/, ""); }
-  function link(slug) {   // the same form of address the page itself uses (preview: no .html; live: .html)
-    var a = document.querySelector('a[href$="' + slug + '.html"], a[href$="/' + slug + '"]');
-    if (a) return a.getAttribute("href");
-    return /\/preview\//.test(location.pathname) ? base() + slug : slug + ".html";
+  function link(slug) {   // the CMS preview addresses pages without .html; the live site uses <page>.html
+    if (/\/preview\//.test(location.pathname)) return base() + slug;
+    var a = document.querySelector('a[href$="' + slug + '.html"]');
+    return a ? a.getAttribute("href") : slug + ".html";
   }
 
   // ---------------------------------------------------------------- 1. hero slideshow
@@ -103,6 +103,11 @@
       return { src: img.getAttribute("src").replace(/-800\.webp$/, ".webp"), alt: img.getAttribute("alt") || "", credit: lis[i] ? lis[i].innerHTML : "" };
     });
     var facts = entry.querySelector(".tw-entry-facts");
+    $$(".tw-entry-facts .tw-cl-f", entry).forEach(function (f) {
+      var dt = f.querySelector("dt"), dd = f.querySelector("dd"); if (!dt || !dd) return;
+      if (dd.textContent.trim() === "Not sourced") dd.innerHTML = '<span class="oh-ns">Not sourced</span>';
+      if (/^Wikidata/.test(dt.textContent) && /^Q\d+$/.test(dd.textContent.trim())) { var q = dd.textContent.trim(); dd.innerHTML = '<a href="https://www.wikidata.org/wiki/' + q + '">' + q + "</a>"; }
+    });
     var slug = (location.pathname.match(/aircraft-([a-z0-9-]+?)(\.html)?$/) || [])[1];
     if (facts && slug) {
       var side = document.createElement("div"); side.className = "oh-side";
