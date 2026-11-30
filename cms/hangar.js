@@ -175,7 +175,7 @@
     box.querySelector(".oh-compare-list").hidden = true;
     box.appendChild(ui);
     var sa = ui.querySelector("#oh-a"), sb = ui.querySelector("#oh-b"), grid = ui.querySelector(".oh-cmp-grid");
-    function cell(t, k) { var v = t.facts[k]; return v ? v : '<span class="oh-ns">Not sourced</span>'; }
+    function cell(t, k) { var v = t.facts[k]; return v && v !== "Not sourced" ? v : '<span class="oh-ns">Not sourced</span>'; }
     function draw() {
       var A = sa.value, B = sb.value;
       var u = new URL(location.href); u.searchParams.set("a", A); u.searchParams.set("b", B); history.replaceState(null, "", u);
@@ -213,13 +213,16 @@
       });
     }).catch(function () {});
     // decade filter chips
-    var chips = tl.querySelector(".oh-tl-chips");
-    if (chips) chips.addEventListener("click", function (e) {
-      var b = e.target.closest("button[data-cat]"); if (!b) return;
+    var chips = tl.querySelector(".oh-tl-chips");   // the CMS keeps no data- attributes in custom HTML: a chip's text is its category
+    if (chips) {
+      $$("button", chips).forEach(function (x, i) { x.setAttribute("aria-pressed", String(i === 0)); });
+      chips.addEventListener("click", function (e) {
+      var b = e.target.closest("button"); if (!b) return;
       $$("button", chips).forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
-      var c = b.getAttribute("data-cat");
-      $$(".oh-tl-item", tl).forEach(function (li) { li.hidden = c !== "all" && li.getAttribute("title") !== c; });
+      var c = b.textContent.trim(), all = b === chips.querySelector("button");
+      $$(".oh-tl-item", tl).forEach(function (li) { li.hidden = !all && li.getAttribute("title") !== c; });
       $$(".oh-tl-decade", tl).forEach(function (sec) { sec.hidden = !$$(".oh-tl-item", sec).some(function (li) { return !li.hidden; }); });
     });
+    }
   })();
 })();

@@ -178,8 +178,8 @@ def compare_html():
 
 def timeline_html():
     ts = sorted([t for t in TYPES if t["first_flight_iso"]], key=lambda t: t["first_flight_iso"])
-    out = ['<div class="oh-timeline"><div class="oh-tl-chips" role="group" aria-label="Show"><button type="button" data-cat="all" aria-pressed="true">All</button>'
-           + "".join(f'<button type="button" data-cat="{esc(c)}" aria-pressed="false">{esc(c)}</button>' for c in CATS) + "</div>"]
+    out = ['<div class="oh-timeline"><div class="oh-tl-chips" role="group" aria-label="Show"><button type="button">All</button>'
+           + "".join(f'<button type="button">{esc(c)}</button>' for c in CATS) + "</div>"]
     dec = None
     for t in ts:
         d = t["era"]
