@@ -166,7 +166,7 @@
     if (!box) return;
     var opts = $$(".oh-compare-list a", box).map(function (a) { return { slug: (a.getAttribute("href").match(/aircraft-([a-z0-9-]+?)(\.html)?$/) || [])[1], title: a.textContent.trim(), group: (a.closest("ul") && a.closest("ul").getAttribute("title")) || "" }; }).filter(function (o) { return o.slug; });
     if (opts.length < 2) return;
-    var ROWS = ["Category", "Role", "Manufacturer", "Country", "First flight", "Engines", "Number built", "Length", "Wingspan", "Height", "Maximum takeoff weight", "Maximum speed", "Range", "Service ceiling", "Passengers (maximum)", "Civil or military"];
+    var ROWS = ["Category", "Role", "Manufacturer", "Country", "First flight", "Engines", "Number built", "Length", "Wingspan", "Height", "Maximum takeoff weight", "Speed", "Range", "Maximum operating altitude", "Maximum capacity (people)", "Civil or military"];
     var q = new URLSearchParams(location.search);
     var a = q.get("a") || "boeing-747", b = q.get("b") || (a === "airbus-a380" ? "boeing-747" : "airbus-a380");
     var groups = {};
