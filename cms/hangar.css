@@ -115,6 +115,14 @@ ul.oh-credits { padding-left: 1.1em; font-size: .9rem; }
 .oh-rights { font-size: .9rem; color: #4D5359; }
 .oh-chip { display: inline-block; padding: 3px 9px; border-radius: 3px; font-size: .78rem; font-weight: 700; letter-spacing: .04em; background: var(--oh-green); color: #fff; }
 
+/* record pages: the label on the facts box, and a photo record's picture as large as the layout allows */
+body .oh-rec-photo .tw-entry-facts::before { content: "Photo record"; }
+body .oh-rec-manufacturers .tw-entry-facts::before { content: "Company record"; }
+body .oh-rec-museums .tw-entry-facts::before { content: "Museum record"; }
+body .tw-entry-pic { margin: 0; }
+body .tw-entry-pic img { width: 100%; height: auto; display: block; border-radius: 4px; background: #E7E3DA; }
+body .oh-rec-photo .tw-entry-grid { grid-template-columns: minmax(0, 5fr) minmax(280px, 2fr); }
+
 /* the carousel on a type page */
 body .tw-entry-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(300px, 2fr); gap: 28px; align-items: start; }
 body .tw-entry-grid > .oh-car { min-width: 0; }

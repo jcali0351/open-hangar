@@ -90,6 +90,13 @@
     show(0);
   })();
 
+  // ---------------------------------------------------------------- record pages: which kind of record this is
+  (function () {
+    var e = document.querySelector(".tw-entry"); if (!e) return;
+    var m = location.pathname.match(/\/(photo|manufacturers|museums|aircraft)-[^/]*$/);
+    if (m) e.classList.add("oh-rec-" + m[1]);
+  })();
+
   // ---------------------------------------------------------------- 2. aircraft type pages: carousel + compare button
   (function () {
     var entry = document.querySelector(".tw-entry");
