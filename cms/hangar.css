@@ -204,3 +204,6 @@ body .tc-footer .tc-h { color: #E9D7A8; }
 body .bottom .made { color: #93A1B0; }
 
 @media (prefers-reduced-motion: reduce) { .oh-slide, .oh-slide.on, .oh-slide.was { transition: opacity .01s; transform: none !important; } .tw-cl-cards .tw-cl-item:hover { transform: none; } }
+
+/* phone menu: items on the logo's left edge */
+@media (max-width: 1100px) { body .top .menu a:not(.tc-cta):not(.btn) { text-align: left; justify-content: flex-start; } }
