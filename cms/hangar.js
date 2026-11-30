@@ -130,7 +130,7 @@
     car.innerHTML = '<div class="oh-car-stage"><img alt=""><button type="button" class="oh-car-prev" aria-label="Previous photo">&#8249;</button>' +
       '<button type="button" class="oh-car-next" aria-label="Next photo">&#8250;</button><span class="oh-car-count" aria-live="polite"></span></div>' +
       '<p class="oh-car-credit"></p>' + (pics.length > 1 ? '<div class="oh-car-thumbs">' + pics.map(function (p, i) {
-        return '<button type="button" aria-label="Photo ' + (i + 1) + '"><img src="' + esc(p.src.replace(/\.webp$/, "-320.webp")) + '" alt="" loading="lazy" onerror="this.src=\'' + esc(p.src) + '\'"></button>'; }).join("") + "</div>" : "");
+        return '<button type="button" aria-label="Photo ' + (i + 1) + '"><img src="' + esc(p.src) + '" alt="" loading="lazy"></button>'; }).join("") + "</div>" : "");
     if (fig) fig.replaceWith(car); else entry.querySelector(".tw-entry-grid").prepend(car);
     var moreBox = entry.querySelector(".tw-entry-more"); if (moreBox) moreBox.hidden = true;
     var img = car.querySelector(".oh-car-stage img"), cred = car.querySelector(".oh-car-credit"), cnt = car.querySelector(".oh-car-count"), thumbs = $$(".oh-car-thumbs button", car), cur = 0;
