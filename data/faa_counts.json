@@ -1,0 +1,782 @@
+{
+ "as_of": "2026-11-30",
+ "source": "https://registry.faa.gov/database/ReleasableAircraft.zip",
+ "types": {
+  "cessna-172": {
+   "count": 20112,
+   "models": [
+    "172M (3,492)",
+    "172S (3,060)",
+    "172N (3,057)",
+    "172 (1,741)",
+    "172P (1,088)",
+    "172K (996)"
+   ]
+  },
+  "piper-j-3-cub": {
+   "count": 3698,
+   "models": [
+    "J3C-65 (3,095)",
+    "J3L-65 (173)",
+    "J3F-65 (124)",
+    "J-3 (104)",
+    "J-3C (54)",
+    "J3C-85 (32)"
+   ]
+  },
+  "robinson-r44": {
+   "count": 1863,
+   "models": [
+    "R44 II (1,323)",
+    "R44 (535)",
+    "R44 ASTRO (5)"
+   ]
+  },
+  "eurocopter-as350-ecureuil": {
+   "count": 944,
+   "models": [
+    "AS350B3 (410)",
+    "AS 350 B3 (174)",
+    "AS 350 B2 (143)",
+    "AS350B2 (67)",
+    "AS 350B3 (58)",
+    "AS350BA (22)"
+   ]
+  },
+  "pilatus-pc-12": {
+   "count": 1430,
+   "models": [
+    "PC-12/47E (825)",
+    "PC-12/45 (377)",
+    "PC-12/47 (125)",
+    "PC-12/47G (70)",
+    "PC-12 (33)"
+   ]
+  },
+  "eurocopter-ec135": {
+   "count": 397,
+   "models": [
+    "EC 135 P2+ (164)",
+    "EC135 P3 (53)",
+    "EC 135 T2+ (45)",
+    "EC135T3 (40)",
+    "EC 135 P2 (29)",
+    "EC135T2 (16)"
+   ]
+  },
+  "bell-206": {
+   "count": 1427,
+   "models": [
+    "206B (816)",
+    "206L-3 (157)",
+    "206L-1 (148)",
+    "206-L4 (119)",
+    "206L-4 (100)",
+    "206B-III (32)"
+   ]
+  },
+  "sikorsky-uh-60-black-hawk": {
+   "count": 381,
+   "models": [
+    "UH-60A (209)",
+    "UH-60L (162)",
+    "UH-60 (10)"
+   ]
+  },
+  "lockheed-l-1011-tristar": {
+   "count": 4,
+   "models": [
+    "L-1011-385-1 (2)",
+    "L-1011-385-1-15 (1)",
+    "L-1011-385-3 (1)"
+   ]
+  },
+  "mikoyan-gurevich-mig-21": {
+   "count": 22,
+   "models": [
+    "MIG 21 (10)",
+    "MIG 21 UM (9)",
+    "MIG-21F (1)",
+    "MIG 21MF (1)",
+    "MIG-21R (1)"
+   ]
+  },
+  "boeing-767": {
+   "count": 571,
+   "models": [
+    "767-300F (157)",
+    "767-34AF (59)",
+    "767-332 (46)",
+    "767-322 (36)",
+    "767-3S2F (32)",
+    "767-323 (27)"
+   ]
+  },
+  "cessna-208-caravan": {
+   "count": 968,
+   "models": [
+    "208B (813)",
+    "208 (154)",
+    "208A (1)"
+   ]
+  },
+  "airbus-a321": {
+   "count": 937,
+   "models": [
+    "A321-271NX (327)",
+    "A321-231 (278)",
+    "A321-211 (132)",
+    "A321-253NX (81)",
+    "A321-213 (64)",
+    "A321-271N (24)"
+   ]
+  },
+  "north-american-t-6-texan": {
+   "count": 118,
+   "models": [
+    "T-6G (108)",
+    "T-6D (5)",
+    "T6-G (1)",
+    "T-6D SNJ5 (1)",
+    "T-6C (1)",
+    "T 6D (1)"
+   ]
+  },
+  "aero-l-39-albatros": {
+   "count": 207,
+   "models": [
+    "L39C (100)",
+    "L-39 (61)",
+    "L-39ZA (25)",
+    "L-39 ALBATROS (11)",
+    "L-39ZO (5)",
+    "L-39C (3)"
+   ]
+  },
+  "bell-uh-1-iroquois": {
+   "count": 357,
+   "models": [
+    "UH-1H (276)",
+    "UH-1B (43)",
+    "UH-1V (10)",
+    "UH-1D (8)",
+    "UH-1E (6)",
+    "UH-1H (205) (3)"
+   ]
+  },
+  "airbus-a320-family": {
+   "count": 777,
+   "models": [
+    "A320-232 (297)",
+    "A320-214 (187)",
+    "A320-251N (117)",
+    "A320-271N (102)",
+    "A320-212 (41)",
+    "A320-233 (19)"
+   ]
+  },
+  "yakovlev-yak-3": {
+   "count": 8,
+   "models": [
+    "YAK-3M (4)",
+    "YAK-3U (1)",
+    "YAK 3UPW (1)",
+    "YAK 3 UPW (1)",
+    "YAK 3UR-2000 (1)"
+   ]
+  },
+  "douglas-c-47-skytrain": {
+   "count": 11,
+   "models": [
+    "C-47 (8)",
+    "C-47A (2)",
+    "C-47B (1)"
+   ]
+  },
+  "mil-mi-24": {
+   "count": 5,
+   "models": [
+    "MI-24D (5)"
+   ]
+  },
+  "airbus-a340": {
+   "count": 10,
+   "models": [
+    "A340-642 (4)",
+    "A340-600 (2)",
+    "A340-313 (2)",
+    "A340-300 (1)",
+    "A340-541 (1)"
+   ]
+  },
+  "north-american-b-25-mitchell": {
+   "count": 32,
+   "models": [
+    "B-25J (16)",
+    "B-25N (10)",
+    "B-25H (2)",
+    "B-25C (2)",
+    "B-25J-32-NC (1)",
+    "B-25D (1)"
+   ]
+  },
+  "douglas-dc-3": {
+   "count": 151,
+   "models": [
+    "DC3C (35)",
+    "DC3 (29)",
+    "DC3C-S1C3G (29)",
+    "DC3A (13)",
+    "DC3C-R-1830-90C (10)",
+    "DC3C 1830-94 (8)"
+   ]
+  },
+  "boeing-737": {
+   "count": 2830,
+   "models": [
+    "737-8 (620)",
+    "737-9 (285)",
+    "737-823 (279)",
+    "737-7H4 (230)",
+    "737-824 (135)",
+    "737-800 (135)"
+   ]
+  },
+  "north-american-p-51-mustang": {
+   "count": 141,
+   "models": [
+    "P-51D (108)",
+    "P-51C (6)",
+    "P-51K (6)",
+    "P51D-20-NT (3)",
+    "P-51D-20-NA (3)",
+    "P-51A (3)"
+   ]
+  },
+  "curtiss-p-40-warhawk": {
+   "count": 43,
+   "models": [
+    "P-40N (14)",
+    "P-40E (11)",
+    "P-40N-5 (4)",
+    "P40M (3)",
+    "P-40C (2)",
+    "P-40N-5CU (2)"
+   ]
+  },
+  "mikoyan-gurevich-mig-3": {
+   "count": 1,
+   "models": [
+    "MIG-3 (1)"
+   ]
+  },
+  "boeing-757": {
+   "count": 434,
+   "models": [
+    "757-24APF (75)",
+    "757-232 (61)",
+    "757-224 (40)",
+    "757-222 (38)",
+    "757-223 (22)",
+    "757-236 (20)"
+   ]
+  },
+  "agustawestland-aw109": {
+   "count": 10,
+   "models": [
+    "AW109SP (10)"
+   ]
+  },
+  "airbus-a380": {
+   "count": 4,
+   "models": [
+    "A380-841 (4)"
+   ]
+  },
+  "mil-mi-2": {
+   "count": 5,
+   "models": [
+    "MI-2 (5)"
+   ]
+  },
+  "airbus-a319": {
+   "count": 330,
+   "models": [
+    "A319-112 (82)",
+    "A319-132 (67)",
+    "A319-114 (58)",
+    "A319-131 (55)",
+    "A319-115 (42)",
+    "A319-111 (23)"
+   ]
+  },
+  "mcdonnell-douglas-dc-9": {
+   "count": 98,
+   "models": [
+    "DC-9-83(MD-83) (48)",
+    "DC-9-82(MD-82) (22)",
+    "DC-9-87 (13)",
+    "DC-9-33F (4)",
+    "DC-9-15F (3)",
+    "DC-9-32F (2)"
+   ]
+  },
+  "yakovlev-yak-9": {
+   "count": 6,
+   "models": [
+    "YAK-9U-M (5)",
+    "YAK-9 (1)"
+   ]
+  },
+  "mikoyan-gurevich-mig-15": {
+   "count": 18,
+   "models": [
+    "MIG 15UTI (13)",
+    "MIG 15 (2)",
+    "MIG-15BIS (2)",
+    "MIG 15 BIS (1)"
+   ]
+  },
+  "lockheed-c-130-hercules": {
+   "count": 22,
+   "models": [
+    "C-130H (14)",
+    "C-130A (8)"
+   ]
+  },
+  "boeing-777": {
+   "count": 353,
+   "models": [
+    "777-222 (52)",
+    "777-223 (47)",
+    "777F (46)",
+    "777-300ER (24)",
+    "777-FS2 (24)",
+    "777-224 (22)"
+   ]
+  },
+  "boeing-787-dreamliner": {
+   "count": 207,
+   "models": [
+    "787-9 (113)",
+    "787-8 (73)",
+    "787-10 (21)"
+   ]
+  },
+  "boeing-747": {
+   "count": 136,
+   "models": [
+    "747-47UF (15)",
+    "747-4B5F (11)",
+    "747-446 (10)",
+    "747-422 (8)",
+    "747-44AF (7)",
+    "747-46NF (5)"
+   ]
+  },
+  "airbus-a300": {
+   "count": 120,
+   "models": [
+    "A300 F4-622R (52)",
+    "A300 F4-605R (42)",
+    "A300 B4-622R (21)",
+    "A300 B4-605R (3)",
+    "A300 B4-622 (2)"
+   ]
+  },
+  "grumman-f4f-wildcat": {
+   "count": 1,
+   "models": [
+    "F4F-3 (1)"
+   ]
+  },
+  "boeing-b-17-flying-fortress": {
+   "count": 17,
+   "models": [
+    "B-17G (15)",
+    "B17-E (1)",
+    "B-17F (1)"
+   ]
+  },
+  "boeing-ch-47-chinook": {
+   "count": 35,
+   "models": [
+    "CH-47D (27)",
+    "CH-47F (4)",
+    "CH-47(JAX) (2)",
+    "CH47-414 (2)"
+   ]
+  },
+  "lockheed-p-38-lightning": {
+   "count": 15,
+   "models": [
+    "P-38L (6)",
+    "P-38J (2)",
+    "P-38L-5 (2)",
+    "P38F-5 (1)",
+    "P38F (1)",
+    "P-38L-5LO (1)"
+   ]
+  },
+  "douglas-a-26-invader": {
+   "count": 20,
+   "models": [
+    "A-26B (11)",
+    "A-26C (8)",
+    "A-26 (1)"
+   ]
+  },
+  "douglas-a-4-skyhawk": {
+   "count": 25,
+   "models": [
+    "A4D-2N (12)",
+    "A-4K (6)",
+    "A4N (6)",
+    "A4-B (1)"
+   ]
+  },
+  "mikoyan-mig-29": {
+   "count": 3,
+   "models": [
+    "MIG-29UB (3)"
+   ]
+  },
+  "boeing-stearman-model-75-kaydet": {
+   "count": 17,
+   "models": [
+    "75 (17)"
+   ]
+  },
+  "vought-f4u-corsair": {
+   "count": 23,
+   "models": [
+    "F4U-4 (13)",
+    "F4U-5 (5)",
+    "F4U-7 (2)",
+    "F4U-1 (2)",
+    "F4U-5NL (1)"
+   ]
+  },
+  "douglas-dc-2": {
+   "count": 2,
+   "models": [
+    "DC2 (2)"
+   ]
+  },
+  "bell-p-39-airacobra": {
+   "count": 4,
+   "models": [
+    "P39 (2)",
+    "P39-Q6 (1)",
+    "P-39F (1)"
+   ]
+  },
+  "mcdonnell-douglas-dc-10": {
+   "count": 26,
+   "models": [
+    "DC-10-30F (13)",
+    "DC-10-40 (6)",
+    "DC-10-30 (5)",
+    "DC-10-40F (1)",
+    "DC-10-30F (KDC-10) (1)"
+   ]
+  },
+  "mikoyan-gurevich-mig-17": {
+   "count": 3,
+   "models": [
+    "MIG-17F (1)",
+    "MIG 17 SHENGYANG F4 (1)",
+    "MIG-17 (1)"
+   ]
+  },
+  "lockheed-p-3-orion": {
+   "count": 16,
+   "models": [
+    "P3B (13)",
+    "P-3A (3)"
+   ]
+  },
+  "douglas-dc-6": {
+   "count": 16,
+   "models": [
+    "DC-6B (8)",
+    "DC-6A (7)",
+    "DC-6 (1)"
+   ]
+  },
+  "douglas-dc-8": {
+   "count": 9,
+   "models": [
+    "DC-8-73F (2)",
+    "DC-8-73 (2)",
+    "DC-8-72CF (1)",
+    "DC-8-63 (1)",
+    "DC-8-63F (1)",
+    "DC-8-72 (1)"
+   ]
+  },
+  "polikarpov-i-16": {
+   "count": 3,
+   "models": [
+    "I-16 TYPE 24 (3)"
+   ]
+  },
+  "boeing-727": {
+   "count": 32,
+   "models": [
+    "727-223 (8)",
+    "727-227 (4)",
+    "727-2S2F (2)",
+    "727-21 (2)",
+    "727-225 (2)",
+    "727-2H3 (2)"
+   ]
+  },
+  "north-american-f-86-sabre": {
+   "count": 10,
+   "models": [
+    "F-86F (7)",
+    "F-86A (2)",
+    "F86F (1)"
+   ]
+  },
+  "bell-uh-1n-twin-huey": {
+   "count": 24,
+   "models": [
+    "UH-1N (24)"
+   ]
+  },
+  "bell-ah-1-cobra": {
+   "count": 20,
+   "models": [
+    "AH-1F (13)",
+    "AH-1 COBRA (6)",
+    "AH-1S (1)"
+   ]
+  },
+  "vought-f-8-crusader": {
+   "count": 3,
+   "models": [
+    "F-8 (2)",
+    "F8P (1)"
+   ]
+  },
+  "north-american-f-100-super-sabre": {
+   "count": 5,
+   "models": [
+    "F-100F (4)",
+    "F-100C (1)"
+   ]
+  },
+  "grumman-f6f-hellcat": {
+   "count": 15,
+   "models": [
+    "F6F-5 (9)",
+    "F6F-3 (6)"
+   ]
+  },
+  "consolidated-b-24-liberator": {
+   "count": 1,
+   "models": [
+    "B-24J (1)"
+   ]
+  },
+  "airbus-a330": {
+   "count": 150,
+   "models": [
+    "A330-243 (39)",
+    "A330-941 (39)",
+    "A330-323 (22)",
+    "A330-343 (18)",
+    "A330-223 (12)",
+    "A330-302 (10)"
+   ]
+  },
+  "mikoyan-gurevich-mig-23": {
+   "count": 4,
+   "models": [
+    "MIG-23UB (3)",
+    "MIG 23 (1)"
+   ]
+  },
+  "antonov-an-2": {
+   "count": 17,
+   "models": [
+    "AN-2 (16)",
+    "AN-2 TP (1)"
+   ]
+  },
+  "mil-mi-8": {
+   "count": 2,
+   "models": [
+    "MI-8MTB-1 (1)",
+    "MI-8-MTV-1 (1)"
+   ]
+  },
+  "mcdonnell-douglas-md-11": {
+   "count": 104,
+   "models": [
+    "MD-11F (100)",
+    "MD-11 (4)"
+   ]
+  },
+  "republic-p-47-thunderbolt": {
+   "count": 17,
+   "models": [
+    "P-47D (10)",
+    "P-47 (4)",
+    "P47D-40-RA (2)",
+    "P-47N-20-RE (1)"
+   ]
+  },
+  "saab-340": {
+   "count": 9,
+   "models": [
+    "340A (8)",
+    "340B (1)"
+   ]
+  },
+  "airbus-c295": {
+   "count": 3,
+   "models": [
+    "C-295 (3)"
+   ]
+  },
+  "boeing-b-29-superfortress": {
+   "count": 3,
+   "models": [
+    "B-29 (3)"
+   ]
+  },
+  "douglas-a-20-havoc": {
+   "count": 2,
+   "models": [
+    "A-20G (2)"
+   ]
+  },
+  "polikarpov-po-2": {
+   "count": 4,
+   "models": [
+    "PO-2 (4)"
+   ]
+  },
+  "polikarpov-i-15": {
+   "count": 1,
+   "models": [
+    "I-15 BIS (1)"
+   ]
+  },
+  "northrop-f-5": {
+   "count": 41,
+   "models": [
+    "F-5E (26)",
+    "F 5F (9)",
+    "F-5B (4)",
+    "F-5A (2)"
+   ]
+  },
+  "airbus-a310": {
+   "count": 4,
+   "models": [
+    "A310-203 (2)",
+    "A310-222 (2)"
+   ]
+  },
+  "boeing-707": {
+   "count": 9,
+   "models": [
+    "707-338C (2)",
+    "707-321B (1)",
+    "707-323B (1)",
+    "707-3L6B (1)",
+    "707-351B (1)",
+    "707-3K1C (1)"
+   ]
+  },
+  "boeing-747-8": {
+   "count": 56,
+   "models": [
+    "747-8F (33)",
+    "747-87UF (11)",
+    "747-8B5 (4)",
+    "747-83QF (3)",
+    "747-85M (2)",
+    "747-8JA (1)"
+   ]
+  },
+  "boeing-717": {
+   "count": 111,
+   "models": [
+    "717-200 (111)"
+   ]
+  },
+  "airbus-a350": {
+   "count": 43,
+   "models": [
+    "A350-941 (43)"
+   ]
+  },
+  "northrop-p-61-black-widow": {
+   "count": 1,
+   "models": [
+    "P-61 (1)"
+   ]
+  },
+  "boeing-kc-135-stratotanker": {
+   "count": 5,
+   "models": [
+    "KC-135R (4)",
+    "KC 135 RG (1)"
+   ]
+  },
+  "lockheed-f-104-starfighter": {
+   "count": 2,
+   "models": [
+    "F-104A (1)",
+    "F-104S ASA-M (1)"
+   ]
+  },
+  "mcdonnell-douglas-f-4-phantom-ii": {
+   "count": 1,
+   "models": [
+    "F4D (1)"
+   ]
+  },
+  "nakajima-ki-43-hayabusa": {
+   "count": 1,
+   "models": [
+    "KI-43-1B (1)"
+   ]
+  },
+  "curtiss-sb2c-helldiver": {
+   "count": 1,
+   "models": [
+    "SB2C HELLDIVER (1)"
+   ]
+  },
+  "mcdonnell-douglas-f-15-eagle": {
+   "count": 4,
+   "models": [
+    "F-15D (3)",
+    "F-15B (1)"
+   ]
+  },
+  "mcdonnell-douglas-f-a-18-hornet": {
+   "count": 9,
+   "models": [
+    "FA-18B (5)",
+    "FA-18A (3)",
+    "FA-18D (1)"
+   ]
+  },
+  "boeing-737-next-generation": {
+   "family": "boeing-737"
+  },
+  "boeing-737-max": {
+   "family": "boeing-737"
+  },
+  "airbus-a330-mrtt": {
+   "family": "airbus-a330"
+  }
+ }
+}

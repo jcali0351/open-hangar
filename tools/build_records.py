@@ -16,6 +16,7 @@ AUTO_PHOTOS = R("data/photos_auto.json") if os.path.exists("data/photos_auto.jso
 AUTO_SHOWS = R("data/auto_shows.json") if os.path.exists("data/auto_shows.json") else {}
 if os.path.exists("data/commons_auto.json"): COMMONS.update(R("data/commons_auto.json"))
 PHOTOS = PHOTOS + AUTO_PHOTOS
+FAA = R("data/faa_counts.json") if os.path.exists("data/faa_counts.json") else {"types": {}, "as_of": ""}   # tools/faa_counts.py
 lab = lambda i: L.get(i, {}).get("label", "")
 NS = "Not sourced"
 
@@ -283,9 +284,17 @@ for f in F.values():
         "role": r, "manufacturer": ", ".join(makers), "country": ", ".join(countries), "first_flight": ff_text, "first_flight_iso": ffs[0]["v"] if ffs else "",
         "year": year, "era": f"{year // 10 * 10}s" if year else "", "engines": engines(f) or NS, "produced": built or NS, **spec,
         "icao": ICAO.get(t) or ", ".join(CAND.get(t, {}).get("icao", [])), "summary": " ".join(sent), "wiki_lead": lead(w.get("extract")), "wiki_url": w.get("url", ""),
-        "photos": [credit(p) for p in pics], "desc": f.get("desc", ""),
+        "photos": [credit(p) for p in pics], "desc": f.get("desc", ""), "faa": FAA["types"].get(slugify(name)) or {},
     })
 types.sort(key=lambda x: (list(CAT).index(x["category"]), x["year"] or 9999))
+by_slug = {x["slug"]: x for x in types}
+MONTHS_ = "January February March April May June July August September October November December".split()
+asof = FAA["as_of"] and f"{int(FAA['as_of'][8:10])} {MONTHS_[int(FAA['as_of'][5:7]) - 1]} {FAA['as_of'][:4]}"
+for x in types:
+    f = x.pop("faa")
+    if f.get("count"): x["us_register"] = f"{f['count']:,} (FAA registry, {asof})"; x["faa_models"] = f["models"]
+    elif f.get("family") and f["family"] in by_slug: x["us_register"] = f"Counted with the {by_slug[f['family']]['title']}"; x["faa_models"] = []
+    else: x["us_register"] = ""; x["faa_models"] = []
 
 
 ABBR = {"mar", "feb", "jan", "apr", "aug", "sept", "sep", "oct", "nov", "dec", "colo", "ft", "mo", "reg", "w", "st", "no", "mk", "u.s", "s.c", "d.c", "calif", "fla", "lt", "maj", "capt", "col", "gen", "sgt", "jr", "inc"}

@@ -52,7 +52,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Ho_Si_Minh_Magyarorsz%C3%A1gra_%C3%A9rkez%C3%A9se_1957._augusztus_5-%C3%A9n._Fortepan_101405.jpg"
    }
   ],
-  "desc": "1950 airliner family"
+  "desc": "1950 airliner family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Fokker F27 Friendship",
@@ -108,7 +110,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:2024_Milwaukee_Air_and_Water_Show_059_(United_States_Army_Golden_Knights_Parachute_Team_Fokker_F27_Friendship).jpg"
    }
   ],
-  "desc": "1955 airliner family"
+  "desc": "1955 airliner family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sud Aviation Caravelle",
@@ -167,7 +171,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:De_actrice_bij_aankomst,_met_in_haar_hand_een_zonnebril,_Bestanddeelnr_918-4654.jpg"
    }
   ],
-  "desc": "french twin-jet narrow-body airliner produced 1958–1972"
+  "desc": "french twin-jet narrow-body airliner produced 1958–1972",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing 707",
@@ -226,7 +232,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:5_5-10-87_N4451B_Miami_(53773603734).jpg"
    }
   ],
-  "desc": "1957 airliner family"
+  "desc": "1957 airliner family",
+  "us_register": "9 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "707-338C (2)",
+   "707-321B (1)",
+   "707-323B (1)",
+   "707-3L6B (1)",
+   "707-351B (1)",
+   "707-3K1C (1)"
+  ]
  },
  {
   "title": "Antonov An-12",
@@ -259,7 +274,9 @@
   ],
   "wiki_url": "https://en.wikipedia.org/wiki/Antonov_An-12",
   "photos": [],
-  "desc": "1957 airlifter family"
+  "desc": "1957 airlifter family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Douglas DC-8",
@@ -314,7 +331,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:KLM_krijgt_twee_DC_8_,_hier_in_vogelvlucht,_Bestanddeelnr_915-1408.jpg"
    }
   ],
-  "desc": "airliner family"
+  "desc": "airliner family",
+  "us_register": "9 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "DC-8-73F (2)",
+   "DC-8-73 (2)",
+   "DC-8-72CF (1)",
+   "DC-8-63 (1)",
+   "DC-8-63F (1)",
+   "DC-8-72 (1)"
+  ]
  },
  {
   "title": "Antonov An-24",
@@ -348,7 +374,9 @@
   ],
   "wiki_url": "https://en.wikipedia.org/wiki/Antonov_An-24",
   "photos": [],
-  "desc": "1959 transport aircraft family"
+  "desc": "1959 transport aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Tupolev Tu-124",
@@ -403,7 +431,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B0%D1%87%D1%8D%D1%80%D1%81%D0%BA._%D0%A2%D0%A3-124%D0%A8.jpg"
    }
   ],
-  "desc": "soviet first generation airliner"
+  "desc": "soviet first generation airliner",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing 727",
@@ -458,7 +488,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:140_8-10-86_N66732_(52923390840).jpg"
    }
   ],
-  "desc": "trijet narrow-body airliner (1963–1984)"
+  "desc": "trijet narrow-body airliner (1963–1984)",
+  "us_register": "32 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "727-223 (8)",
+   "727-227 (4)",
+   "727-2S2F (2)",
+   "727-21 (2)",
+   "727-225 (2)",
+   "727-2H3 (2)"
+  ]
  },
  {
   "title": "Tupolev Tu-134",
@@ -513,7 +552,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Tu-134,_Polish_Aviation_Museum,_39_Jana_Paw%C5%82a_II_Avenue,_Krak%C3%B3w,_Poland.jpg"
    }
   ],
-  "desc": "twin engined short range airliner"
+  "desc": "twin engined short range airliner",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Ilyushin Il-62",
@@ -561,7 +602,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Zrakoplov-restoran.JPG"
    }
   ],
-  "desc": "1963 airliner family"
+  "desc": "1963 airliner family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Antonov An-22",
@@ -602,7 +645,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Antonov_An-22_2.jpg"
    }
   ],
-  "desc": "1965 airlifter family"
+  "desc": "1965 airlifter family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "McDonnell Douglas DC-9",
@@ -659,7 +704,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:DC-9_AIRPLANE_WITH_THRUST_REVERSER_DEPLOYED_-_NARA_-_17470109.jpg"
    }
   ],
-  "desc": "1963 airliner family"
+  "desc": "1963 airliner family",
+  "us_register": "98 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "DC-9-83(MD-83) (48)",
+   "DC-9-82(MD-82) (22)",
+   "DC-9-87 (13)",
+   "DC-9-33F (4)",
+   "DC-9-15F (3)",
+   "DC-9-32F (2)"
+  ]
  },
  {
   "title": "De Havilland Canada DHC-6 Twin Otter",
@@ -715,7 +769,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Aeropuerto_Jalil_Hamer.jpg"
    }
   ],
-  "desc": "1965 utility aircraft family"
+  "desc": "1965 utility aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Yakovlev Yak-40",
@@ -763,7 +819,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Yak_40_di_Volandia_.jpg"
    }
   ],
-  "desc": "Soviet trijet airliner family"
+  "desc": "Soviet trijet airliner family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing 737",
@@ -820,7 +878,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Boeing_737_2.png"
    }
   ],
-  "desc": "1967 twin-engine jet-powered airliner family"
+  "desc": "1967 twin-engine jet-powered airliner family",
+  "us_register": "2,830 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "737-8 (620)",
+   "737-9 (285)",
+   "737-823 (279)",
+   "737-7H4 (230)",
+   "737-824 (135)",
+   "737-800 (135)"
+  ]
  },
  {
   "title": "Fokker F28 Fellowship",
@@ -876,7 +943,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Theater_Alam,_Baturraden,_Purwokerto_2015-03-23_01.jpg"
    }
   ],
-  "desc": "twin-engined jet airliner family 1967"
+  "desc": "twin-engined jet airliner family 1967",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Tupolev Tu-154",
@@ -931,7 +1000,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:BIRMINGHAM_07_MAY_1996_CZECH_AIR_FORCE_TUPOLEV_TU154_0601_(49893484488).jpg"
    }
   ],
-  "desc": "trijet airliner"
+  "desc": "trijet airliner",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Tupolev Tu-144",
@@ -987,7 +1058,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1969_CPA_3835_sheet_of_1_(Supersonic_Transport_Aircraft_Tupolev_Tu-144,_31.12.1968._Signs_of_the_Zodiac)_First_Day_cancelled.jpg"
    }
   ],
-  "desc": "Soviet supersonic airliner"
+  "desc": "Soviet supersonic airliner",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing 747",
@@ -1043,7 +1116,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Aircraft,_Luxembourg_(IMG_20210918_135345).jpg"
    }
   ],
-  "desc": "widebody airliner family (1968–2023)"
+  "desc": "widebody airliner family (1968–2023)",
+  "us_register": "136 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "747-47UF (15)",
+   "747-4B5F (11)",
+   "747-446 (10)",
+   "747-422 (8)",
+   "747-44AF (7)",
+   "747-46NF (5)"
+  ]
  },
  {
   "title": "Concorde",
@@ -1091,7 +1173,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Concorde_1_94-9-5_kix_(cropped).jpg"
    }
   ],
-  "desc": "British-French supersonic airliner (1969–2003)"
+  "desc": "British-French supersonic airliner (1969–2003)",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Antonov An-26",
@@ -1132,7 +1216,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Antonov_An-26B,_Air-Urga_JP7560169.jpg"
    }
   ],
-  "desc": "Soviet transport aircraft"
+  "desc": "Soviet transport aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Let L-410 Turbolet",
@@ -1188,7 +1274,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:L410_UR67199_6.jpg"
    }
   ],
-  "desc": "1969 twin-turboprop commuter airliner family"
+  "desc": "1969 twin-turboprop commuter airliner family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "McDonnell Douglas DC-10",
@@ -1247,7 +1335,15 @@
     "page": "https://commons.wikimedia.org/wiki/File:Overview_Of_Douglas_DC-10s._(8754194221).jpg"
    }
   ],
-  "desc": "airliner family"
+  "desc": "airliner family",
+  "us_register": "26 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "DC-10-30F (13)",
+   "DC-10-40 (6)",
+   "DC-10-30 (5)",
+   "DC-10-40F (1)",
+   "DC-10-30F (KDC-10) (1)"
+  ]
  },
  {
   "title": "Lockheed L-1011 TriStar",
@@ -1302,7 +1398,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:DOUGLAS_DC-9-40_-_LOCKHEED_TRI-STAR_L-1011_-_BELL_JET_RANGER_11_HELICOPTER_AIRCRAFT_-_NARA_-_17469830.jpg"
    }
   ],
-  "desc": "airliner family"
+  "desc": "airliner family",
+  "us_register": "4 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "L-1011-385-1 (2)",
+   "L-1011-385-1-15 (1)",
+   "L-1011-385-3 (1)"
+  ]
  },
  {
   "title": "Airbus A300",
@@ -1359,7 +1461,15 @@
     "page": "https://commons.wikimedia.org/wiki/File:Eager_Lion_2024_Hostage_Rescue_(8425766).jpg"
    }
   ],
-  "desc": "1972 jet airliner family"
+  "desc": "1972 jet airliner family",
+  "us_register": "120 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "A300 F4-622R (52)",
+   "A300 F4-605R (42)",
+   "A300 B4-622R (21)",
+   "A300 B4-605R (3)",
+   "A300 B4-622 (2)"
+  ]
  },
  {
   "title": "Yakovlev Yak-42",
@@ -1414,7 +1524,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D0%BE%D0%BB%D1%91%D1%82_%D0%AF%D0%9A-42%D0%94_%D0%B2%D0%BE%D0%B7%D0%BB%D0%B5_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F_%D0%90%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D0%B0_%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2.jpg"
    }
   ],
-  "desc": "Soviet three-engined mid-range airliner"
+  "desc": "Soviet three-engined mid-range airliner",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Antonov An-32",
@@ -1447,7 +1559,9 @@
   ],
   "wiki_url": "https://en.wikipedia.org/wiki/Antonov_An-32",
   "photos": [],
-  "desc": "airliner and military tactical transport aircraft by Antonov"
+  "desc": "airliner and military tactical transport aircraft by Antonov",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Ilyushin Il-86",
@@ -1490,7 +1604,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Il86_contrail.jpg"
    }
   ],
-  "desc": "airliner series"
+  "desc": "airliner series",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Antonov An-72",
@@ -1531,7 +1647,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Antonov_An-72S_Dvurekov-1.jpg"
    }
   ],
-  "desc": "transport aircraft"
+  "desc": "transport aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "McDonnell Douglas MD-80",
@@ -1583,7 +1701,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:(01)_A_tale_of_two_narrow-bodies_(2735757295)_(3).jpg"
    }
   ],
-  "desc": "1979 airliner family"
+  "desc": "1979 airliner family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "British Aerospace 146 (Avro RJ)",
@@ -1624,7 +1744,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:EI-RJU_Cityjet_British_Aerospace_Avro_RJ85,_takeoff_from_Schiphol_(EHAM-AMS)_runway_36L_pic2.JPG"
    }
   ],
-  "desc": "airliner family by Hawker-Siddeley"
+  "desc": "airliner family by Hawker-Siddeley",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing 767",
@@ -1683,7 +1805,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:BOEING_AIRPLANES_-_757_AND_767_-_NARA_-_17471050.jpg"
    }
   ],
-  "desc": "twinjet airliner family"
+  "desc": "twinjet airliner family",
+  "us_register": "571 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "767-300F (157)",
+   "767-34AF (59)",
+   "767-332 (46)",
+   "767-322 (36)",
+   "767-3S2F (32)",
+   "767-323 (27)"
+  ]
  },
  {
   "title": "Dornier 228",
@@ -1740,7 +1871,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:All_aboard_(36530476735).jpg"
    }
   ],
-  "desc": "twin turboprop transport aircraft family"
+  "desc": "twin turboprop transport aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing 757",
@@ -1802,7 +1935,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Delta_Boeing_757-200_N722TW_on_final_approach_at_Boston_(and_birds)_Dec_2024.jpg"
    }
   ],
-  "desc": "airliner family (1982–2005)"
+  "desc": "airliner family (1982–2005)",
+  "us_register": "434 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "757-24APF (75)",
+   "757-232 (61)",
+   "757-224 (40)",
+   "757-222 (38)",
+   "757-223 (22)",
+   "757-236 (20)"
+  ]
  },
  {
   "title": "Airbus A310",
@@ -1859,7 +2001,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Catalog_26_0007521_410881469_Piction_ID_-Airbus_A310_(55619857003).jpg"
    }
   ],
-  "desc": "1982 airliner family"
+  "desc": "1982 airliner family",
+  "us_register": "4 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "A310-203 (2)",
+   "A310-222 (2)"
+  ]
  },
  {
   "title": "De Havilland Canada Dash 8",
@@ -1914,7 +2061,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:FEMA_Administrator_Transported_to_Marathon_Florida_in_DHC-8_after_Hurricane_Irma_Destruction_(37223109755).jpg"
    }
   ],
-  "desc": "1983 airliner family"
+  "desc": "1983 airliner family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Saab 340",
@@ -1971,7 +2120,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Vee_H_Aviation_Saab_340_VH-VEQ_Canberra_2026_(01).jpg"
    }
   ],
-  "desc": "regional airliner family"
+  "desc": "regional airliner family",
+  "us_register": "9 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "340A (8)",
+   "340B (1)"
+  ]
  },
  {
   "title": "ATR 42",
@@ -2033,7 +2187,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:ATR_42-300_LV-CZJ.jpg"
    }
   ],
-  "desc": "regional twin-turboprop airliner family"
+  "desc": "regional twin-turboprop airliner family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Fokker 100",
@@ -2092,7 +2248,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Fokker_100_Stolwerk_Metaal_Breda.jpg"
    }
   ],
-  "desc": "1986 airliner"
+  "desc": "1986 airliner",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Airbus A320 family",
@@ -2137,7 +2295,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:AirAsia_-_Airbus_A320_-_9M-AGP_-_Now_Everyone_Can_Fly_Livery_-_KUL.jpg"
    }
   ],
-  "desc": "1987 jet airliner family by Airbus including the A318, A319, A320, A321 and ACJ series"
+  "desc": "1987 jet airliner family by Airbus including the A318, A319, A320, A321 and ACJ series",
+  "us_register": "777 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "A320-232 (297)",
+   "A320-214 (187)",
+   "A320-251N (117)",
+   "A320-271N (102)",
+   "A320-212 (41)",
+   "A320-233 (19)"
+  ]
  },
  {
   "title": "Antonov An-225 Mriya",
@@ -2179,7 +2346,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Antonov_An-225_Beltyukov-1.jpg"
    }
   ],
-  "desc": "Soviet heavy-duty transport turbojet aircraft"
+  "desc": "Soviet heavy-duty transport turbojet aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "ATR 72",
@@ -2237,7 +2406,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:ATR_72_G-LMTH_IMG_1024.jpg"
    }
   ],
-  "desc": "Regional twin-turboprop airliner Series"
+  "desc": "Regional twin-turboprop airliner Series",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Ilyushin Il-96",
@@ -2292,7 +2463,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%9B-96_%D0%BD%D0%B0%D0%B4_%D0%AF%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%BE%D0%BC_07.07.2026_(2).jpg"
    }
   ],
-  "desc": "airliner family"
+  "desc": "airliner family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Tupolev Tu-204",
@@ -2347,7 +2520,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-204S_-_MAKS2015part4-11.jpg"
    }
   ],
-  "desc": "airliner by Tupolev"
+  "desc": "airliner by Tupolev",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "McDonnell Douglas MD-11",
@@ -2404,7 +2579,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Final_approach_(2962326388).jpg"
    }
   ],
-  "desc": "airliner"
+  "desc": "airliner",
+  "us_register": "104 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "MD-11F (100)",
+   "MD-11 (4)"
+  ]
  },
  {
   "title": "Ilyushin Il-114",
@@ -2446,7 +2626,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BB%D1%8E%D1%88%D0%B8%D0%BD_%D0%98%D0%BB-114.jpg"
    }
   ],
-  "desc": "regional aeroplane"
+  "desc": "regional aeroplane",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Airbus A340",
@@ -2502,7 +2684,15 @@
     "page": "https://commons.wikimedia.org/wiki/File:Dresden,_Grenzstra%C3%9Fe_1,_Elbe_Flugzeugwerke_GmbH,_17.6.2.40-070586.jpg"
    }
   ],
-  "desc": "1991–2012 jet airliner family"
+  "desc": "1991–2012 jet airliner family",
+  "us_register": "10 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "A340-642 (4)",
+   "A340-600 (2)",
+   "A340-313 (2)",
+   "A340-300 (1)",
+   "A340-541 (1)"
+  ]
  },
  {
   "title": "Airbus A330",
@@ -2551,7 +2741,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Eurowings_Airbus_A330.jpg"
    }
   ],
-  "desc": "1992 twinjet airliner family by Airbus"
+  "desc": "1992 twinjet airliner family by Airbus",
+  "us_register": "150 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "A330-243 (39)",
+   "A330-941 (39)",
+   "A330-323 (22)",
+   "A330-343 (18)",
+   "A330-223 (12)",
+   "A330-302 (10)"
+  ]
  },
  {
   "title": "Airbus A321",
@@ -2593,7 +2792,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:JetBlue_A321_N970JB_on_approach_to_Boston_in_fog_at_night_Dec_2024.jpg"
    }
   ],
-  "desc": "airliner series, stretched series of the A320 family"
+  "desc": "airliner series, stretched series of the A320 family",
+  "us_register": "937 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "A321-271NX (327)",
+   "A321-231 (278)",
+   "A321-211 (132)",
+   "A321-253NX (81)",
+   "A321-213 (64)",
+   "A321-271N (24)"
+  ]
  },
  {
   "title": "Fokker 70",
@@ -2649,7 +2857,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:KLM_FLIGHT_KL1041_PHKZI_FOKKER_FK70_LIVERPOOL_TO_AMSTERDAM_JUNE_2011_(5904178427).jpg"
    }
   ],
-  "desc": "twin-engined jet airliner family"
+  "desc": "twin-engined jet airliner family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing 777",
@@ -2698,7 +2908,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:United_Boeing_777-200_N27015_MD1.jpg"
    }
   ],
-  "desc": "Wide-body twin-engine jet airliner (1994–present)"
+  "desc": "Wide-body twin-engine jet airliner (1994–present)",
+  "us_register": "353 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "777-222 (52)",
+   "777-223 (47)",
+   "777F (46)",
+   "777-300ER (24)",
+   "777-FS2 (24)",
+   "777-224 (22)"
+  ]
  },
  {
   "title": "Airbus Beluga",
@@ -2754,7 +2973,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Beluga,_Hamburg_(1X7A7988).jpg"
    }
   ],
-  "desc": "1994 outsize cargo aircraft"
+  "desc": "1994 outsize cargo aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Airbus A319",
@@ -2810,7 +3031,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:OE-LQE_AIRCRAFT_Airbus_A319-111_AIRLINE_easyJet_(1).jpg"
    }
   ],
-  "desc": "airliner series, shortened version of the A320 family"
+  "desc": "airliner series, shortened version of the A320 family",
+  "us_register": "330 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "A319-112 (82)",
+   "A319-132 (67)",
+   "A319-114 (58)",
+   "A319-131 (55)",
+   "A319-115 (42)",
+   "A319-111 (23)"
+  ]
  },
  {
   "title": "Boeing 737 Next Generation",
@@ -2859,7 +3089,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-700_N908WN_on_final_approach_to_Runway_27_at_Boston_during_sunset_3.jpg"
    }
   ],
-  "desc": "airliner family (1997–present)"
+  "desc": "airliner family (1997–present)",
+  "us_register": "Counted with the Boeing 737",
+  "faa_models": []
  },
  {
   "title": "Boeing 717",
@@ -2901,7 +3133,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Boeing_717-231_N927AT_Landing_on_Runway_22_at_Blue_Grass_Airport_in_2025.jpg"
    }
   ],
-  "desc": "1998 airliner series"
+  "desc": "1998 airliner series",
+  "us_register": "111 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "717-200 (111)"
+  ]
  },
  {
   "title": "Tupolev Tu-334",
@@ -2956,7 +3192,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:20090821_MAKS-2009_Airshow_18.jpg"
    }
   ],
-  "desc": "airplane"
+  "desc": "airplane",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Airbus A318",
@@ -2998,7 +3236,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:F-GUGO_Air_France_Airbus_A318-111,_landing_at_Schiphol_(AMS_-_EHAM),_Netherlands,_pic2.JPG"
    }
   ],
-  "desc": "2002 airliner series by Airbus"
+  "desc": "2002 airliner series by Airbus",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Embraer E-Jet family",
@@ -3048,7 +3288,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:KLM_Embraer_E175STD_(E75L)_PH-EXN_Landing_At_Amsterdam_Schipol_International_Airport.png"
    }
   ],
-  "desc": "twinjet regional airliner family"
+  "desc": "twinjet regional airliner family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Antonov An-148",
@@ -3081,7 +3323,9 @@
   ],
   "wiki_url": "https://en.wikipedia.org/wiki/Antonov_An-148",
   "photos": [],
-  "desc": "regional jet designed and built by Antonov"
+  "desc": "regional jet designed and built by Antonov",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Airbus A380",
@@ -3137,7 +3381,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:Lufthansa_A380_D-AIMC_and_Vision_of_the_Seas_at_Boston.jpg"
    }
   ],
-  "desc": "wide-body, double-deck, four-engine aircraft"
+  "desc": "wide-body, double-deck, four-engine aircraft",
+  "us_register": "4 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "A380-841 (4)"
+  ]
  },
  {
   "title": "Boeing 787 Dreamliner",
@@ -3185,7 +3433,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:Japan_Airlines_Boeing_787_JA876J_Singapore_2024_(01).jpg"
    }
   ],
-  "desc": "wide-body twin-engine jet airliner"
+  "desc": "wide-body twin-engine jet airliner",
+  "us_register": "207 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "787-9 (113)",
+   "787-8 (73)",
+   "787-10 (21)"
+  ]
  },
  {
   "title": "Boeing 747-8",
@@ -3242,7 +3496,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:%E7%BD%AE%E4%BA%8E%E5%B9%BF%E5%B7%9E%E6%B0%91%E8%88%AA%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%E8%8A%B1%E9%83%BD%E8%B5%A4%E5%9D%AD%E6%A0%A1%E5%8C%BA%E5%9B%BE%E4%B9%A6%E9%A6%86%E7%9A%84%E6%B3%A2%E9%9F%B3747-8%E7%BB%93%E6%9E%84%E5%9B%BE.jpg"
    }
   ],
-  "desc": "wide-body airliner"
+  "desc": "wide-body airliner",
+  "us_register": "56 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "747-8F (33)",
+   "747-87UF (11)",
+   "747-8B5 (4)",
+   "747-83QF (3)",
+   "747-85M (2)",
+   "747-8JA (1)"
+  ]
  },
  {
   "title": "Airbus A350",
@@ -3294,7 +3557,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:Paris_Air_Show_2019,_Le_Bourget_(SIAE9583).jpg"
    }
   ],
-  "desc": "2013-present family of long-range, wide-body jet airliners"
+  "desc": "2013-present family of long-range, wide-body jet airliners",
+  "us_register": "43 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "A350-941 (43)"
+  ]
  },
  {
   "title": "Airbus A320neo family",
@@ -3352,7 +3619,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Evening_over_the_Pyrenees_-_50950314948.jpg"
    }
   ],
-  "desc": "2014 airliner family by Airbus"
+  "desc": "2014 airliner family by Airbus",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Airbus A220",
@@ -3394,7 +3663,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Delta_A220-100_landing_in_the_fog_on_Runway_22L_at_Boston.jpg"
    }
   ],
-  "desc": "Airliner produced by Airbus and Bombardier"
+  "desc": "Airliner produced by Airbus and Bombardier",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing 737 MAX",
@@ -3449,7 +3720,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Boeing_737_MAX_groundings(12-03-19).png"
    }
   ],
-  "desc": "airliner family"
+  "desc": "airliner family",
+  "us_register": "Counted with the Boeing 737",
+  "faa_models": []
  },
  {
   "title": "Comac C919",
@@ -3499,7 +3772,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:C919_Victoria_Harbour_Air_Show.jpg"
    }
   ],
-  "desc": "narrow-body twinjet airliner"
+  "desc": "narrow-body twinjet airliner",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Yakovlev MC-21",
@@ -3555,7 +3830,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D1%91%D1%82_%D0%9C%D0%A1-21-300_(1).jpg"
    }
   ],
-  "desc": "a twin-engine short- to mid-range Russian jet airliner"
+  "desc": "a twin-engine short- to mid-range Russian jet airliner",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Beechcraft Twin Bonanza",
@@ -3596,7 +3873,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Beechcraft_Twin_Bonanza_-_A742435.jpg"
    }
   ],
-  "desc": "1949 executive aircraft family"
+  "desc": "1949 executive aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Cessna Citation family",
@@ -3638,7 +3917,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Cessna_Citation_5D4_8365_(52255475922).jpg"
    }
   ],
-  "desc": "business jet family"
+  "desc": "business jet family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Cessna 208 Caravan",
@@ -3684,7 +3965,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:1996_Flying_Bulls_'OE-EDM'_Cessna_208_Caravan_I,_Hangar_7,_Salzburg,_Austria_(Ank_Kumar,_Infosys_Limited)_04.jpg"
    }
   ],
-  "desc": "1982 utility aircraft family"
+  "desc": "1982 utility aircraft family",
+  "us_register": "968 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "208B (813)",
+   "208 (154)",
+   "208A (1)"
+  ]
  },
  {
   "title": "Gulfstream IV",
@@ -3733,7 +4020,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Gulfstream_G-IV_N316VB_BWI_MD1.jpg"
    }
   ],
-  "desc": "executive aircraft family by Gulfstream Aerospace"
+  "desc": "executive aircraft family by Gulfstream Aerospace",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Pilatus PC-12",
@@ -3781,7 +4070,15 @@
     "page": "https://commons.wikimedia.org/wiki/File:PC-12_Aircraft_Prepped_for_Takeoff_(GRC-2024-C-06717).jpg"
    }
   ],
-  "desc": "executive and utility transport aircraft"
+  "desc": "executive and utility transport aircraft",
+  "us_register": "1,430 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "PC-12/47E (825)",
+   "PC-12/45 (377)",
+   "PC-12/47 (125)",
+   "PC-12/47G (70)",
+   "PC-12 (33)"
+  ]
  },
  {
   "title": "Embraer Legacy 450/500 and Praetor 500/600",
@@ -3824,7 +4121,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Flexjet_Embraer_EMB-545_Praetor_500_(N446FX)_Landing_Runway_22_at_KLEX.jpg"
    }
   ],
-  "desc": "family of mid-size and super mid-size business jets"
+  "desc": "family of mid-size and super mid-size business jets",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Piper J-3 Cub",
@@ -3866,7 +4165,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Piper_Cub_J-3L-65_N3534E_FDK_MD1.jpg"
    }
   ],
-  "desc": "light aircraft family"
+  "desc": "light aircraft family",
+  "us_register": "3,698 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "J3C-65 (3,095)",
+   "J3L-65 (173)",
+   "J3F-65 (124)",
+   "J-3 (104)",
+   "J-3C (54)",
+   "J3C-85 (32)"
+  ]
  },
  {
   "title": "de Havilland Canada DHC-2 Beaver",
@@ -3907,7 +4215,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_DHC-2_Beaver,_Ketchikan,_Alaska,_Estados_Unidos,_2017-08-16,_DD_65.jpg"
    }
   ],
-  "desc": "1947 utility aircraft family by de Havilland Canada"
+  "desc": "1947 utility aircraft family by de Havilland Canada",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Cessna 172",
@@ -3955,7 +4265,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Cessna_172_LV-HGU.png"
    }
   ],
-  "desc": "1955 touring aircraft family"
+  "desc": "1955 touring aircraft family",
+  "us_register": "20,112 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "172M (3,492)",
+   "172S (3,060)",
+   "172N (3,057)",
+   "172 (1,741)",
+   "172P (1,088)",
+   "172K (996)"
+  ]
  },
  {
   "title": "Boeing 777X",
@@ -4011,7 +4330,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Paris_Air_Show_2019,_Le_Bourget_(SIAE8886).jpg"
    }
   ],
-  "desc": "variant of the Boeing 777"
+  "desc": "variant of the Boeing 777",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mikoyan-Gurevich MiG-17",
@@ -4066,7 +4387,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:1-MIG_17_-01A.jpg"
    }
   ],
-  "desc": "1950 fighter aircraft family"
+  "desc": "1950 fighter aircraft family",
+  "us_register": "3 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "MIG-17F (1)",
+   "MIG 17 SHENGYANG F4 (1)",
+   "MIG-17 (1)"
+  ]
  },
  {
   "title": "Hawker Hunter",
@@ -4121,7 +4448,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Gate_guardian,_RAF_Halton_-_geograph.org.uk_-_4299592.jpg"
    }
   ],
-  "desc": "fighter aircraft family by Hawker"
+  "desc": "fighter aircraft family by Hawker",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing B-52 Stratofortress",
@@ -4169,7 +4498,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Boeing_B-52_Stratofortress_flypass..._(50987155596).jpg"
    }
   ],
-  "desc": "bomber aircraft family"
+  "desc": "bomber aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Avro Vulcan",
@@ -4210,7 +4541,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Avro_Vulcan_and_B-52_over_Edwards_Air_Force_Base.jpg"
    }
   ],
-  "desc": "1952 strategic bomber family"
+  "desc": "1952 strategic bomber family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Tupolev Tu-95",
@@ -4267,7 +4600,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Tu-95Diag.jpg"
    }
   ],
-  "desc": "bomber aircraft family"
+  "desc": "bomber aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Tupolev Tu-16",
@@ -4302,7 +4637,9 @@
   ],
   "wiki_url": "https://en.wikipedia.org/wiki/Tupolev_Tu-16",
   "photos": [],
-  "desc": "bomber aircraft family by Tupolev"
+  "desc": "bomber aircraft family by Tupolev",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Handley Page Victor",
@@ -4358,7 +4695,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Handley_Page_Victor,_British_Strategic_Bomber_-_Tanker_-_NARA_-_17473966.jpg"
    }
   ],
-  "desc": "bomber aircraft family"
+  "desc": "bomber aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mikoyan-Gurevich MiG-19",
@@ -4399,7 +4738,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:0312_a_MiG-19S_preserved_at_Horni_Nemci_Czech_Republic_(3117339353).jpg"
    }
   ],
-  "desc": "1952 fighter aircraft"
+  "desc": "1952 fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "North American F-100 Super Sabre",
@@ -4454,7 +4795,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Military_Payment_Certificate_Dollar_MPC_Series_681.jpg"
    }
   ],
-  "desc": "1953 fighter aircraft family"
+  "desc": "1953 fighter aircraft family",
+  "us_register": "5 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "F-100F (4)",
+   "F-100C (1)"
+  ]
  },
  {
   "title": "Convair F-102 Delta Dagger",
@@ -4509,7 +4855,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:152d_Fighter-Interceptor_Squadron_F-102_Delta_Dagger_56-0981.jpg"
    }
   ],
-  "desc": "1953 interceptor aircraft family"
+  "desc": "1953 interceptor aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Douglas A-4 Skyhawk",
@@ -4558,7 +4906,14 @@
     "page": "https://commons.wikimedia.org/wiki/File:Skyhawk_operators.png"
    }
   ],
-  "desc": "1954 attack aircraft family by the Douglas Aircraft Company"
+  "desc": "1954 attack aircraft family by the Douglas Aircraft Company",
+  "us_register": "25 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "A4D-2N (12)",
+   "A-4K (6)",
+   "A4N (6)",
+   "A4-B (1)"
+  ]
  },
  {
   "title": "Lockheed U-2",
@@ -4600,7 +4955,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:A_U-2_Dragon_Lady_flies_over_the_Golden_Gate_Bridge_near_San_Francisco,_California,_Mar._23,_2016._The_U-2_is_capable_of_flying_at_altitudes_exceeding_70,000_ft.jpg"
    }
   ],
-  "desc": "1955 reconnaissance aircraft family by Lockheed"
+  "desc": "1955 reconnaissance aircraft family by Lockheed",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-7",
@@ -4641,7 +4998,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Su-7,_Polish_Aviation_Museum,_39_Jana_Paw%C5%82a_II_avenue,_Krak%C3%B3w,_Poland.jpg"
    }
   ],
-  "desc": "attack aircraft family by Sukhoi"
+  "desc": "attack aircraft family by Sukhoi",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Saab 35 Draken",
@@ -4696,7 +5055,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Saab_35_Draken_showing_it%27s_unique_silhouette_at_Kaivari_2017_Air_Show.jpg"
    }
   ],
-  "desc": "Swedish fighter aircraft"
+  "desc": "Swedish fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Vought F-8 Crusader",
@@ -4751,7 +5112,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Catalog_26_0008435_410896025_Piction_ID_-F-8_Crusader_(55619659971).jpg"
    }
   ],
-  "desc": "1955 fighter aircraft family by Ling-Temco-Vought"
+  "desc": "1955 fighter aircraft family by Ling-Temco-Vought",
+  "us_register": "3 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "F-8 (2)",
+   "F8P (1)"
+  ]
  },
  {
   "title": "Republic F-105 Thunderchief",
@@ -4806,7 +5172,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Repros_van_raketten,_ontploffingen_Atoombom_en_Hirosjhima,_Bestanddeelnr_909-0243.jpg"
    }
   ],
-  "desc": "1955 fighter-bomber aircraft family"
+  "desc": "1955 fighter-bomber aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mikoyan-Gurevich MiG-21",
@@ -4855,7 +5223,15 @@
     "page": "https://commons.wikimedia.org/wiki/File:Mig21_operators_in_2025.png"
    }
   ],
-  "desc": "Soviet fighter aircraft"
+  "desc": "Soviet fighter aircraft",
+  "us_register": "22 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "MIG 21 (10)",
+   "MIG 21 UM (9)",
+   "MIG-21F (1)",
+   "MIG 21MF (1)",
+   "MIG-21R (1)"
+  ]
  },
  {
   "title": "Lockheed F-104 Starfighter",
@@ -4910,7 +5286,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:E-3016.jpg"
    }
   ],
-  "desc": "1954 fighter aircraft family by Lockheed"
+  "desc": "1954 fighter aircraft family by Lockheed",
+  "us_register": "2 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "F-104A (1)",
+   "F-104S ASA-M (1)"
+  ]
  },
  {
   "title": "Dassault Mirage III",
@@ -4951,7 +5332,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Beynes_Mirage_III.jpg"
    }
   ],
-  "desc": "fighter aircraft family by Dassault"
+  "desc": "fighter aircraft family by Dassault",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Convair B-58 Hustler",
@@ -5007,7 +5390,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Convair_TB-58A_Hustler_55-0662.jpg"
    }
   ],
-  "desc": "1956 bomber aircraft family by Convair"
+  "desc": "1956 bomber aircraft family by Convair",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Convair F-106 Delta Dart",
@@ -5062,7 +5447,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:90130_Convair_QF-106A_Delta_Dart_(NASA_spec)_(49544739041).jpg"
    }
   ],
-  "desc": "1956 interceptor aircraft family"
+  "desc": "1956 interceptor aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-9",
@@ -5103,7 +5490,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Su-9B_VVS_museum.jpg"
    }
   ],
-  "desc": "1956 interceptor aircraft family by Sukhoi"
+  "desc": "1956 interceptor aircraft family by Sukhoi",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "English Electric Lightning",
@@ -5159,7 +5548,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Lightning_4_Ship_Event_-_Flickr_-_lynothehammer1978.jpg"
    }
   ],
-  "desc": "1957 interceptor aircraft family by English Electric"
+  "desc": "1957 interceptor aircraft family by English Electric",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "McDonnell Douglas F-4 Phantom II",
@@ -5214,7 +5605,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:McDonnell_Douglas_F-4_Phantom_II_-_03.jpg"
    }
   ],
-  "desc": "1958 fighter aircraft family"
+  "desc": "1958 fighter aircraft family",
+  "us_register": "1 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "F4D (1)"
+  ]
  },
  {
   "title": "Tupolev Tu-22",
@@ -5264,7 +5659,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D0%BF%D0%BE%D0%BB%D0%B5%D0%B2_%D0%A2%D1%83-22,_!_%D0%9F%D1%80%D0%BE%D1%87%D0%B5%D0%B5_-_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F_!_RP86986.jpg"
    }
   ],
-  "desc": "Soviet bomber aircraft"
+  "desc": "Soviet bomber aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-11",
@@ -5297,7 +5694,9 @@
   ],
   "wiki_url": "https://en.wikipedia.org/wiki/Sukhoi_Su-11",
   "photos": [],
-  "desc": "interceptor aircraft"
+  "desc": "interceptor aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Northrop F-5",
@@ -5352,7 +5751,14 @@
     "page": "https://commons.wikimedia.org/wiki/File:Dark_Paint,_Sharp_Purpose-_F-5_on_Joint_Base_Cape_Cod_(9172806).jpg"
    }
   ],
-  "desc": "1959 fighter aircraft family"
+  "desc": "1959 fighter aircraft family",
+  "us_register": "41 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "F-5E (26)",
+   "F 5F (9)",
+   "F-5B (4)",
+   "F-5A (2)"
+  ]
  },
  {
   "title": "Dassault Mirage IV",
@@ -5408,7 +5814,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:61_CH_AMD_Mirage_IVP_ERS_1_91_GASCOGNE_from_BA118_Mont_de_Marsan_(3114194268).jpg"
    }
   ],
-  "desc": "attack aircraft family by Dassault"
+  "desc": "attack aircraft family by Dassault",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Grumman A-6 Intruder",
@@ -5456,7 +5864,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Boeing_X-32_PAX_River_Naval_Air_Museum.jpg"
    }
   ],
-  "desc": "1960 attack aircraft family by the Grumman Corporation"
+  "desc": "1960 attack aircraft family by the Grumman Corporation",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-15",
@@ -5504,7 +5914,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB_%D0%B2_%D0%90%D0%B1%D1%80%D0%B0%D0%BC-%D0%9C%D1%8B%D1%81%D0%B5_3.JPG"
    }
   ],
-  "desc": "Soviet fighter aircraft"
+  "desc": "Soviet fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mikoyan-Gurevich MiG-25",
@@ -5560,7 +5972,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:MiG-25_Operators.png"
    }
   ],
-  "desc": "Soviet fighter aircraft family"
+  "desc": "Soviet fighter aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Lockheed SR-71 Blackbird",
@@ -5616,7 +6030,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Frontiers_of_Flight_Museum_December_2015_131_(Link_SR-71_simulator).jpg"
    }
   ],
-  "desc": "1964 reconnaissance aircraft family by Lockheed"
+  "desc": "1964 reconnaissance aircraft family by Lockheed",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "General Dynamics F-111 Aardvark",
@@ -5672,7 +6088,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Artist_Concept_of_F-111_1980.JPEG"
    }
   ],
-  "desc": "attack aircraft family"
+  "desc": "attack aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "North American XB-70 Valkyrie",
@@ -5728,7 +6146,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:United_States_Air_Force_-_North_American_XB-70A_Valkyrie_bomber_16_(53996098049).jpg"
    }
   ],
-  "desc": "strategic bomber"
+  "desc": "strategic bomber",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Lockheed AC-130",
@@ -5783,7 +6203,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:220421-F-FD742-0068_(52019589817).jpg"
    }
   ],
-  "desc": "attack aircraft series by Lockheed"
+  "desc": "attack aircraft series by Lockheed",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-17",
@@ -5833,7 +6255,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%83-17%D0%9C3,_%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%BE-%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%C2%AB%D0%9B%D0%B8%D0%BD%D0%B8%D1%8F_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0%C2%BB_(2).jpg"
    }
   ],
-  "desc": "attack aircraft family by Sukhoi"
+  "desc": "attack aircraft family by Sukhoi",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Dassault Mirage F1",
@@ -5889,7 +6313,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Current_and_former_operators_of_the_F1_no_legend.png"
    }
   ],
-  "desc": "fighter aircraft family by Dassault"
+  "desc": "fighter aircraft family by Dassault",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Chengdu J-7",
@@ -5944,7 +6370,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:2718_Bangladesh_Air_Force_F-7BGI._(39664755605).jpg"
    }
   ],
-  "desc": "Chinese license built version of Soviet Mikoyan-Gurevich MIG-21 fighter-interceptor"
+  "desc": "Chinese license built version of Soviet Mikoyan-Gurevich MIG-21 fighter-interceptor",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mikoyan-Gurevich MiG-23",
@@ -5993,7 +6421,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Laeroporto_di_Timi%C8%99oara,_vecchi_MIG-23.jpg"
    }
   ],
-  "desc": "Soviet multi-role combat aircraft family"
+  "desc": "Soviet multi-role combat aircraft family",
+  "us_register": "4 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "MIG-23UB (3)",
+   "MIG 23 (1)"
+  ]
  },
  {
   "title": "Saab 37 Viggen",
@@ -6048,7 +6481,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:FFV_AKANKAPSEL.png"
    }
   ],
-  "desc": "Swedish fighter aircraft"
+  "desc": "Swedish fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Hawker Siddeley Harrier",
@@ -6090,7 +6525,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:AV-8C_VMA-513_landing_at_NAS_Whiting_Field_1982.JPEG"
    }
   ],
-  "desc": "ground attack aircraft series by Hawker Siddeley, later British Aerospace"
+  "desc": "ground attack aircraft series by Hawker Siddeley, later British Aerospace",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "SEPECAT Jaguar",
@@ -6145,7 +6582,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:SEPECAT_Jaguar_operators.png"
    }
   ],
-  "desc": "attack aircraft family by SEPECAT"
+  "desc": "attack aircraft family by SEPECAT",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Aero L-39 Albatros",
@@ -6200,7 +6639,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:2024_Jet_and_Hellicopter.jpg"
    }
   ],
-  "desc": "trainer aircraft family by Aero"
+  "desc": "trainer aircraft family by Aero",
+  "us_register": "207 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "L39C (100)",
+   "L-39 (61)",
+   "L-39ZA (25)",
+   "L-39 ALBATROS (11)",
+   "L-39ZO (5)",
+   "L-39C (3)"
+  ]
  },
  {
   "title": "Tupolev Tu-22M",
@@ -6256,7 +6704,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Q-17_(5835209649).jpg"
    }
   ],
-  "desc": "bomber aircraft family by Tupolev"
+  "desc": "bomber aircraft family by Tupolev",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "IAI Kfir",
@@ -6311,7 +6761,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:IAI_Kfir_operators.png"
    }
   ],
-  "desc": "attack aircraft family by Israel Aircraft Industries"
+  "desc": "attack aircraft family by Israel Aircraft Industries",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Grumman F-14 Tomcat",
@@ -6366,7 +6818,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:F-14_Tomcat_at_Wings_of_Eagles_Discovery_Center.jpg"
    }
   ],
-  "desc": "fighter aircraft family by the Grumman Corporation"
+  "desc": "fighter aircraft family by the Grumman Corporation",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-24",
@@ -6415,7 +6869,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Soviet_Candid_Tanker,_and_SU-24_Fencers.png"
    }
   ],
-  "desc": "attack aircraft family by Sukhoi"
+  "desc": "attack aircraft family by Sukhoi",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mikoyan MiG-27",
@@ -6470,7 +6926,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:MiG_27_operators.png"
    }
   ],
-  "desc": "attack aircraft model by Mikoyan"
+  "desc": "attack aircraft model by Mikoyan",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Yakovlev Yak-38",
@@ -6525,7 +6983,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Aboard_the_soviet_aircraft_carrier_Kiev.JPEG"
    }
   ],
-  "desc": "Soviet carrier-capable fighter aircraft"
+  "desc": "Soviet carrier-capable fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Fairchild Republic A-10 Thunderbolt II",
@@ -6573,7 +7033,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:A-10_Highway_US_Michigan_2021_-_Landing.jpg"
    }
   ],
-  "desc": "attack aircraft family by Fairchild"
+  "desc": "attack aircraft family by Fairchild",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "McDonnell Douglas F-15 Eagle",
@@ -6615,7 +7077,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:F-15_ACTIVE_in_flight_over_DFRC_(EC93-42025-1).jpg"
    }
   ],
-  "desc": "US fighter aircraft"
+  "desc": "US fighter aircraft",
+  "us_register": "4 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "F-15D (3)",
+   "F-15B (1)"
+  ]
  },
  {
   "title": "Dassault/Dornier Alpha Jet",
@@ -6670,7 +7137,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Two_contracted_jets_prepare_for_a_flight_from_Marine_Corps_Air_Station_Cherry_Point,_N.C.,_May_16,_2013_130516-M-AF823-047.jpg"
    }
   ],
-  "desc": "trainer aircraft family by Dassault/Dornier"
+  "desc": "trainer aircraft family by Dassault/Dornier",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "General Dynamics F-16 Fighting Falcon",
@@ -6725,7 +7194,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Thunderbirds_fly_with_the_F-35A_Lightning_II_160505-F-HA566-080.jpg"
    }
   ],
-  "desc": "1974 multi-role combat aircraft family developed by General Dynamics and built by several manufacturers"
+  "desc": "1974 multi-role combat aircraft family developed by General Dynamics and built by several manufacturers",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Rockwell B-1 Lancer",
@@ -6774,7 +7245,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:B-1B_Lancer_aircraft_depart_for_conditioning_flight_(9680577).jpg"
    }
   ],
-  "desc": "strategic bomber aircraft family by Rockwell, later Boeing"
+  "desc": "strategic bomber aircraft family by Rockwell, later Boeing",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Panavia Tornado",
@@ -6822,7 +7295,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Arctic_Thunder_Open_House_at_Joint_Base_Elmendorf-Richardson_(JBER),_Alaska,_July_19,_2024_-_19.jpg"
    }
   ],
-  "desc": "family of military variable-geometry wing, tandem-seat, 2-jet engined multi-role combat aircraft"
+  "desc": "family of military variable-geometry wing, tandem-seat, 2-jet engined multi-role combat aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Antonov An-30",
@@ -6863,7 +7338,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:An-30_-_RA-26226.jpg"
    }
   ],
-  "desc": "1967 reconnaissance aircraft family"
+  "desc": "1967 reconnaissance aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "BAE Systems Hawk",
@@ -6919,7 +7396,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Saudi_Hawks91.jpg"
    }
   ],
-  "desc": "1974 military trainer aircraft family by Hawker-Siddeley"
+  "desc": "1974 military trainer aircraft family by Hawker-Siddeley",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Dassault-Breguet Super Étendard",
@@ -6968,7 +7447,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Dassault-Breguet_Super_%C3%89tendards_(8680133935).jpg"
    }
   ],
-  "desc": "attack aircraft model by Dassault"
+  "desc": "attack aircraft model by Dassault",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mikoyan MiG-31",
@@ -7024,7 +7505,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:MiG-31_Foxhound.jpg"
    }
   ],
-  "desc": "Soviet fighter aircraft family"
+  "desc": "Soviet fighter aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-25",
@@ -7080,7 +7563,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-25K,_8077_van_de_Tsjechische_luchtmacht_2193-006-082_0011.jpg"
    }
   ],
-  "desc": "Russian (Soviet) attack aircraft"
+  "desc": "Russian (Soviet) attack aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-27",
@@ -7122,7 +7607,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Su-27SM3_in_flight,_Celebration_of_the_100th_anniversary_of_Russian_Air_Force.jpg"
    }
   ],
-  "desc": "fighter aircraft family by Sukhoi"
+  "desc": "fighter aircraft family by Sukhoi",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mikoyan MiG-29",
@@ -7177,7 +7664,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:NASA_at_EAA_AirVenture_Oshkosh_(NHQ20260724_admin_0025).jpg"
    }
   ],
-  "desc": "fighter aircraft family by Mikoyan"
+  "desc": "fighter aircraft family by Mikoyan",
+  "us_register": "3 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "MIG-29UB (3)"
+  ]
  },
  {
   "title": "McDonnell Douglas F/A-18 Hornet",
@@ -7225,7 +7716,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Official_U.S._Navy_Imagery_-_Blue_Angel_F-A-18_Hornet_refueling_in_flight..jpg"
    }
   ],
-  "desc": "multi-role combat aircraft family by McDonnell Douglas"
+  "desc": "multi-role combat aircraft family by McDonnell Douglas",
+  "us_register": "9 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "FA-18B (5)",
+   "FA-18A (3)",
+   "FA-18D (1)"
+  ]
  },
  {
   "title": "Dassault Mirage 2000",
@@ -7280,7 +7777,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Operation_Kriegshammer_140716-Z-NI803-611.jpg"
    }
   ],
-  "desc": "fighter aircraft family by Dassault"
+  "desc": "fighter aircraft family by Dassault",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "McDonnell Douglas AV-8B Harrier II",
@@ -7335,7 +7834,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:AV-8B_Harrier_Lands_on_the_USS_Iwo_Jima_(LHD_7)_(8944959).jpg"
    }
   ],
-  "desc": "1978 V/STOL attack aircraft family by McDonnell Douglas/Boeing"
+  "desc": "1978 V/STOL attack aircraft family by McDonnell Douglas/Boeing",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Lockheed F-117 Nighthawk",
@@ -7391,7 +7892,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:F-117_Grey_Dragon.jpg"
    }
   ],
-  "desc": "single-seat, twin-engine stealth ground-attack aircraft"
+  "desc": "single-seat, twin-engine stealth ground-attack aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Tupolev Tu-160",
@@ -7446,7 +7949,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Illustration_showing_Soviet_Blackjack_and_Backfire_aircraft_coverage_from_Soviet_bases._%22Soviet_Military_Power,%22_1983,_Pages_25_-_DPLA_-_6231c437809f43bfef21156c600fa7bc.jpeg"
    }
   ],
-  "desc": "Russian strategic bomber aircraft"
+  "desc": "Russian strategic bomber aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Dassault Rafale",
@@ -7501,7 +8006,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:French_Air_Force_Dassault_Rafale_awaits_takeoff_from_Andersen_during_Northern_Edge_23-2.jpg"
    }
   ],
-  "desc": "French multi-role combat aircraft"
+  "desc": "French multi-role combat aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "McDonnell Douglas F-15E Strike Eagle",
@@ -7556,7 +8063,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:191205-F-YG657-1099.jpg"
    }
   ],
-  "desc": "1986 strike fighter aircraft model by McDonnell Douglas"
+  "desc": "1986 strike fighter aircraft model by McDonnell Douglas",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-33",
@@ -7612,7 +8121,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-33_Operators.png"
    }
   ],
-  "desc": "carrier-based interceptor version of the Su-27 fighter aircraft"
+  "desc": "carrier-based interceptor version of the Su-27 fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Saab JAS 39 Gripen",
@@ -7668,7 +8179,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Jas_39_Gripen_Anv%C3%A4ndare.png"
    }
   ],
-  "desc": "Swedish multirole fighter aircraft"
+  "desc": "Swedish multirole fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Northrop B-2 Spirit",
@@ -7717,7 +8230,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:B-2_Spirit_stealth_bomber_night_time_maintenance_in_Iceland_(7998080).jpg"
    }
   ],
-  "desc": "bomber aircraft family manufactured by Northrop"
+  "desc": "bomber aircraft family manufactured by Northrop",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-30",
@@ -7773,7 +8288,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-30MK_on_the_MAKS-2009_(01).jpg"
    }
   ],
-  "desc": "multi-role combat aircraft version of the Su-30 fighter aircraft"
+  "desc": "multi-role combat aircraft version of the Su-30 fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-34",
@@ -7822,7 +8339,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Sukhoi_Su-34_Beltyukov-1.jpg"
    }
   ],
-  "desc": "strike fighter version of the Su-27 fighter aircraft"
+  "desc": "strike fighter version of the Su-27 fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Eurofighter Typhoon",
@@ -7863,7 +8382,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Royal_Air_Force_Eurofighter_Typhoon_FGR.4_ZK344_Royal_International_Air_Tattoo_2025_02.jpg"
    }
   ],
-  "desc": "European multi-role combat aircraft family by Eurofighter GmbH"
+  "desc": "European multi-role combat aircraft family by Eurofighter GmbH",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing F/A-18E/F Super Hornet",
@@ -7904,7 +8425,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Farnborough_Airshow_2016_-_F-A-18E_(1).jpg"
    }
   ],
-  "desc": "multi-role combat aircraft series by Boeing"
+  "desc": "multi-role combat aircraft series by Boeing",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mitsubishi F-2",
@@ -7961,7 +8484,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:JASDF_F-2_with_USAF_jets_during_Cope_North_2023.jpg"
    }
   ],
-  "desc": "1995 Mitsubishi fighter aircraft"
+  "desc": "1995 Mitsubishi fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Yakovlev Yak-130",
@@ -8018,7 +8543,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Yak-130M_at_Dubai_Airshow_2025.jpg"
    }
   ],
-  "desc": "military trainer and light attack aircraft"
+  "desc": "military trainer and light attack aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Lockheed Martin F-22 Raptor",
@@ -8073,7 +8600,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:F-22_with_757_FTB_near_Edwards_AFB.jpg"
    }
   ],
-  "desc": "stealth aircraft developed by Lockheed Martin and Boeing"
+  "desc": "stealth aircraft developed by Lockheed Martin and Boeing",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Chengdu J-10",
@@ -8128,7 +8657,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:J-10_at_Changchun_Air_Show_20250920.jpg"
    }
   ],
-  "desc": "multi-role fighter aircraft family"
+  "desc": "multi-role fighter aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "HAL Tejas",
@@ -8185,7 +8716,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Airforce_pride.jpg"
    }
   ],
-  "desc": "aircraft family by the Aeronautical Development Agency and Hindustan Aeronautics Limited"
+  "desc": "aircraft family by the Aeronautical Development Agency and Hindustan Aeronautics Limited",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "KAI T-50 Golden Eagle",
@@ -8241,7 +8774,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Jets_over_Saemangeum_-_2023-08-02_-_WSJ_2023.jpg"
    }
   ],
-  "desc": "family of south korean trainer and light combat aircraft"
+  "desc": "family of south korean trainer and light combat aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "CAC/PAC JF-17 Thunder",
@@ -8296,7 +8831,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Operators.PNG"
    }
   ],
-  "desc": "fighter attack little dragón ( Xiaolong )"
+  "desc": "fighter attack little dragón ( Xiaolong )",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Lockheed Martin F-35 Lightning II",
@@ -8344,7 +8881,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:KC-135_Stratotanker_supports_F-35_Lightning_II_operations_(9703567).jpg"
    }
   ],
-  "desc": ""
+  "desc": "",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mikoyan MiG-35",
@@ -8399,7 +8938,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:MiG-35_prot_maks2019_3.jpg"
    }
   ],
-  "desc": "strike fighter aircraft"
+  "desc": "strike fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-35",
@@ -8448,7 +8989,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%83-35%D0%A1_%D0%90%D0%93%D0%92%D0%9F_%22%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D1%85_%D0%92%D0%B8%D1%82%D1%8F%D0%B7%D0%B5%D0%B9%22_%D1%81_%D0%B1%D0%BE%D0%B5%D0%B2%D0%BE%D0%B9_%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%BE%D0%B9_%D1%80%D0%B0%D0%BA%D0%B5%D1%82%D0%B0%D0%BC%D0%B8_%D0%A0-73.jpg"
    }
   ],
-  "desc": "upgraded series of the Su-27 fighter aircraft"
+  "desc": "upgraded series of the Su-27 fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-57",
@@ -8503,7 +9046,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%8357_%D0%BD%D0%B0_%D0%BC%D0%B0%D0%BA%D1%812021.jpg"
    }
   ],
-  "desc": "2010 fighter aircraft family by Sukhoi"
+  "desc": "2010 fighter aircraft family by Sukhoi",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Chengdu J-20",
@@ -8559,7 +9104,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Two_J-20s_at_CCAS2022_(20220827103418).jpg"
    }
   ],
-  "desc": "fighter aircraft developed by China"
+  "desc": "fighter aircraft developed by China",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Northrop Grumman B-21 Raider",
@@ -8614,7 +9161,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Artist_Rendering_B21_Bomber_Air_Force_Official.jpg"
    }
   ],
-  "desc": "bomber aircraft developed by Northrop Grumman"
+  "desc": "bomber aircraft developed by Northrop Grumman",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing F-47",
@@ -8670,7 +9219,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:F-47-artist-rendition.jpg"
    }
   ],
-  "desc": "stealth air superiority aircraft under development"
+  "desc": "stealth air superiority aircraft under development",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Lockheed C-130 Hercules",
@@ -8711,7 +9262,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Hercules_C-130_beach_landing_training_on_Lakolk_Beach,_Rømø.jpg"
    }
   ],
-  "desc": "1954 airlifter family"
+  "desc": "1954 airlifter family",
+  "us_register": "22 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "C-130H (14)",
+   "C-130A (8)"
+  ]
  },
  {
   "title": "Boeing KC-135 Stratotanker",
@@ -8745,7 +9301,12 @@
   ],
   "wiki_url": "https://en.wikipedia.org/wiki/Boeing_KC-135_Stratotanker",
   "photos": [],
-  "desc": "tanker aircraft family by Boeing"
+  "desc": "tanker aircraft family by Boeing",
+  "us_register": "5 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "KC-135R (4)",
+   "KC 135 RG (1)"
+  ]
  },
  {
   "title": "Lockheed P-3 Orion",
@@ -8794,7 +9355,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:P-3K2_Orion_(51032997338).jpg"
    }
   ],
-  "desc": "1958 maritime patrol aircraft family"
+  "desc": "1958 maritime patrol aircraft family",
+  "us_register": "16 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "P3B (13)",
+   "P-3A (3)"
+  ]
  },
  {
   "title": "Grumman E-2 Hawkeye",
@@ -8850,7 +9416,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Gruman_E-2_Hawkeye,_arm%C3%A9e_de_l%27air_fran%C3%A7aise.jpg"
    }
   ],
-  "desc": "carrier-capable airborne early warning aircraft family by the Grumman Corporation"
+  "desc": "carrier-capable airborne early warning aircraft family by the Grumman Corporation",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Lockheed C-5 Galaxy",
@@ -8906,7 +9474,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:220422-F-IT981-065_(52031738293).jpg"
    }
   ],
-  "desc": "American heavy military transport aircraft"
+  "desc": "American heavy military transport aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Ilyushin Il-76",
@@ -8962,7 +9532,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Iljuschin_Il-76_Airport_Rundu.jpg"
    }
   ],
-  "desc": "airlifter family by Ilyushin"
+  "desc": "airlifter family by Ilyushin",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Ilyushin Il-38",
@@ -9017,7 +9589,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:USAF_F-16C_intercept_Russian_Navy_IL-38_Alaska_240923-F-ZZ999-1002.jpg"
    }
   ],
-  "desc": "maritime patrol aircraft series"
+  "desc": "maritime patrol aircraft series",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing E-3 Sentry",
@@ -9059,7 +9633,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Boeing_E-3_Sentry_AWAC_(26251589403).jpg"
    }
   ],
-  "desc": "airborne early warning aircraft family"
+  "desc": "airborne early warning aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Beriev A-50",
@@ -9114,7 +9690,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Victory_day_-_panoramio_(4).jpg"
    }
   ],
-  "desc": "airborne early warning and control aircraft by Beriev"
+  "desc": "airborne early warning and control aircraft by Beriev",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "McDonnell Douglas KC-10 Extender",
@@ -9170,7 +9748,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:70_ARS_Refuels_F-35As_160711-F-HC633-066.jpg"
    }
   ],
-  "desc": "1980 tanker aircraft series"
+  "desc": "1980 tanker aircraft series",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Antonov An-124 Ruslan",
@@ -9211,7 +9791,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%BE%D0%B2_%D0%90%D0%BD-124_9773054055093,_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_-_%D0%94%D0%BE%D0%BC%D0%BE%D0%B4%D0%B5%D0%B4%D0%BE%D0%B2%D0%BE_RP2297.jpg"
    }
   ],
-  "desc": "airlifter series"
+  "desc": "airlifter series",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing C-17 Globemaster III",
@@ -9259,7 +9841,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:C-17_Globemaster_III_crews_prepare_for_takeoff_(8246258).jpg"
    }
   ],
-  "desc": "military transport aircraft series"
+  "desc": "military transport aircraft series",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Airbus C295",
@@ -9315,7 +9899,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:Paris_Air_Show_2017_Casa_C295_rear_ramp.jpg"
    }
   ],
-  "desc": "European twin-turboprop tactical military transport aircraft"
+  "desc": "European twin-turboprop tactical military transport aircraft",
+  "us_register": "3 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "C-295 (3)"
+  ]
  },
  {
   "title": "Airbus A330 MRTT",
@@ -9370,7 +9958,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Dny_NATO_2025_20250920_145556.jpg"
    }
   ],
-  "desc": "aerial refuelling tanker aircraft"
+  "desc": "aerial refuelling tanker aircraft",
+  "us_register": "Counted with the Airbus A330",
+  "faa_models": []
  },
  {
   "title": "Airbus A400M Atlas",
@@ -9426,7 +10016,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Bordenau_2026_-_Airbus_A400M_Atlas_-_by-RaBoe_030.jpg"
    }
   ],
-  "desc": "European four-engine turboprop military transport aircraft"
+  "desc": "European four-engine turboprop military transport aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing P-8 Poseidon",
@@ -9483,7 +10075,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Expeditionary_Fuel_(6513722).jpg"
    }
   ],
-  "desc": "maritime patrol aircraft family by Boeing"
+  "desc": "maritime patrol aircraft family by Boeing",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing KC-46 Pegasus",
@@ -9525,7 +10119,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:MG23-_KC-135_refuels_KC-46_(7917160).jpg"
    }
   ],
-  "desc": "military aerial refueling and strategic military transport aircraft"
+  "desc": "military aerial refueling and strategic military transport aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mil Mi-1",
@@ -9573,7 +10169,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Mi-1,_Polish_Aviation_Museum,_39_Jana_Paw%C5%82a_II_Avenue,_Krak%C3%B3w,_Poland.jpg"
    }
   ],
-  "desc": "utility helicopter family by Mil"
+  "desc": "utility helicopter family by Mil",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mil Mi-4",
@@ -9628,7 +10226,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Mi4_Puspenerbad.jpg"
    }
   ],
-  "desc": "1952 utility helicopter family"
+  "desc": "1952 utility helicopter family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Bell UH-1 Iroquois",
@@ -9669,7 +10269,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:USAF_UH-1_Iroquois_Huey_-_Curt_Gowdy_State_Park_-_37th_Helicopter_Squadron_-_F.E._Warren_Air_Force_Base.jpg"
    }
   ],
-  "desc": "1961 utility helicopter family by Bell"
+  "desc": "1961 utility helicopter family by Bell",
+  "us_register": "357 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "UH-1H (276)",
+   "UH-1B (43)",
+   "UH-1V (10)",
+   "UH-1D (8)",
+   "UH-1E (6)",
+   "UH-1H (205) (3)"
+  ]
  },
  {
   "title": "Mil Mi-6",
@@ -9724,7 +10333,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8-6_%D0%A3%D1%81%D0%B8%D0%BD%D1%81%D0%BA.jpg"
    }
   ],
-  "desc": "1957 transport helicopter family by Mil"
+  "desc": "1957 transport helicopter family by Mil",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Aérospatiale Alouette III",
@@ -9772,7 +10383,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Helicopter_over_Dnieper_-_panoramio.jpg"
    }
   ],
-  "desc": "utility helicopter family by Sud Aviation"
+  "desc": "utility helicopter family by Sud Aviation",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing CH-47 Chinook",
@@ -9820,7 +10433,14 @@
     "page": "https://commons.wikimedia.org/wiki/File:TF_Sandpiper_CH-47_Chinook_Maintenance_(8926163).jpg"
    }
   ],
-  "desc": "military transport helicopter family by Boeing Vertol"
+  "desc": "military transport helicopter family by Boeing Vertol",
+  "us_register": "35 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "CH-47D (27)",
+   "CH-47F (4)",
+   "CH-47(JAX) (2)",
+   "CH47-414 (2)"
+  ]
  },
  {
   "title": "Mil Mi-8",
@@ -9876,7 +10496,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Mi-8T_(14670816449).jpg"
    }
   ],
-  "desc": "family of Soviet transport helicopters"
+  "desc": "family of Soviet transport helicopters",
+  "us_register": "2 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "MI-8MTB-1 (1)",
+   "MI-8-MTV-1 (1)"
+  ]
  },
  {
   "title": "Mil Mi-2",
@@ -9931,7 +10556,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:MIL_MI-2_HELIFORCE_(52531821408).jpg"
    }
   ],
-  "desc": "utility helicopter family by Mil"
+  "desc": "utility helicopter family by Mil",
+  "us_register": "5 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "MI-2 (5)"
+  ]
  },
  {
   "title": "Bell 206",
@@ -9987,7 +10616,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:A0545_Tenerife,_Adeje_helicopter.jpg"
    }
   ],
-  "desc": "1962 utility helicopter family by Bell"
+  "desc": "1962 utility helicopter family by Bell",
+  "us_register": "1,427 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "206B (816)",
+   "206L-3 (157)",
+   "206L-1 (148)",
+   "206-L4 (119)",
+   "206L-4 (100)",
+   "206B-III (32)"
+  ]
  },
  {
   "title": "Bell AH-1 Cobra",
@@ -10042,7 +10680,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:20140313_SEL_visit_to_PY-do.jpg"
    }
   ],
-  "desc": "1965 attack helicopter family by Bell"
+  "desc": "1965 attack helicopter family by Bell",
+  "us_register": "20 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "AH-1F (13)",
+   "AH-1 COBRA (6)",
+   "AH-1S (1)"
+  ]
  },
  {
   "title": "Bell UH-1N Twin Huey",
@@ -10084,7 +10728,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:A_U.S._Air_Force_UH-1N_Huey_from_the_40th_Helicopter_Squadron_in_Limestone_Hills,_Montana,_November_19,_2025.jpg"
    }
   ],
-  "desc": "utility transport helicopter"
+  "desc": "utility transport helicopter",
+  "us_register": "24 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "UH-1N (24)"
+  ]
  },
  {
   "title": "Mil Mi-24",
@@ -10140,7 +10788,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:Szentkir%C3%A1lyszabadja,_Mil_Mi-24_helikopter,_eml%C3%A9km%C5%B1,_2.jpg"
    }
   ],
-  "desc": "attack helicopter family by Mil"
+  "desc": "attack helicopter family by Mil",
+  "us_register": "5 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "MI-24D (5)"
+  ]
  },
  {
   "title": "AgustaWestland AW109",
@@ -10195,7 +10847,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:Santiago,_police_in_the_sky_(9402404295).jpg"
    }
   ],
-  "desc": "1971 utility helicopter family by Agusta"
+  "desc": "1971 utility helicopter family by Agusta",
+  "us_register": "10 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "AW109SP (10)"
+  ]
  },
  {
   "title": "Kamov Ka-27",
@@ -10250,7 +10906,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Admiral_Vinogradov_-_Ka-27_Helicopter_Rear_Right_Side.jpg"
    }
   ],
-  "desc": "anti-submarine helicopter family by Kamov"
+  "desc": "anti-submarine helicopter family by Kamov",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sikorsky UH-60 Black Hawk",
@@ -10300,7 +10958,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:1st_Armored_Division_UH-60_Black_Hawk_Crews_Conduct_Aerial_Gunnery_in_Bulgaria_(9273652).jpg"
    }
   ],
-  "desc": "series of military utility transport helicopters"
+  "desc": "series of military utility transport helicopters",
+  "us_register": "381 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "UH-60A (209)",
+   "UH-60L (162)",
+   "UH-60 (10)"
+  ]
  },
  {
   "title": "Eurocopter AS350 Écureuil",
@@ -10356,7 +11020,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:AERO_Friedrichshafen_2018,_Friedrichshafen_(1X7A4717).jpg"
    }
   ],
-  "desc": "1974 single-engine helicopter series by Aérospatiale (now Airbus Helicopters)"
+  "desc": "1974 single-engine helicopter series by Aérospatiale (now Airbus Helicopters)",
+  "us_register": "944 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "AS350B3 (410)",
+   "AS 350 B3 (174)",
+   "AS 350 B2 (143)",
+   "AS350B2 (67)",
+   "AS 350B3 (58)",
+   "AS350BA (22)"
+  ]
  },
  {
   "title": "Boeing AH-64 Apache",
@@ -10404,7 +11077,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Attack_helicopter_landing_(51736307144).jpg"
    }
   ],
-  "desc": "1975 attack helicopter family by Hughes"
+  "desc": "1975 attack helicopter family by Hughes",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mil Mi-17",
@@ -10459,7 +11134,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Mil_Mi-171Sh_Hip_5D4_8864_(52255419987).jpg"
    }
   ],
-  "desc": "family of Russian military transport helicopters"
+  "desc": "family of Russian military transport helicopters",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mil Mi-26",
@@ -10514,7 +11191,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Mi-26_-_MAKS-2013Firstpixflights18.jpg"
    }
   ],
-  "desc": "1977 transport helicopter family by Mil"
+  "desc": "1977 transport helicopter family by Mil",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sikorsky SH-60 Seahawk",
@@ -10570,7 +11249,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:170113-N-UM082-003_(32459837285).jpg"
    }
   ],
-  "desc": "anti-submarine helicopter family by the Sikorsky Aircraft Corporation"
+  "desc": "anti-submarine helicopter family by the Sikorsky Aircraft Corporation",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mil Mi-28",
@@ -10625,7 +11306,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:2021._%D0%A1%D0%B0%D0%BC%D0%B1%D0%B5%D0%BA%D1%81%D0%BA%D0%B8%D0%B5_%D0%B2%D1%8B%D1%81%D0%BE%D1%82%D1%8B_DSC_6801.jpg"
    }
   ],
-  "desc": "1982 attack helicopter family by Mil"
+  "desc": "1982 attack helicopter family by Mil",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Kamov Ka-50",
@@ -10682,7 +11365,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Ka-50.jpg"
    }
   ],
-  "desc": "attack helicopter series by Kamov"
+  "desc": "attack helicopter series by Kamov",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Agusta A129 Mangusta",
@@ -10737,7 +11422,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Agusta_A129_Mangusta.JPG"
    }
   ],
-  "desc": "attack helicopter family by Agusta"
+  "desc": "attack helicopter family by Agusta",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Bell–Boeing V-22 Osprey",
@@ -10792,7 +11479,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:CV-22_Osprey_conducts_emergency_landing_training_(6398153).jpg"
    }
   ],
-  "desc": "military tilt-rotor aircraft family by Bell Helicopters and Boeing"
+  "desc": "military tilt-rotor aircraft family by Bell Helicopters and Boeing",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Robinson R44",
@@ -10834,7 +11523,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:Helicóptero_Robinson_R44,_Parque_estatal_Chugach,_Alaska,_Estados_Unidos,_2017-08-22,_DD_126.jpg"
    }
   ],
-  "desc": "family of light helicopter"
+  "desc": "family of light helicopter",
+  "us_register": "1,863 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "R44 II (1,323)",
+   "R44 (535)",
+   "R44 ASTRO (5)"
+  ]
  },
  {
   "title": "Eurocopter Tiger",
@@ -10890,7 +11585,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:P1080921_(15206527279).jpg"
    }
   ],
-  "desc": "European four bladed, twin engine, attack helicopter"
+  "desc": "European four bladed, twin engine, attack helicopter",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Eurocopter EC135",
@@ -10945,7 +11642,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:A_I_R_B_U_S_(32811939405).jpg"
    }
   ],
-  "desc": "utility helicopter by Eurocopter, later Airbus Helicopters"
+  "desc": "utility helicopter by Eurocopter, later Airbus Helicopters",
+  "us_register": "397 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "EC 135 P2+ (164)",
+   "EC135 P3 (53)",
+   "EC 135 T2+ (45)",
+   "EC135T3 (40)",
+   "EC 135 P2 (29)",
+   "EC135T2 (16)"
+  ]
  },
  {
   "title": "NHIndustries NH90",
@@ -11000,7 +11706,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:NH90_TTH_%26_Friends_5D4_8505_(52256409208).jpg"
    }
   ],
-  "desc": "family of military helicopters"
+  "desc": "family of military helicopters",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Eurocopter EC145 and Airbus H145",
@@ -11049,7 +11757,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Airbus_Helicopter_H145_I-LEAF,_in_decollo.jpg"
    }
   ],
-  "desc": "series of utility helicopters"
+  "desc": "series of utility helicopters",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sikorsky Ilya Muromets",
@@ -11090,7 +11800,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0_%D0%B8_%D1%8D%D0%BA%D0%B8%D0%BF%D0%B0%D0%B6_%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D1%91%D1%82%D0%B0_%D0%98%D0%BB%D1%8C%D1%8F_%D0%9C%D1%83%D1%80%D0%BE%D0%BC%D0%B5%D1%86_XVI.jpg"
    }
   ],
-  "desc": "Russian Airplane"
+  "desc": "Russian Airplane",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sopwith Camel",
@@ -11146,7 +11858,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:111-SC-24224_-_NARA_-_55208055.jpg"
    }
   ],
-  "desc": "1917 fighter biplane family by Sopwith"
+  "desc": "1917 fighter biplane family by Sopwith",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Fokker Dr.I",
@@ -11201,7 +11915,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:111-SC-11816_-_NARA_-_55183755.jpg"
    }
   ],
-  "desc": ""
+  "desc": "",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Fokker D.VII",
@@ -11256,7 +11972,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:111-SC-24879_-_NARA_-_55209370.jpg"
    }
   ],
-  "desc": "1918 fighter aircraft model by Fokker"
+  "desc": "1918 fighter aircraft model by Fokker",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Polikarpov Po-2",
@@ -11305,7 +12023,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE2%D0%B2_%D0%BD%D0%B5%D0%B1%D0%B5.jpg"
    }
   ],
-  "desc": "1928 utility aircraft series by Polikarpov; 30,000 built over 30 years"
+  "desc": "1928 utility aircraft series by Polikarpov; 30,000 built over 30 years",
+  "us_register": "4 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "PO-2 (4)"
+  ]
  },
  {
   "title": "De Havilland Tiger Moth",
@@ -11360,7 +12082,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_DH.82A_Tiger_Moth_(5969589840).jpg"
    }
   ],
-  "desc": "1930s British military trainer aircraft"
+  "desc": "1930s British military trainer aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Junkers Ju 52",
@@ -11416,7 +12140,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Duitse_soldaten_in_een_vliegtuig,_NG-2007-5-5.jpg"
    }
   ],
-  "desc": "German transport aircraft"
+  "desc": "German transport aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Polikarpov I-16",
@@ -11464,7 +12190,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:Polikarpov_I-16._%D0%98-16_%D0%9F%D0%BE%D0%BB%D0%B8%D0%BA%D0%B0%D1%80%D0%BF%D0%BE%D0%B2%D0%B0.jpg"
    }
   ],
-  "desc": "Soviet fighter aircraft"
+  "desc": "Soviet fighter aircraft",
+  "us_register": "3 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "I-16 TYPE 24 (3)"
+  ]
  },
  {
   "title": "Polikarpov I-15",
@@ -11519,7 +12249,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:Polikarpov_I-15._%D0%98%D1%81%D1%82%D1%80%D0%B5%D0%B1%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%D0%9F%D0%BE%D0%BB%D0%B8%D0%BA%D0%B0%D1%80%D0%BF%D0%BE%D0%B2%D0%B0_%D0%98-15.jpg"
    }
   ],
-  "desc": "Soviet fighter aircraft"
+  "desc": "Soviet fighter aircraft",
+  "us_register": "1 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "I-15 BIS (1)"
+  ]
  },
  {
   "title": "Boeing-Stearman Model 75 Kaydet",
@@ -11560,7 +12294,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:Boeing_Stearman_N2-S_biplane_flying_over_historic_Castillo_de_San_Marcos_St._Augustine_Florida.jpg"
    }
   ],
-  "desc": "training aircraft family by Stearman, a subsidiary of Boeing"
+  "desc": "training aircraft family by Stearman, a subsidiary of Boeing",
+  "us_register": "17 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "75 (17)"
+  ]
  },
  {
   "title": "Dornier Do 17",
@@ -11616,7 +12354,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Dornier_Do_17_E-1,_III._KG_155_(9._Staffel)_Jan._1939_(1).jpg"
    }
   ],
-  "desc": "1934 bomber aircraft family by Dornier"
+  "desc": "1934 bomber aircraft family by Dornier",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Fairey Swordfish",
@@ -11671,7 +12411,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:HMS_Ark_Royal_h85716.jpg"
    }
   ],
-  "desc": "1934 carrier-based torpedo bomber family"
+  "desc": "1934 carrier-based torpedo bomber family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Gloster Gladiator",
@@ -11726,7 +12468,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Gloster-Gladiator-on-Mjosa-1.jpg"
    }
   ],
-  "desc": "1934 fighter aircraft family by Gloster"
+  "desc": "1934 fighter aircraft family by Gloster",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Douglas DC-2",
@@ -11781,7 +12525,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:Swissair-Linienpilot_Hans_Ernst_vor_einer_Douglas_DC-2_in_D%C3%BCbendorf.jpg"
    }
   ],
-  "desc": "1934 airliner family"
+  "desc": "1934 airliner family",
+  "us_register": "2 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "DC2 (2)"
+  ]
  },
  {
   "title": "Boeing B-17 Flying Fortress",
@@ -11836,7 +12584,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:Boeing_B-17G_Flying_Fortress_124485_DF-A_and_Supermarine_Spitfire_Mk_LFXVIe_WZ-RR_Duxford_Flying_Evening_2024_01.jpg"
    }
   ],
-  "desc": "1935 bomber aircraft family by Boeing"
+  "desc": "1935 bomber aircraft family by Boeing",
+  "us_register": "17 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "B-17G (15)",
+   "B17-E (1)",
+   "B-17F (1)"
+  ]
  },
  {
   "title": "Douglas DC-3",
@@ -11888,7 +12642,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Douglas_DC-3_1937_(48233530911).jpg"
    }
   ],
-  "desc": "1935 airliner family"
+  "desc": "1935 airliner family",
+  "us_register": "151 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "DC3C (35)",
+   "DC3 (29)",
+   "DC3C-S1C3G (29)",
+   "DC3A (13)",
+   "DC3C-R-1830-90C (10)",
+   "DC3C 1830-94 (8)"
+  ]
  },
  {
   "title": "Hawker Hurricane",
@@ -11930,7 +12693,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Hawker_Hurricane_Mk.XIIA_(No._5429),_August_2019.jpg"
    }
   ],
-  "desc": "1935 fighter aircraft family by Hawker"
+  "desc": "1935 fighter aircraft family by Hawker",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "North American T-6 Texan",
@@ -11971,7 +12736,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:North_American_T-6-Texan_Airpower_2011_07.jpg"
    }
   ],
-  "desc": "1935 trainer aircraft family by North American Aviation"
+  "desc": "1935 trainer aircraft family by North American Aviation",
+  "us_register": "118 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "T-6G (108)",
+   "T-6D (5)",
+   "T6-G (1)",
+   "T-6D SNJ5 (1)",
+   "T-6C (1)",
+   "T 6D (1)"
+  ]
  },
  {
   "title": "Messerschmitt Bf 109",
@@ -12026,7 +12800,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:SC_196210_-_Record_coverage_of_railyards_in_Nurnberg,_Germany._Much_vital_equipment_was_held_up_or_destroyed_in_the_railyards._Here%27s_a_plane_that_will_never_harass_our_troops._(51991650204).jpg"
    }
   ],
-  "desc": "German fighter aircraft"
+  "desc": "German fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Junkers Ju 87",
@@ -12082,7 +12858,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Destroyed_German_Junkers_Ju_87_at_Comiso_airfield,_Sicily_(Italy),_25_July_1943_(342-FH-3A27160-80326AC).jpg"
    }
   ],
-  "desc": "German dive bomber aircraft"
+  "desc": "German dive bomber aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Heinkel He 111",
@@ -12137,7 +12915,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Alfred_Keller_in_Mensuvaara_(SA-kuva_104625).jpg"
    }
   ],
-  "desc": "German bomber aircraft"
+  "desc": "German bomber aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Consolidated PBY Catalina",
@@ -12192,7 +12972,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Lorena_Craig_is_a_cowler_under_civil_service_at_the_Naval_Air_Base,_Corpus_Christi1a34884v.jpg"
    }
   ],
-  "desc": "maritime patrol flying boat family"
+  "desc": "maritime patrol flying boat family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Bristol Blenheim",
@@ -12248,7 +13030,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:A.M._T1082_R1083_radio_Bristol_Blenheim.JPG"
    }
   ],
-  "desc": "British multi-role combat aircraft"
+  "desc": "British multi-role combat aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Morane-Saulnier M.S.406",
@@ -12303,7 +13087,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Potez_63_%26_Morane_MS.406.jpg"
    }
   ],
-  "desc": "French fighter aircraft"
+  "desc": "French fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Supermarine Spitfire",
@@ -12344,7 +13130,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Supermarine_Spitfire_LF.XVIe_‘TE311’_(34493436116).jpg"
    }
   ],
-  "desc": "British fighter aircraft"
+  "desc": "British fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Junkers Ju 88",
@@ -12399,7 +13187,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Schonnefeld,Ju88,Fliegergrab,Dessau_(2010).jpg"
    }
   ],
-  "desc": "German bomber aircraft"
+  "desc": "German bomber aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Messerschmitt Bf 110",
@@ -12454,7 +13244,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Abandoned_German_Messerschmitt_Bf_110_of_ZG_26_in_North_Africa,_circa_in_early_1943_(342-FH-3A28595-D23276AC).jpg"
    }
   ],
-  "desc": "German heavy fighter"
+  "desc": "German heavy fighter",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Vickers Wellington",
@@ -12502,7 +13294,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Vickers_Wellington_-_Royal_Air_Force_Operations_in_North_Africa,_1939-1943._CM501.jpg"
    }
   ],
-  "desc": "twin-enginded medium bomber family, 1936"
+  "desc": "twin-enginded medium bomber family, 1936",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Fieseler Fi 156 Storch",
@@ -12558,7 +13352,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Fieseler_Fi_156_Storch_(SA-kuva_48792).jpg"
    }
   ],
-  "desc": "liaison aircraft"
+  "desc": "liaison aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Grumman F4F Wildcat",
@@ -12613,7 +13409,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:F4F_VF-6_taking_off_from_USS_Enterprise_(CV-6)_1942.jpg"
    }
   ],
-  "desc": "1937 fighter aircraft family by the Grumman Corporation"
+  "desc": "1937 fighter aircraft family by the Grumman Corporation",
+  "us_register": "1 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "F4F-3 (1)"
+  ]
  },
  {
   "title": "Nakajima B5N",
@@ -12668,7 +13468,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Japanese_plane_leaves_Shokaku-Pearl_Harbor.jpg"
    }
   ],
-  "desc": "1937 attack aircraft family by Nakajima; Japan's primary carrier torpedo bomber in service at the start of World War II"
+  "desc": "1937 attack aircraft family by Nakajima; Japan's primary carrier torpedo bomber in service at the start of World War II",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Brewster F2A Buffalo",
@@ -12701,7 +13503,9 @@
   ],
   "wiki_url": "https://en.wikipedia.org/wiki/Brewster_F2A_Buffalo",
   "photos": [],
-  "desc": "1937 fighter aircraft family by Brewster"
+  "desc": "1937 fighter aircraft family by Brewster",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-2",
@@ -12756,7 +13560,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Meylus_I.I._6.jpg"
    }
   ],
-  "desc": "Soviet bomber-reconnaissance aircraft"
+  "desc": "Soviet bomber-reconnaissance aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Lockheed Hudson",
@@ -12798,7 +13604,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Lockheed_A-29s_over_Alaska_Feb_1942.jpg"
    }
   ],
-  "desc": "1938 multi-role military aircraft family"
+  "desc": "1938 multi-role military aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Curtiss P-40 Warhawk",
@@ -12854,7 +13662,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Flying_Tigers_helmet_161229-F-NI493-001.jpg"
    }
   ],
-  "desc": "1938 fighter aircraft family"
+  "desc": "1938 fighter aircraft family",
+  "us_register": "43 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "P-40N (14)",
+   "P-40E (11)",
+   "P-40N-5 (4)",
+   "P40M (3)",
+   "P-40C (2)",
+   "P-40N-5CU (2)"
+  ]
  },
  {
   "title": "Bell P-39 Airacobra",
@@ -12909,7 +13726,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:Planes_awaiting_repair_at_Tontouta_Air_Base.jpg"
    }
   ],
-  "desc": "1938 fighter aircraft family"
+  "desc": "1938 fighter aircraft family",
+  "us_register": "4 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "P39 (2)",
+   "P39-Q6 (1)",
+   "P-39F (1)"
+  ]
  },
  {
   "title": "Aichi D3A",
@@ -12964,7 +13787,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Japanese_planes_preparing-Pearl_Harbor.jpg"
    }
   ],
-  "desc": "Japanese dive bomber"
+  "desc": "Japanese dive bomber",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing 314 Clipper",
@@ -13019,7 +13844,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Large_mural.jpg"
    }
   ],
-  "desc": "flying boat airliner"
+  "desc": "flying boat airliner",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Fiat CR.42 Falco",
@@ -13075,7 +13902,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Fiat_C.R.42_4st_01.jpg"
    }
   ],
-  "desc": "Italian 1930s fighter biplane aircraft family"
+  "desc": "Italian 1930s fighter biplane aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Lockheed P-38 Lightning",
@@ -13123,7 +13952,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Lockheed_P-38G_Lightning_at_the_Fighter_2_airfield_on_Guadalcanal,_in_1943_(74237473).jpg"
    }
   ],
-  "desc": "1939 fighter aircraft family"
+  "desc": "1939 fighter aircraft family",
+  "us_register": "15 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "P-38L (6)",
+   "P-38J (2)",
+   "P-38L-5 (2)",
+   "P38F-5 (1)",
+   "P38F (1)",
+   "P-38L-5LO (1)"
+  ]
  },
  {
   "title": "Mitsubishi A6M Zero",
@@ -13179,7 +14017,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Mitsubishi_A6M_Zero,_Military_Heritage_Day,_Chatham,_Ontario,_2025-06-21_01.jpg"
    }
   ],
-  "desc": "Japanese fighter aircraft"
+  "desc": "Japanese fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Ilyushin Il-2",
@@ -13229,7 +14069,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BB-2_%D0%B2_%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC_%D0%BC%D1%83%D0%B7%D0%B5%D0%B5_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B8%D0%BA%D0%B8_(51246678456).jpg"
    }
   ],
-  "desc": "Soviet attack aircraft"
+  "desc": "Soviet attack aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Consolidated B-24 Liberator",
@@ -13284,7 +14126,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:342-FH_001062.jpg"
    }
   ],
-  "desc": "US bomber aircraft"
+  "desc": "US bomber aircraft",
+  "us_register": "1 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "B-24J (1)"
+  ]
  },
  {
   "title": "Focke-Wulf Fw 190",
@@ -13339,7 +14185,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Walchum_-_Steinbilder_Weg_(Sustrum)_-_Flugzeugabsturz_03_ies.jpg"
    }
   ],
-  "desc": "1939 fighter aircraft family by Focke-Wulf"
+  "desc": "1939 fighter aircraft family by Focke-Wulf",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Short Stirling",
@@ -13395,7 +14243,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:RAF_Bomber_Command_HU107753.jpg"
    }
   ],
-  "desc": "1939 bomber aircraft family"
+  "desc": "1939 bomber aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Douglas A-20 Havoc",
@@ -13452,7 +14302,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:French_troops_passing_the_reviewing_stand_in_the_Allied_victory_parade_8d32486v.jpg"
    }
   ],
-  "desc": "multi-role combat aircraft family"
+  "desc": "multi-role combat aircraft family",
+  "us_register": "2 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "A-20G (2)"
+  ]
  },
  {
   "title": "Petlyakov Pe-2",
@@ -13493,7 +14347,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Wikitrip_to_MAI_museum_2016-02-02_115.JPG"
    }
   ],
-  "desc": "Soviet dive bomber aircraft"
+  "desc": "Soviet dive bomber aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Bristol Beaufighter",
@@ -13549,7 +14405,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:235_Squadron_RAF_Beaufighter_IWM_COL_187.jpg"
    }
   ],
-  "desc": "heavy fighter aircraft"
+  "desc": "heavy fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Heinkel He 177 Greif",
@@ -13605,7 +14463,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:German_Heinkel_He_177A_bombers_are_strafed_on_an_airfield,_in_1944_(342-FH-3A20384-51947AC).jpg"
    }
   ],
-  "desc": "German heavy bomber aircraft"
+  "desc": "German heavy bomber aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Nakajima Ki-43 Hayabusa",
@@ -13660,7 +14520,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:Een_kerkhof_van_Japanse_oorlogsvliegtuigen._Vele_daarvan_staan_met_de_neus_i%E2%80%A6,_Bestanddeelnr_8324.jpg"
    }
   ],
-  "desc": "Japanese fighter aircraft"
+  "desc": "Japanese fighter aircraft",
+  "us_register": "1 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "KI-43-1B (1)"
+  ]
  },
  {
   "title": "North American P-51 Mustang",
@@ -13708,7 +14572,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Thom_Richard_in_\"Red_Nose\"_P-51_at_Reading_Regional_Airport_(WW2_Weekend).jpg"
    }
   ],
-  "desc": "US fighter aircraft"
+  "desc": "US fighter aircraft",
+  "us_register": "141 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "P-51D (108)",
+   "P-51C (6)",
+   "P-51K (6)",
+   "P51D-20-NT (3)",
+   "P-51D-20-NA (3)",
+   "P-51A (3)"
+  ]
  },
  {
   "title": "Vought F4U Corsair",
@@ -13750,7 +14623,15 @@
     "page": "https://commons.wikimedia.org/wiki/File:Vought_Corsair_F4U-7_BuNo_124541_1_(5923417090).jpg"
    }
   ],
-  "desc": "1940 fighter aircraft family by Chance Vought"
+  "desc": "1940 fighter aircraft family by Chance Vought",
+  "us_register": "23 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "F4U-4 (13)",
+   "F4U-5 (5)",
+   "F4U-7 (2)",
+   "F4U-1 (2)",
+   "F4U-5NL (1)"
+  ]
  },
  {
   "title": "North American B-25 Mitchell",
@@ -13799,7 +14680,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:2021_Wings_Over_Dallas_021_(North_American_B-25_Mitchell_\"Devil_Dog\").jpg"
    }
   ],
-  "desc": "1940 bomber aircraft family"
+  "desc": "1940 bomber aircraft family",
+  "us_register": "32 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "B-25J (16)",
+   "B-25N (10)",
+   "B-25H (2)",
+   "B-25C (2)",
+   "B-25J-32-NC (1)",
+   "B-25D (1)"
+  ]
  },
  {
   "title": "Mikoyan-Gurevich MiG-3",
@@ -13854,7 +14744,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:1_white_Mikoyan_Mig-3_Russian_Air_Force_(8019175541).jpg"
    }
   ],
-  "desc": "Soviet fighter aircraft"
+  "desc": "Soviet fighter aircraft",
+  "us_register": "1 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "MIG-3 (1)"
+  ]
  },
  {
   "title": "De Havilland Mosquito",
@@ -13910,7 +14804,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:F._Aggersbo_Dato_21._Marts_1945.jpg"
    }
   ],
-  "desc": "1940 multi-role combat aircraft family by de Havilland"
+  "desc": "1940 multi-role combat aircraft family by de Havilland",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mikoyan-Gurevich MiG-1",
@@ -13943,7 +14839,9 @@
   ],
   "wiki_url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-1",
   "photos": [],
-  "desc": "1940 fighter aircraft model by Mikoyan-Gurevich"
+  "desc": "1940 fighter aircraft model by Mikoyan-Gurevich",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Douglas SBD Dauntless",
@@ -13998,7 +14896,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Douglas_SBD-5_is_pushed_in_hangar_of_escort_carrier_c1944.jpg"
    }
   ],
-  "desc": "1940 dive bomber aircraft family"
+  "desc": "1940 dive bomber aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Yakovlev Yak-1",
@@ -14047,7 +14947,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Komandanti_vazduhoplovnih_lova%C4%8Dkih_pukova_ispred_lova%C4%8Dkih_aviona_JAK-1_spremnih_za_poletanje_u_pravcu_fronta.jpg"
    }
   ],
-  "desc": "Soviet fighter aircraft family"
+  "desc": "Soviet fighter aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Hawker Typhoon",
@@ -14103,7 +15005,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:A_Hawker_Typhoon_Mk_IB_of_No._486_Squadron_RAF,_27_October_1943._CH11578.jpg"
    }
   ],
-  "desc": "British fighter-bomber"
+  "desc": "British fighter-bomber",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Curtiss SB2C Helldiver",
@@ -14151,7 +15055,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:Hamilton_Air_Show_(7387078302).jpg"
    }
   ],
-  "desc": "1940 scout bomber aircraft family"
+  "desc": "1940 scout bomber aircraft family",
+  "us_register": "1 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "SB2C HELLDIVER (1)"
+  ]
  },
  {
   "title": "Mitsubishi G4M",
@@ -14206,7 +15114,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Attack_on_Japanese_airfield_w_parachute_bombs.jpg"
    }
   ],
-  "desc": "Japanese bomber aircraft"
+  "desc": "Japanese bomber aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Avro Lancaster",
@@ -14247,7 +15157,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Avro_Lancasters_flying_in_loose_formation.jpg"
    }
   ],
-  "desc": "1941 bomber aircraft family"
+  "desc": "1941 bomber aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Republic P-47 Thunderbolt",
@@ -14295,7 +15207,14 @@
     "page": "https://commons.wikimedia.org/wiki/File:Republic_P-47G_Thunderbolt_'225068_-_WZ-D'_(G-CDVX)_(13961083879).jpg"
    }
   ],
-  "desc": "US fighter aircraft"
+  "desc": "US fighter aircraft",
+  "us_register": "17 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "P-47D (10)",
+   "P-47 (4)",
+   "P47D-40-RA (2)",
+   "P-47N-20-RE (1)"
+  ]
  },
  {
   "title": "Messerschmitt Me 163 Komet",
@@ -14350,7 +15269,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Messerschmitt_Me_163B-1a.jpg"
    }
   ],
-  "desc": "rocket interceptor developed by Messerschmitt late in World War II"
+  "desc": "rocket interceptor developed by Messerschmitt late in World War II",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Douglas C-47 Skytrain",
@@ -14406,7 +15327,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:FRAMING_LAYOUT_OF_C-47_AIRPLANE_-_NARA_-_17427602.jpg"
    }
   ],
-  "desc": "airlifter series"
+  "desc": "airlifter series",
+  "us_register": "11 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "C-47 (8)",
+   "C-47A (2)",
+   "C-47B (1)"
+  ]
  },
  {
   "title": "Grumman TBF Avenger",
@@ -14461,7 +15388,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Illustrious_-_L0023_381bFo30141605180057.jpg"
    }
   ],
-  "desc": "1941 torpedo bomber aircraft model"
+  "desc": "1941 torpedo bomber aircraft model",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Tupolev Tu-2",
@@ -14509,7 +15438,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Tu-2_01_00089042.jpg"
    }
   ],
-  "desc": "Soviet bomber aircraft"
+  "desc": "Soviet bomber aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Boeing B-29 Superfortress",
@@ -14557,7 +15488,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:Final_Air_Offensive_-_CAF_Boeing_B-29_Superfortress_'Fifi'_overhead_(17311207898).jpg"
    }
   ],
-  "desc": "1942 bomber aircraft family; heaviest bomber widely used by US forces in World War II"
+  "desc": "1942 bomber aircraft family; heaviest bomber widely used by US forces in World War II",
+  "us_register": "3 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "B-29 (3)"
+  ]
  },
  {
   "title": "Messerschmitt Me 262",
@@ -14612,7 +15547,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Abandoned_German_aircraft_at_Bad_Aibling_airfield,_Germany,_in_May_1945_(342-FH-3A20774-A57932AC).jpg"
    }
   ],
-  "desc": "German fighter aircraft"
+  "desc": "German fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Grumman F6F Hellcat",
@@ -14668,7 +15605,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:80-G-421130_(23666217569).jpg"
    }
   ],
-  "desc": "1942 fighter aircraft family by the Grumman Corporation"
+  "desc": "1942 fighter aircraft family by the Grumman Corporation",
+  "us_register": "15 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "F6F-5 (9)",
+   "F6F-3 (6)"
+  ]
  },
  {
   "title": "Yakovlev Yak-9",
@@ -14701,7 +15643,12 @@
   ],
   "wiki_url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-9",
   "photos": [],
-  "desc": "1942 fighter aircraft family by Yakovlev"
+  "desc": "1942 fighter aircraft family by Yakovlev",
+  "us_register": "6 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "YAK-9U-M (5)",
+   "YAK-9 (1)"
+  ]
  },
  {
   "title": "Douglas DC-4",
@@ -14756,7 +15703,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Douglas_DC-4_(27064348032).jpg"
    }
   ],
-  "desc": "1938 airliner family"
+  "desc": "1938 airliner family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Hawker Tempest",
@@ -14811,7 +15760,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Technikmuseum_Stade,_143.jpg"
    }
   ],
-  "desc": "1944 fighter-bomber aircraft family"
+  "desc": "1944 fighter-bomber aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Northrop P-61 Black Widow",
@@ -14867,7 +15818,11 @@
     "page": "https://commons.wikimedia.org/wiki/File:349th_Night_Fighter_Squadron_YP-61_P-70.jpg"
    }
   ],
-  "desc": "1942 night fighter aircraft family"
+  "desc": "1942 night fighter aircraft family",
+  "us_register": "1 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "P-61 (1)"
+  ]
  },
  {
   "title": "Douglas A-26 Invader",
@@ -14923,7 +15878,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:Damaged_Douglas_A-26B_Invader_of_the_416th_BG_(USAAF)_in_flight,_in_December_1944_(342-FH-3A22087-55992AC).jpg"
    }
   ],
-  "desc": "1941 attack bomber aircraft family by the Douglas Aircraft Company"
+  "desc": "1941 attack bomber aircraft family by the Douglas Aircraft Company",
+  "us_register": "20 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "A-26B (11)",
+   "A-26C (8)",
+   "A-26 (1)"
+  ]
  },
  {
   "title": "Gloster Meteor",
@@ -14978,7 +15939,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Five_in_formation_(2917727923).jpg"
    }
   ],
-  "desc": "1943 fighter aircraft family; Britain's first jet fighter"
+  "desc": "1943 fighter aircraft family; Britain's first jet fighter",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Arado Ar 234 Blitz",
@@ -15019,7 +15982,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Arado_Ar_234_at_the_Steven_F._Udvar-Hazy_Center.JPG"
    }
   ],
-  "desc": "1943 bomber aircraft by Arado"
+  "desc": "1943 bomber aircraft by Arado",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Yakovlev Yak-3",
@@ -15060,7 +16025,15 @@
     "page": "https://commons.wikimedia.org/wiki/File:CF15_Yak-3_ZK-VVS_040415_01.jpg"
    }
   ],
-  "desc": "1943 fighter aircraft family by Yakovlev"
+  "desc": "1943 fighter aircraft family by Yakovlev",
+  "us_register": "8 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "YAK-3M (4)",
+   "YAK-3U (1)",
+   "YAK 3UPW (1)",
+   "YAK 3 UPW (1)",
+   "YAK 3UR-2000 (1)"
+  ]
  },
  {
   "title": "De Havilland Vampire",
@@ -15116,7 +16089,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_Vampire_on_display_at_Collins_Barracks.jpg"
    }
   ],
-  "desc": "1943 fighter aircraft family; first single-engine jet in RAF service"
+  "desc": "1943 fighter aircraft family; first single-engine jet in RAF service",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Heinkel He 162 Volksjäger",
@@ -15171,7 +16146,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Captured_Heinkel_He_162_at_Leck_airfield,_Germany,_in_1945_(342-FH-3A16590-A58561AC).jpg"
    }
   ],
-  "desc": "interceptor aircraft"
+  "desc": "interceptor aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Lockheed P-80 Shooting Star",
@@ -15226,7 +16203,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Banni%C3%A8re_aviation_militaire.png"
    }
   ],
-  "desc": "multirole combat aircraft family"
+  "desc": "multirole combat aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Ilyushin Il-10",
@@ -15281,7 +16260,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:%22Mustang%22_Scores_Kill_HF-SN-98-07323.jpg"
    }
   ],
-  "desc": "1944 attack aircraft family by Ilyushin"
+  "desc": "1944 attack aircraft family by Ilyushin",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Douglas A-1 Skyraider",
@@ -15329,7 +16310,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Mothballed_Dougas_A-1_Skyraiders_in_Arizona,_circa_in_the_early_1960s.jpg"
    }
   ],
-  "desc": "1945 attack aircraft family by the Douglas Aircraft Company"
+  "desc": "1945 attack aircraft family by the Douglas Aircraft Company",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Mikoyan-Gurevich MiG-9",
@@ -15378,7 +16361,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-9_Oct1946.png"
    }
   ],
-  "desc": "fighter aircraft family; first jet-powered MiG"
+  "desc": "fighter aircraft family; first jet-powered MiG",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Convair B-36 Peacemaker",
@@ -15434,7 +16419,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_formation_of_airplanes,_B-36_bombers,_flying_over_Washington_during_the_Inaugural_festivities_for..._-_NARA_-_200062.jpg"
    }
   ],
-  "desc": "strategic bomber"
+  "desc": "strategic bomber",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Douglas DC-6",
@@ -15490,7 +16477,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:DC6_at_Chena_Hot_Springs.jpg"
    }
   ],
-  "desc": "1946 airliner family"
+  "desc": "1946 airliner family",
+  "us_register": "16 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "DC-6B (8)",
+   "DC-6A (7)",
+   "DC-6 (1)"
+  ]
  },
  {
   "title": "Mikoyan-Gurevich MiG-15",
@@ -15547,7 +16540,14 @@
     "page": "https://commons.wikimedia.org/wiki/File:MiG-15_(52544074426).jpg"
    }
   ],
-  "desc": "fighter aircraft family by Mikoyan-Gurevich"
+  "desc": "fighter aircraft family by Mikoyan-Gurevich",
+  "us_register": "18 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "MIG 15UTI (13)",
+   "MIG 15 (2)",
+   "MIG-15BIS (2)",
+   "MIG 15 BIS (1)"
+  ]
  },
  {
   "title": "North American F-86 Sabre",
@@ -15602,7 +16602,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:Ghani_Akbar_Pathankot.jpg"
    }
   ],
-  "desc": "1947 fighter aircraft family by North American Aviation"
+  "desc": "1947 fighter aircraft family by North American Aviation",
+  "us_register": "10 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "F-86F (7)",
+   "F-86A (2)",
+   "F86F (1)"
+  ]
  },
  {
   "title": "Antonov An-2",
@@ -15645,7 +16651,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Antonov_An-2_OK-HFL_amk_(cropped).jpg"
    }
   ],
-  "desc": "1947 utility aircraft family"
+  "desc": "1947 utility aircraft family",
+  "us_register": "17 (FAA registry, 30 November 2026)",
+  "faa_models": [
+   "AN-2 (16)",
+   "AN-2 TP (1)"
+  ]
  },
  {
   "title": "Boeing B-47 Stratojet",
@@ -15700,7 +16711,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Strategic_Air_Command_B-47_Stratojets_-_020903-o-9999r-001.jpg"
    }
   ],
-  "desc": "strategic bomber aircraft family by Boeing"
+  "desc": "strategic bomber aircraft family by Boeing",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Tupolev Tu-4",
@@ -15755,7 +16768,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Tu-4_.jpg"
    }
   ],
-  "desc": "strategic bomber aircraft"
+  "desc": "strategic bomber aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Saab 29 Tunnan",
@@ -15810,7 +16825,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Redbull_Airpower_2016_(30072949612).jpg"
    }
   ],
-  "desc": "1948 Swedish fighter aircraft family"
+  "desc": "1948 Swedish fighter aircraft family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "De Havilland Comet",
@@ -15865,7 +16882,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Design_Studies_for_the_DH_106_Comet.jpg"
    }
   ],
-  "desc": "1949 airliner family"
+  "desc": "1949 airliner family",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Heinkel He 178",
@@ -15914,7 +16933,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Gedenkstein_Ohain.JPG"
    }
   ],
-  "desc": "experimental jet aircraft"
+  "desc": "experimental jet aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Bell X-1",
@@ -15969,7 +16990,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:NACA_High_Speed_Flight_Station_aircrafts,_March_1952.jpg"
    }
   ],
-  "desc": "1946 experimental aircraft model by Bell"
+  "desc": "1946 experimental aircraft model by Bell",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "North American X-15",
@@ -16024,7 +17047,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:X-15_Pilots.jpg"
    }
   ],
-  "desc": "1959 experimental aircraft model by North American Aviation and NASA"
+  "desc": "1959 experimental aircraft model by North American Aviation and NASA",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "General Atomics MQ-1 Predator",
@@ -16079,7 +17104,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:California_National_Guard_(37175026244).jpg"
    }
   ],
-  "desc": "family of unmanned aerial vehicles"
+  "desc": "family of unmanned aerial vehicles",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Sukhoi Su-37",
@@ -16127,7 +17154,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Su-37_Kulbit.png"
    }
   ],
-  "desc": "experimental thrust-vectoring version of the Su-35 fighter aircraft"
+  "desc": "experimental thrust-vectoring version of the Su-35 fighter aircraft",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Northrop Grumman RQ-4 Global Hawk",
@@ -16183,7 +17212,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:RQ-4_Global_Hawk_at_NAS_Sigonella_(4909449).jpg"
    }
   ],
-  "desc": "high-altitude, remotely-piloted surveillance aircraft introduced in 2001"
+  "desc": "high-altitude, remotely-piloted surveillance aircraft introduced in 2001",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "General Atomics MQ-9 Reaper",
@@ -16239,7 +17270,9 @@
     "page": "https://commons.wikimedia.org/wiki/File:Airmen_showcase_the_MQ-9_Reaper_to_wing_leaders_(8737083).jpg"
    }
   ],
-  "desc": "unmanned reconnaissance and strike aircraft built by General Atomics"
+  "desc": "unmanned reconnaissance and strike aircraft built by General Atomics",
+  "us_register": "",
+  "faa_models": []
  },
  {
   "title": "Baykar Bayraktar TB2",
@@ -16294,6 +17327,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:TB_2_attack_drone_of_Bangladesh_army.jpg"
    }
   ],
-  "desc": "2014 unmanned combat aerial vehicle by Baykar"
+  "desc": "2014 unmanned combat aerial vehicle by Baykar",
+  "us_register": "",
+  "faa_models": []
  }
 ]

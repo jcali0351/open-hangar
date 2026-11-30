@@ -232,4 +232,70 @@
     });
     }
   })();
+
+  // ---------------------------------------------------------------- 5. airports directory (.oh-airports), from OurAirports
+  (function () {
+    var box = document.querySelector(".oh-airports"); if (!box) return;
+    var sj = Array.prototype.slice.call(document.scripts).filter(function (s) { return /site\.js(\?|$)/.test(s.src); })[0];
+    var BASE = (sj ? sj.src.replace(/site\.js(\?.*)?$/, "") : "") + "airports/";
+    var KIND = { L: "Large airport", M: "Medium airport", S: "Small airport", W: "Seaplane base" };
+    var q0 = new URLSearchParams(location.search), st = { cc: (q0.get("country") || "US").toUpperCase(), kind: q0.get("kind") || "LM", q: q0.get("q") || "" };
+    var rows = [], cache = {}, shown = 40, idx = null;
+    box.innerHTML = '<div class="oh-ap-bar"><label><span>Country</span><select class="oh-ap-cc"></select></label>' +
+      '<label class="oh-ap-q"><span>Search</span><input type="search" placeholder="Name, town or code (KJFK, LAX)" autocomplete="off"></label></div>' +
+      '<div class="oh-ap-kinds" role="group" aria-label="Kind of airport">' +
+      [["LM", "Large and medium"], ["L", "Large"], ["M", "Medium"], ["S", "Small"], ["W", "Seaplane bases"], ["LMSW", "All"]].map(function (k) {
+        return '<button type="button" data-k="' + k[0] + '" aria-pressed="false">' + k[1] + "</button>"; }).join("") + "</div>" +
+      '<p class="oh-ap-count" aria-live="polite"></p><div class="oh-ap-list"></div><p class="oh-ap-more-wrap"><button type="button" class="btn oh-ap-more">Show more</button></p>';
+    var sel = box.querySelector(".oh-ap-cc"), inp = box.querySelector(".oh-ap-q input"), list = box.querySelector(".oh-ap-list"), count = box.querySelector(".oh-ap-count"), more = box.querySelector(".oh-ap-more");
+    inp.value = st.q;
+    function keep() { var p = new URLSearchParams(); p.set("country", st.cc); if (st.kind !== "LM") p.set("kind", st.kind); if (st.q) p.set("q", st.q); history.replaceState(null, "", location.pathname + "?" + p); }
+    function fmt(n) { return n === "" || n == null ? "" : Number(n).toLocaleString("en-US"); }
+    function card(a) {
+      var codes = [a[0], a[8]].filter(Boolean).join(" · ");
+      var rw = a[10] ? fmt(a[10]) + " ft (" + Math.round(a[10] * 0.3048).toLocaleString("en-US") + " m)" + (a[11] ? ", " + a[11] : "") : "";
+      return '<article class="oh-ap-item"><p class="oh-ap-kind">' + esc(KIND[a[1]]) + (a[9] ? " · scheduled flights" : "") + "</p><h3>" + esc(a[2]) + "</h3>" +
+        '<p class="oh-ap-where">' + esc([a[6], a[7]].filter(Boolean).join(", ")) + (codes ? ' <span class="oh-ap-codes">' + esc(codes) + "</span>" : "") + "</p><dl>" +
+        (rw ? "<div><dt>Longest runway</dt><dd>" + esc(rw) + "</dd></div>" : "") + (a[12] ? "<div><dt>Runways</dt><dd>" + esc(a[12]) + "</dd></div>" : "") +
+        (a[5] !== "" ? "<div><dt>Elevation</dt><dd>" + fmt(a[5]) + " ft (" + Math.round(a[5] * 0.3048).toLocaleString("en-US") + " m)</dd></div>" : "") + "</dl>" +
+        '<p class="oh-ap-links"><a href="' + esc(link("air-traffic")) + "?at=" + a[3] + "," + a[4] + ',10">Watch the traffic here</a> · ' +
+        '<a href="https://www.openstreetmap.org/?mlat=' + a[3] + "&mlon=" + a[4] + "#map=13/" + a[3] + "/" + a[4] + '" target="_blank" rel="noopener">Map</a>' +
+        (a[13] ? ' · <a href="' + esc(a[13]) + '" target="_blank" rel="noopener">Wikipedia</a>' : "") +
+        ' · <a href="https://ourairports.com/airports/' + encodeURIComponent(a[0]) + '/" target="_blank" rel="noopener">OurAirports</a></p></article>';
+    }
+    function draw(reset) {
+      if (reset) shown = 40;
+      box.querySelectorAll(".oh-ap-kinds button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-k") === st.kind)); });
+      var words = st.q.toLowerCase().split(/\s+/).filter(Boolean);
+      var hits = rows.filter(function (a) {
+        if (st.kind.indexOf(a[1]) < 0) return false;
+        if (!words.length) return true;
+        var hay = (a[0] + " " + a[2] + " " + a[6] + " " + a[7] + " " + a[8]).toLowerCase();
+        return words.every(function (w) { return hay.indexOf(w) >= 0; });
+      });
+      var name = idx && idx.countries[st.cc] ? idx.countries[st.cc].name : st.cc;
+      count.textContent = hits.length.toLocaleString("en-US") + (hits.length === 1 ? " airport" : " airports") + " in " + name + (st.q ? ' matching “' + st.q + '”' : "") + ".";
+      list.innerHTML = hits.slice(0, shown).map(card).join("") || '<p class="oh-ap-none">Nothing matches. Try another kind or fewer words.</p>';
+      more.parentNode.hidden = hits.length <= shown;
+    }
+    function load(cc) {
+      st.cc = cc; keep();
+      if (cache[cc]) { rows = cache[cc]; draw(true); return; }
+      count.textContent = "Loading…"; list.innerHTML = "";
+      fetch(BASE + cc + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) { cache[cc] = rows = d; draw(true); })
+        .catch(function () { count.textContent = "That country’s airports didn’t load. Please try again."; });
+    }
+    sel.addEventListener("change", function () { load(sel.value); });
+    var t = null;
+    inp.addEventListener("input", function () { clearTimeout(t); t = setTimeout(function () { st.q = inp.value.trim(); keep(); draw(true); }, 200); });
+    box.querySelector(".oh-ap-kinds").addEventListener("click", function (e) { var b = e.target.closest("button[data-k]"); if (!b) return; st.kind = b.getAttribute("data-k"); keep(); draw(true); });
+    more.addEventListener("click", function () { shown += 40; draw(false); });
+    fetch(BASE + "index.json").then(function (r) { return r.json(); }).then(function (d) {
+      idx = d;
+      var ccs = Object.keys(d.countries).sort(function (a, b) { return d.countries[a].name.localeCompare(d.countries[b].name); });
+      sel.innerHTML = ccs.map(function (c) { return '<option value="' + c + '">' + esc(d.countries[c].name) + " (" + d.countries[c].n.toLocaleString("en-US") + ")</option>"; }).join("");
+      if (!d.countries[st.cc]) st.cc = "US";
+      sel.value = st.cc; load(st.cc);
+    }).catch(function () { count.textContent = "The airports directory didn’t load. Please refresh the page."; });
+  })();
 })();

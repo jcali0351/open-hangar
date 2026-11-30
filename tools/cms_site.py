@@ -45,6 +45,7 @@ T_FIELDS = ([{"name": "picture", "label": "Photograph", "type": "media"}] + [{"n
     {"name": "range", "label": "Range", "type": "text", "show": False},
     {"name": "ceiling", "label": "Maximum operating altitude", "type": "text", "show": False},
     {"name": "passengers", "label": "Maximum capacity (people)", "type": "text", "show": False},
+    {"name": "us_register", "label": "On the U.S. civil register", "type": "text", "show": False},
     {"name": "icao", "label": "ICAO type codes", "type": "text", "show": False},
     {"name": "wikidata", "label": "Wikidata item", "type": "text", "show": False},
     {"name": "summary", "label": "Overview", "type": "textarea", "show": False, "required": True},
@@ -96,7 +97,7 @@ CONTENT = {
 DATASET = "https://github.com/jcali0351/open-hangar/blob/main/data/records/types.json"
 def type_entry(t):
     d = {k: t[k] for k in ("category", "use", "role", "manufacturer", "country", "first_flight", "engines", "produced", "length", "wingspan", "height",
-                           "mtow", "max_speed", "range", "ceiling", "passengers", "icao")}
+                           "mtow", "max_speed", "range", "ceiling", "passengers", "icao", "us_register")}
     d["wikidata"] = t["qid"]
     for i, p in enumerate(t["photos"][:5]):
         d["picture" if i == 0 else f"picture_{i + 1}"] = {"photo": p["id"]}
@@ -108,6 +109,7 @@ def type_entry(t):
     d["sources"] = ("<ul>" + f'<li>Specifications, dates and makers: <a href="{WD}{t["qid"]}">Wikidata {t["qid"]}</a> (CC0), converted to metric and imperial units. '
                     "Where Wikidata records several values (different variants), the range is shown; where it records none, the field reads “Not sourced”.</li>"
                     + (f'<li>Overview text: <a href="{esc(t["wiki_url"])}">Wikipedia: {esc(t["wd_title"])}</a> ({WP_LIC}).</li>' if t["wiki_url"] else "")
+                    + (f'<li>U.S. civil register: the <a href="https://registry.faa.gov/aircraftinquiry/">FAA aircraft registry</a> download, valid registrations counted by model ({esc(", ".join(t["faa_models"][:4]))}). Only totals are shown, never owners.</li>' if t.get("faa_models") else "")
                     + "<li>Photographs: the Wikimedia Commons file pages linked above.</li>"
                     + f'<li>This record as open data: <a href="{DATASET}">data/records/types.json</a> (ODbL).</li></ul>'
                     + "<p><small>Not an official registry or a flight manual. For certificated types, the authority's Type Certificate Data Sheet is the final word. "
@@ -198,7 +200,9 @@ FIRST, LAST = _ff[0], _ff[-1]
 N_CATS = len({t["category"] for t in TYPES})
 WORDS = {7: "seven", 8: "eight", 9: "nine"}
 
-DATA = {"content": CONTENT, "types": [type_entry(t) for t in TYPES], "photos": [photo_entry(p) for p in PHOTOS], "makers": [maker_entry(m) for m in MAKERS],
+AIRPORT_FILES = sorted(f for f in os.listdir("data/airports") if f.endswith(".json")) if os.path.isdir("data/airports") else []
+AP = json.load(open("data/airports/index.json", encoding="utf-8")) if AIRPORT_FILES else {"countries": {}}
+DATA = {"content": CONTENT, "airport_files": AIRPORT_FILES, "airport_total": sum(c["n"] for c in AP["countries"].values()), "airport_countries": len(AP["countries"]), "types": [type_entry(t) for t in TYPES], "photos": [photo_entry(p) for p in PHOTOS], "makers": [maker_entry(m) for m in MAKERS],
         "museums": [museum_entry(u) for u in MUSEUMS], "upload": upload, "compare": compare_html(), "timeline": timeline_html(), "icao": ICAO_LINES,
         "hero": HERO[0], "counts": {"types": n_types, "photos": n_photos, "makers": len(MAKERS), "museums": len(MUSEUMS), "pic_types": n_pic_types, "cats": WORDS.get(N_CATS, str(N_CATS)), "y0": FIRST["year"], "y1": LAST["year"], "t0": FIRST["title"], "t1": LAST["title"], "span": (LAST["year"] - FIRST["year"]) // 10 * 10}}
 
@@ -244,6 +248,10 @@ PAGES_JS = r"""
     nb("text", { heading: "Aviation museums", body: "<p>" + C.museums + " of the world's best-known aviation museums, where many of these types are preserved and on display. Hours and admission change, so check each museum's own website before you go.</p>" }),
     coll("museums", { heading: "Museums", search: true, filters: false }),
   ], { seo_description: "Aviation museums around the world, from the National Air and Space Museum to the Musée de l'Air." }));
+  order.push(await page("airports", "Airports", [
+    nb("text", { heading: "Airports of the world", body: "<p>" + DATA.airport_total.toLocaleString("en-US") + " airports and seaplane bases in " + DATA.airport_countries + " countries and territories, from the large hubs to grass strips: their codes, runways and elevation. Choose a country, narrow by size, or search by name, town or code, then watch the traffic there on the live map.</p><p><small>From <a href=\"https://ourairports.com/\">OurAirports</a> (public domain), kept up to date by its volunteers. Heliports and closed airfields are left out. Never use this for navigation: pilots use official charts and NOTAMs.</small></p>" }),
+    nb("html", { html: '<div class="oh-airports"><p>The airports directory needs JavaScript. The data: <a href="https://ourairports.com/data/">OurAirports</a>.</p></div>' }),
+  ], { in_menu: false, seo_description: "Every airport in the world by country, from OurAirports: codes, runways and elevation, linked to live air traffic." }));
   order.push(await page("air-traffic", "Air traffic", [
     nb("flight_map", { heading: "", layout: "full", height: "screen", type_pages: DATA.icao }),
     nb("text", { heading: "About the live map", body: "<p>Aircraft with ADS-B transponders broadcast their position, altitude and speed. Volunteer receivers around the world pick those signals up and share them through the open networks <a href=\"https://adsb.lol/\">adsb.lol</a> (data under the Open Database License) and the <a href=\"https://opensky-network.org/\">OpenSky Network</a>. Open Hangar asks those networks for the part of the map you are looking at and shares each answer between visitors for a few seconds.</p><ul><li><strong>Not everything appears.</strong> Some aircraft don't carry ADS-B, some operators ask for their aircraft to be hidden, and coverage is thin over oceans and remote areas.</li><li><strong>Positions can lag.</strong> Between updates each aircraft glides along its last known track; the real position can differ.</li><li><strong>Never for navigation.</strong> This map is for curiosity and learning only.</li></ul><p>Click an aircraft for its altitude, ground speed, heading and type. When the type is in the hangar, the panel links to its page.</p>" }),
@@ -331,6 +339,8 @@ script = f"""/* Open Hangar → Tenshi CMS builder. Generated by tools/cms_site.
   const atlasCss = await (await fetch("/t/atlas/style.css")).text(), atlasJs = await (await fetch("/t/atlas/site.js")).text();
   await api("PUT", "/api/templates/" + TPL + "/file", {{ path: "style.css", text: atlasCss + "\\n" + await (await raw("cms/hangar.css")).text() }});
   await api("PUT", "/api/templates/" + TPL + "/file", {{ path: "site.js", text: atlasJs + "\\n" + await (await raw("cms/hangar.js")).text() }});
+  await pool(DATA.airport_files, 4, async (f) => {{ await api("PUT", "/api/templates/" + TPL + "/file", {{ path: "airports/" + f, text: await (await raw("data/airports/" + f)).text() }}); }});
+  say("airport files: " + DATA.airport_files.length);
   await api("PUT", "/api/templates/" + TPL + "/file", {{ path: "favicon.svg", text: await (await raw("img/brand/favicon.svg")).text() }});
   const lh = new DOMParser().parseFromString(await (await fetch("/templates/" + TPL + "?file=layout.html.j2")).text(), "text/html").querySelector("textarea");
   if (lh && lh.value) {{
@@ -424,7 +434,7 @@ script = f"""/* Open Hangar → Tenshi CMS builder. Generated by tools/cms_site.
     ch.header = Object.assign(ch.header || {{}}, {{ enabled: true, cta_text: "Air traffic", cta_link: "air-traffic", show_phone: false, show_name: false, logo_media: media["open-hangar-logo"] || null, menu: "pages" }});
     ch.footer = Object.assign(ch.footer || {{}}, {{ enabled: true, show_contact: false,
       about: "A public gallery of aircraft images and specifications. A free public project from Tenshi Systems: not an official registry, not a flight manual, and not a government or manufacturer site.",
-      columns: [{{ heading: "Explore", links: [{{ label: "Gallery", link: "gallery" }}, {{ label: "Aircraft types", link: "aircraft" }}, {{ label: "Compare two types", link: "compare" }}, {{ label: "Timeline", link: "timeline" }}, {{ label: "Live air traffic", link: "air-traffic" }}] }},
+      columns: [{{ heading: "Explore", links: [{{ label: "Gallery", link: "gallery" }}, {{ label: "Aircraft types", link: "aircraft" }}, {{ label: "Compare two types", link: "compare" }}, {{ label: "Timeline", link: "timeline" }}, {{ label: "Live air traffic", link: "air-traffic" }}, {{ label: "Airports", link: "airports" }}] }},
                 {{ heading: "Directory", links: [{{ label: "Manufacturers", link: "manufacturers" }}, {{ label: "Museums", link: "museums" }}, {{ label: "Sources", link: "sources" }}, {{ label: "Open data", link: "data" }}, {{ label: "About", link: "about" }}] }},
                 {{ heading: "Take part", links: [{{ label: "Submit a photograph", link: "submit" }}, {{ label: "Contributor guidelines", link: "guidelines" }}, {{ label: "Rights and takedown", link: "rights" }}, {{ label: "Privacy", link: "privacy" }}, {{ label: "Terms", link: "terms" }}, {{ label: "Contact", link: "contact" }}] }}],
       copyright: "© {{year}} Tenshi Systems · Database under the ODbL · Text CC BY 4.0 unless noted · Photographs under the license on each file" }});
