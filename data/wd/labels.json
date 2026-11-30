@@ -1,0 +1,1926 @@
+{
+ "Q185339": {
+  "label": "Air Canada",
+  "desc": "flag-carrier and largest airline of Canada"
+ },
+ "Q187854": {
+  "label": "Scandinavian Airlines",
+  "desc": "flag-carrier airline of Denmark, Norway and Sweden"
+ },
+ "Q187972": {
+  "label": "Iberia",
+  "desc": "flag-carrier airline of Spain"
+ },
+ "Q188710": {
+  "label": "Thai Airways",
+  "desc": "flag carrier airline of Thailand"
+ },
+ "Q16": {
+  "label": "Canada",
+  "desc": "country in North America"
+ },
+ "Q180432": {
+  "label": "Emirates",
+  "desc": "flag carrier airline of the United Arab Emirates"
+ },
+ "Q181912": {
+  "label": "KLM",
+  "desc": "flag carrier airline of the Netherlands"
+ },
+ "Q105557": {
+  "label": "Embraer",
+  "desc": "aircraft manufacturer in Brazil"
+ },
+ "Q113525": {
+  "label": "Swedish Air Force",
+  "desc": "air warfare branch of Sweden's military"
+ },
+ "Q128862": {
+  "label": "Pratt & Whitney PW4000",
+  "desc": "family of turbofan aircraft engines"
+ },
+ "Q129136": {
+  "label": "Rolls-Royce Trent 1000",
+  "desc": "British turbofan engine, developed from earlier Trent series engines"
+ },
+ "Q131005": {
+  "label": "Air France",
+  "desc": "flag-carrier and largest airline in France"
+ },
+ "Q141146": {
+  "label": "Sabena",
+  "desc": "1923–2001 flag-carrier airline of Belgium"
+ },
+ "Q161086": {
+  "label": "JetBlue Airways",
+  "desc": "airline from the United States"
+ },
+ "Q165862": {
+  "label": "Royal Air Force",
+  "desc": "aerial warfare service branch of the British Armed Forces"
+ },
+ "Q168836": {
+  "label": "Eurowings",
+  "desc": "German low-cost airline; part of Lufthansa Group"
+ },
+ "Q170007": {
+  "label": "supersonic aircraft",
+  "desc": "aircraft capable of flying faster than the speed of sound"
+ },
+ "Q188920": {
+  "label": "Delta Air Lines",
+  "desc": "airline in the United States (1929–present)"
+ },
+ "Q191551": {
+  "label": "easyJet",
+  "desc": "British low-cost airline"
+ },
+ "Q193007": {
+  "label": "Sukhoi",
+  "desc": "aircraft manufacturer in Russia"
+ },
+ "Q201815": {
+  "label": "McDonnell Douglas",
+  "desc": "1967-1997 aerospace manufacturer and defense contractor"
+ },
+ "Q218657": {
+  "label": "General Electric F101",
+  "desc": "turbofan aircraft engine"
+ },
+ "Q221414": {
+  "label": "Douglas DC-9",
+  "desc": "1963 airliner family"
+ },
+ "Q233132": {
+  "label": "twinjet",
+  "desc": "aircraft class with fixed wings propelled by two main jet engines"
+ },
+ "Q240656": {
+  "label": "TAROM",
+  "desc": "flag-carrier airline of Romania"
+ },
+ "Q245233": {
+  "label": "Ethiopian Airlines",
+  "desc": "flag-carrier airline of Ethiopia"
+ },
+ "Q249190": {
+  "label": "Avro",
+  "desc": "former British aircraft manufacturer"
+ },
+ "Q147208": {
+  "label": "Xiamen Airlines",
+  "desc": "airline in the People's Republic of China"
+ },
+ "Q153571": {
+  "label": "Brussels Airlines",
+  "desc": "airline based in Brussels, Belgium"
+ },
+ "Q153975": {
+  "label": "Alitalia",
+  "desc": "former flag-carrier airline of Italy"
+ },
+ "Q154106": {
+  "label": "Bell UH-1 Iroquois",
+  "desc": "1961 utility helicopter family by Bell"
+ },
+ "Q201821": {
+  "label": "Finnair",
+  "desc": "flag-carrier and largest airline of Finland"
+ },
+ "Q204268": {
+  "label": "LOT Polish Airlines",
+  "desc": "flag air carrier of Poland and Star Alliance member"
+ },
+ "Q204284": {
+  "label": "All Nippon Airways",
+  "desc": "Japanese airline"
+ },
+ "Q142": {
+  "label": "France",
+  "desc": "country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania)"
+ },
+ "Q1347762": {
+  "label": "QantasLink",
+  "desc": "Australian regional airline"
+ },
+ "Q1348664": {
+  "label": "Rockwell International",
+  "desc": "1973-2001 aerospace manufacturer"
+ },
+ "Q1351405": {
+  "label": "Egyptian Air Force",
+  "desc": "aerial warfare branch of Egypt's armed forces"
+ },
+ "Q1368421": {
+  "label": "Pratt & Whitney F135",
+  "desc": "aircraft engine"
+ },
+ "Q1372406": {
+  "label": "Union de Transports Aériens",
+  "desc": "former French airline"
+ },
+ "Q1375030": {
+  "label": "Eurojet EJ200",
+  "desc": "military low bypass turbofan"
+ },
+ "Q1385866": {
+  "label": "high-altitude long endurance",
+  "desc": "type of aircraft which functions optimally at high altitude"
+ },
+ "Q1412885": {
+  "label": "Rolls-Royce Merlin",
+  "desc": "12-cylinder V piston aero engine family by Rolls-Royce"
+ },
+ "Q1414106": {
+  "label": "flying wing",
+  "desc": "tailless fixed-wing aircraft with no definite fuselage"
+ },
+ "Q1414724": {
+  "label": "Royal Saudi Air Force",
+  "desc": "air warfare branch of Saudi Arabia's military"
+ },
+ "Q208232": {
+  "label": "TAP Air Portugal",
+  "desc": "flag-carrier airline of Portugal"
+ },
+ "Q208489": {
+  "label": "EL AL Israel Airlines Ltd.",
+  "desc": "flag-carrier airline of Israel"
+ },
+ "Q209833": {
+  "label": "Russian Air Force",
+  "desc": "air warfare branch of Russia's military"
+ },
+ "Q210932": {
+  "label": "airliner",
+  "desc": "fixed-wing powered aircraft intended to carry cargo or passengers in commercial service"
+ },
+ "Q155038": {
+  "label": "Germanwings",
+  "desc": "low-cost airline of Germany (1997–2020)"
+ },
+ "Q155573": {
+  "label": "Airbus Helicopters",
+  "desc": "European helicopter manufacturing and support company"
+ },
+ "Q155896": {
+  "label": "Fokker",
+  "desc": "1912-1996 Dutch aircraft manufacturer"
+ },
+ "Q156776": {
+  "label": "Swiss International Air Lines",
+  "desc": "flag-carrier airline of Switzerland"
+ },
+ "Q1062135": {
+  "label": "business jet",
+  "desc": "civil jet aircraft designed to transport executives and other VIPs"
+ },
+ "Q1115295": {
+  "label": "Interjet",
+  "desc": "former low-cost airline from Mexico"
+ },
+ "Q1124739": {
+  "label": "General Electric F118",
+  "desc": "1980s American turbofan engine"
+ },
+ "Q1130697": {
+  "label": "utility aircraft",
+  "desc": "aircraft intended to fulfill multiple non-combat roles"
+ },
+ "Q1137453": {
+  "label": "Royal Norwegian Air Force",
+  "desc": "air warfare branch of Norway's armed forces"
+ },
+ "Q1139541": {
+  "label": "Frontier Airlines",
+  "desc": "airline in the United States"
+ },
+ "Q1154115": {
+  "label": "Pratt & Whitney F100",
+  "desc": "afterburning turbofan engine that powers the F-15 Eagle and F-16 Fighting Falcon."
+ },
+ "Q1156859": {
+  "label": "TUI Airways",
+  "desc": "Charter airline based in the United Kingdom"
+ },
+ "Q1188543": {
+  "label": "fourth-generation fighter",
+  "desc": "classification of fighter aircraft | designed - without airframe modification - to perform different roles in combat, typically blending the fighter, strike and ground-attack roles | c.1970-2000"
+ },
+ "Q1035195": {
+  "label": "Hong Kong Airlines",
+  "desc": "Hong Kong-based airline"
+ },
+ "Q1050783": {
+  "label": "Royal Brunei Airlines",
+  "desc": "flag carrier airline of Brunei"
+ },
+ "Q1050818": {
+  "label": "close air support",
+  "desc": "aerial warfare mission directly supporting friendly ground forces"
+ },
+ "Q1057110": {
+  "label": "IndiGo",
+  "desc": "Indian airline company"
+ },
+ "Q1059770": {
+  "label": "WestJet",
+  "desc": "Airline in Canada"
+ },
+ "Q204296": {
+  "label": "Air New Zealand",
+  "desc": "National airline of New Zealand"
+ },
+ "Q207977": {
+  "label": "prototype",
+  "desc": "early sample or model built to test a concept or process, generally used to evaluate a new design by system analysts and advanced users"
+ },
+ "Q208033": {
+  "label": "Qatar Airways",
+  "desc": "state-owned flag-carrier airline of Qatar"
+ },
+ "Q208187": {
+  "label": "ground attack aircraft",
+  "desc": "aircraft intended to attack ground targets"
+ },
+ "Q159": {
+  "label": "Russia",
+  "desc": "country in Eastern Europe and Northern Asia, the largest in the world by area"
+ },
+ "Q183": {
+  "label": "Germany",
+  "desc": "country in Central Europe"
+ },
+ "Q211165": {
+  "label": "Asiana Airlines",
+  "desc": "airline in South Korea"
+ },
+ "Q212304": {
+  "label": "Etihad Airways",
+  "desc": "flag-carrier airline of the United Arab Emirates"
+ },
+ "Q213140": {
+  "label": "Japan Airlines",
+  "desc": "flag-carrier airline of Japan"
+ },
+ "Q170614": {
+  "label": "Ryanair",
+  "desc": "low-cost airline of Ireland"
+ },
+ "Q172771": {
+  "label": "Royal Navy",
+  "desc": "maritime service branch of the British Armed Forces"
+ },
+ "Q174386": {
+  "label": "Vietnam Airlines",
+  "desc": "flag-carrier airline of Vietnam"
+ },
+ "Q174769": {
+  "label": "United Airlines",
+  "desc": "American airline"
+ },
+ "Q214675": {
+  "label": "Blue1",
+  "desc": "defunct Finnish airline (1987-2016)"
+ },
+ "Q215392": {
+  "label": "Norwegian Air Shuttle",
+  "desc": "Norwegian low-cost airline"
+ },
+ "Q216916": {
+  "label": "military aircraft",
+  "desc": "aircraft class designed or used for military duties"
+ },
+ "Q217406": {
+  "label": "French Navy",
+  "desc": "maritime arm of the French Armed Forces"
+ },
+ "Q2311": {
+  "label": "Airbus",
+  "desc": "pan-European aerospace and defence group"
+ },
+ "Q11218": {
+  "label": "United States Marine Corps",
+  "desc": "maritime land force service branch of the United States Armed Forces"
+ },
+ "Q1190598": {
+  "label": "Spirit Airlines",
+  "desc": "defunct ultra low cost airline in the United States (1964/1983–2026)"
+ },
+ "Q1239346": {
+  "label": "supersonic transport",
+  "desc": "commercial airliner able to fly faster than the speed of sound"
+ },
+ "Q1243903": {
+  "label": "SATA Air Açores",
+  "desc": "domestic Portuguese airline"
+ },
+ "Q1304002": {
+  "label": "Indonesian Air Force",
+  "desc": "air warfare branch of Indonesia's military"
+ },
+ "Q1309410": {
+  "label": "single-jet aircraft",
+  "desc": "aircraft using only one jet engine"
+ },
+ "Q1318737": {
+  "label": "UPS Airlines",
+  "desc": "cargo airline in the United States"
+ },
+ "Q1319404": {
+  "label": "Scoot",
+  "desc": "Singaporean low-cost airline and a wholly owned subsidiary of Singapore Airlines"
+ },
+ "Q1322080": {
+  "label": "Saturn AL-31",
+  "desc": "turbofan aircraft engine"
+ },
+ "Q1342413": {
+  "label": "Engine Alliance GP7000",
+  "desc": "turbofan aircraft engine"
+ },
+ "Q184": {
+  "label": "Belarus",
+  "desc": "country in Eastern Europe"
+ },
+ "Q23548": {
+  "label": "National Aeronautics and Space Administration",
+  "desc": "American space and aeronautics agency"
+ },
+ "Q1427735": {
+  "label": "Fleet Air Arm",
+  "desc": "aviation and aerial warfare component of the Royal Navy, part of the British Armed Forces"
+ },
+ "Q1428793": {
+  "label": "Sud-Aviation",
+  "desc": "1957–1970 aerospace manufacturer in France"
+ },
+ "Q1445518": {
+  "label": "military cargo transport aircraft",
+  "desc": "aircraft (fixed- or rotary-wing) primary used to transport military cargo by air"
+ },
+ "Q1501579": {
+  "label": "General Electric CF6",
+  "desc": "turbofan aircraft engine family"
+ },
+ "Q1501584": {
+  "label": "General Electric GEnx",
+  "desc": "turbofan jet engine"
+ },
+ "Q1518049": {
+  "label": "air superiority fighter",
+  "desc": "aircraft class designed specifically for air-to-air warfare"
+ },
+ "Q1519024": {
+  "label": "South African Air Force",
+  "desc": "air warfare branch of the Republic of South Africa's armed forces"
+ },
+ "Q1530156": {
+  "label": "Air Ceylon",
+  "desc": "defunct airline (Ceylon)"
+ },
+ "Q1532217": {
+  "label": "Gloster Aircraft Company",
+  "desc": "1917-1963 aircraft manufacturer in England"
+ },
+ "Q1543102": {
+  "label": "military helicopter",
+  "desc": "helicopter designed or adapted for use by military forces"
+ },
+ "Q11223": {
+  "label": "United States Air Force",
+  "desc": "air service branch of the United States Armed Forces"
+ },
+ "Q11220": {
+  "label": "United States Navy",
+  "desc": "maritime branch of the United States military"
+ },
+ "Q15180": {
+  "label": "Soviet Union",
+  "desc": "former country in Eurasia (1922–1991)"
+ },
+ "Q212": {
+  "label": "Ukraine",
+  "desc": "country in Eastern Europe"
+ },
+ "Q1619018": {
+  "label": "Free French Air Force",
+  "desc": "military unit (1940–1945)"
+ },
+ "Q1627738": {
+  "label": "Lockheed Martin Aeronautics",
+  "desc": "major unit of Lockheed Martin"
+ },
+ "Q1639447": {
+  "label": "Pakistan Air Force",
+  "desc": "air warfare branch of Pakistan's armed forces"
+ },
+ "Q1659797": {
+  "label": "R-2600 Twin Cyclone",
+  "desc": "1935 14-cylinder radial engine family by Wright"
+ },
+ "Q1671891": {
+  "label": "Stearman Aircraft",
+  "desc": "American manufacturing company"
+ },
+ "Q1710103": {
+  "label": "Allison 501 family",
+  "desc": "turboprop engine family by Allison"
+ },
+ "Q1783588": {
+  "label": "XL Airways France",
+  "desc": "former French airline"
+ },
+ "Q1784324": {
+  "label": "Airbus A318",
+  "desc": "2002 airliner series by Airbus"
+ },
+ "Q145": {
+  "label": "United Kingdom",
+  "desc": "island country in north-west Europe"
+ },
+ "Q155": {
+  "label": "Brazil",
+  "desc": "country in South America"
+ },
+ "Q1808230": {
+  "label": "Lockheed L-14 Super Electra",
+  "desc": "family of airliners"
+ },
+ "Q1814147": {
+  "label": "Afghan Air Force",
+  "desc": "former air warfare branch of Afghanistan's armed forces"
+ },
+ "Q1851343": {
+  "label": "R-2800 Double Wasp",
+  "desc": "18-cylinder radial piston engine family by Pratt & Whitney"
+ },
+ "Q1922297": {
+  "label": "Mesa Airlines",
+  "desc": "regional airline from the United States"
+ },
+ "Q1983085": {
+  "label": "Turkish Air Force",
+  "desc": "air warfare branch of Turkish Armed Forces"
+ },
+ "Q1992531": {
+  "label": "Hawker Aircraft",
+  "desc": "1920–1963 aircraft manufacturer in the United Kingdom"
+ },
+ "Q2002451": {
+  "label": "Republic of Singapore Air Force",
+  "desc": "air warfare branch of Singapore's military"
+ },
+ "Q2002470": {
+  "label": "Turkish Aerospace Industries",
+  "desc": "aerospace manufacturer, largest aerospace company in Turkey"
+ },
+ "Q2021591": {
+  "label": "Olympic Airlines",
+  "desc": "defunct national airline of Greece"
+ },
+ "Q1400": {
+  "label": "Pennsylvania",
+  "desc": "state of the United States of America"
+ },
+ "Q1554299": {
+  "label": "Gulfstream Aerospace",
+  "desc": "American business aviation manufacturer"
+ },
+ "Q17485530": {
+  "label": "Qatar Emiri Air Force",
+  "desc": "air warfare branch of Qatar's military"
+ },
+ "Q18379889": {
+  "label": "narrow-body quadjet airliner",
+  "desc": "single-aisle four-engine jet airliner classification"
+ },
+ "Q18379969": {
+  "label": "Boeing 707-320B",
+  "desc": "airliner series by Boeing"
+ },
+ "Q18380285": {
+  "label": "narrow-body jet airliner with 2 engines",
+  "desc": "single-aisle two-engine jet airliner classification"
+ },
+ "Q18491097": {
+  "label": "fighter monoplane with 1 engine",
+  "desc": "aircraft class designed for air-to-air combat with 1 main lifting surface powered by 1 main propulsion engine"
+ },
+ "Q18518465": {
+  "label": "bomber with 2 engines",
+  "desc": "aircraft class designed primarily for aerial bombing with 2 main propulsion engines"
+ },
+ "Q18518652": {
+  "label": "airliner with 2 piston-propeller engines",
+  "desc": "aircraft class designed for commercial air transport with 2 piston-propeller engines for propulsion"
+ },
+ "Q18520599": {
+  "label": "carrier-capable fighter",
+  "desc": "fighter aircraft classification operated from aircraft carriers in support of naval operations"
+ },
+ "Q18552353": {
+  "label": "executive aircraft",
+  "desc": "aircraft intended for transportation of executive and VIP passengers"
+ },
+ "Q18552419": {
+  "label": "trainer biplane",
+  "desc": "aircraft class designed for flight training with 2 main lifting surfaces"
+ },
+ "Q18683432": {
+  "label": "wide-body airliner with 2 jet engines",
+  "desc": "airliner with a twin-aisle passenger cabin and powered by two jet engines"
+ },
+ "Q18784360": {
+  "label": "Airbus A320",
+  "desc": "narrow-body airliner"
+ },
+ "Q19394992": {
+  "label": "wide-body quadjet",
+  "desc": "airliner powered by four jet engines with a twin-aisle passenger cabin"
+ },
+ "Q19799463": {
+  "label": "Rafale B",
+  "desc": "two-seat fighter and operational training aircraft"
+ },
+ "Q20078720": {
+  "label": "airplane with 1 engine",
+  "desc": "fixed-wing aircraft powered by a single main engine"
+ },
+ "Q20857830": {
+  "label": "Air Leisure",
+  "desc": "Egyptian charter airline"
+ },
+ "Q20993617": {
+  "label": "F-16 Fighting Falcon fleet",
+  "desc": "global aircraft fleet"
+ },
+ "Q21014457": {
+  "label": "ferry range",
+  "desc": "maximum distance a vehicle can travel"
+ },
+ "Q21027020": {
+  "label": "military airplane with 2 engines",
+  "desc": "aircraft class designed for military aviation with fixed wings powered by 2 main propulsion engines"
+ },
+ "Q21084531": {
+  "label": "Boeing 757 fleet",
+  "desc": "fleet of Boeing 757 airliners"
+ },
+ "Q21090272": {
+  "label": "single-turboprop transport",
+  "desc": "class of transport aircraft powered by a single turboprop engine"
+ },
+ "Q22691812": {
+  "label": "Eurowings Austria",
+  "desc": "former Austrian low-cost airline"
+ },
+ "Q23979091": {
+  "label": "French Bee",
+  "desc": "French low-cost, long-haul airline"
+ },
+ "Q25304553": {
+  "label": "manufacturer's empty weight",
+  "desc": "weight of the aircraft \"as built\""
+ },
+ "Q101142300": {
+  "label": "TF33-PW-100A",
+  "desc": "turbofan engine model by Pratt & Whitney"
+ },
+ "Q104635298": {
+  "label": "carrier-capable fighter monoplane with 1 engine",
+  "desc": "fighter aircraft designed for operation from aircraft carriers powered by 1 main propulsion engine and with 1 main lifting surface"
+ },
+ "Q2045517": {
+  "label": "Pacific Air Forces",
+  "desc": "United States Air Force major command responsible for forces deployed in the Asia-Pacific region"
+ },
+ "Q2047097": {
+  "label": "V bomber",
+  "desc": "family of three types of British long-range strategic bomber aircraft powered by four jet engines, used by the Royal Air Force"
+ },
+ "Q2061821": {
+  "label": "Supermarine",
+  "desc": "1913–1960 aircraft manufacturer"
+ },
+ "Q2062751": {
+  "label": "Royal Moroccan Air Force",
+  "desc": "air warfare branch of Morocco's military"
+ },
+ "Q2085043": {
+  "label": "Albanian Air Force",
+  "desc": "air warfare branch of Albania's armed forces"
+ },
+ "Q2107961": {
+  "label": "JT3D",
+  "desc": "1958 turbofan engine family by Pratt & Whitney"
+ },
+ "Q2125613": {
+  "label": "land-based aircraft",
+  "desc": "aircraft class capable of take off and landing using conventional runways and other land surfaces"
+ },
+ "Q2222528": {
+  "label": "SANSA",
+  "desc": "airline of Costa Rica"
+ },
+ "Q2301347": {
+  "label": "Argentine Army",
+  "desc": "ground warfare branch of Argentina's armed forces"
+ },
+ "Q2329219": {
+  "label": "Salvadoran Air Force",
+  "desc": "air warfare branch of the Armed Forces of El Salvador"
+ },
+ "Q2331387": {
+  "label": "Yugoslav Air Force",
+  "desc": "1945–1992 aerial warfare branch of Yugoslavia's armed forces"
+ },
+ "Q2341000": {
+  "label": "Revolutionary Air and Air Defense Force",
+  "desc": "air warfare branch of Cuba's military"
+ },
+ "Q104708087": {
+  "label": "touring aircraft",
+  "desc": "light aircraft designed for personal transportation and recreation by private operators"
+ },
+ "Q104882966": {
+  "label": "land-based airlifter monoplane",
+  "desc": "airlifter designed for operation from land surfaces with 1 main lifting surface"
+ },
+ "Q106504531": {
+  "label": "Air Premia",
+  "desc": "airline in South Korea"
+ },
+ "Q108251249": {
+  "label": "ITA Airways",
+  "desc": "state-owned flag carrier of Italy"
+ },
+ "Q113179801": {
+  "label": "Twin Wasp S1C3G",
+  "desc": "engine model by Pratt & Whitney"
+ },
+ "Q117464905": {
+  "label": "French Air and Space Force",
+  "desc": "air and space warfare branch of France's armed forces"
+ },
+ "Q118958753": {
+  "label": "land-based jet airplane",
+  "desc": "aircraft classification"
+ },
+ "Q119142340": {
+  "label": "land-based strategic jet bomber",
+  "desc": "aircraft classification"
+ },
+ "Q119143001": {
+  "label": "strategic bomber with 4 jet engines",
+  "desc": "aircraft classification based on intended function, number of engines and type of propulsion"
+ },
+ "Q119144457": {
+  "label": "bomber aircraft with 4 piston-propeller engines",
+  "desc": "classification of military bomber aircraft powered by four piston-propeller aero engines"
+ },
+ "Q125891697": {
+  "label": "reconnaissance landplane",
+  "desc": "fixed-wing aircraft intended for aerial reconnaissance duties operated from conventional runways"
+ },
+ "Q134432346": {
+  "label": "Fairchild Republic",
+  "desc": "subsidiary company of Fairchild Industries in the United States"
+ },
+ "Q135214932": {
+  "label": "single-seat fighter",
+  "desc": "fighter plane with a crew of one person"
+ },
+ "Q2411424": {
+  "label": "Hughes Helicopters",
+  "desc": "former military vehicle company"
+ },
+ "Q2443729": {
+  "label": "Iraqi Air Force",
+  "desc": "aerial warfare branch of Iraq's armed forces"
+ },
+ "Q2523684": {
+  "label": "airplane with 4 jet engines",
+  "desc": "aircraft class with fixed wings propelled by four main jet engines"
+ },
+ "Q14628877": {
+  "label": "Hi Fly Malta",
+  "desc": "Maltese charter airline"
+ },
+ "Q15056995": {
+  "label": "aircraft model",
+  "desc": "specific aircraft design and specification, differentiated from others of its family"
+ },
+ "Q15056993": {
+  "label": "aircraft family",
+  "desc": "group of related aircraft models sharing the same basic design"
+ },
+ "Q15126142": {
+  "label": "transport aircraft",
+  "desc": "aircraft intended to carry passengers and cargo"
+ },
+ "Q15407859": {
+  "label": "Evelop Airlines",
+  "desc": "Spanish Charter Airline"
+ },
+ "Q15643532": {
+  "label": "PT6A-114",
+  "desc": "turboprop engine model by Pratt & Whitney Canada"
+ },
+ "Q15817988": {
+  "label": "H-60",
+  "desc": "1974 military helicopter family by Sikorsky"
+ },
+ "Q17103978": {
+  "label": "TF34",
+  "desc": "military turbofan engine"
+ },
+ "Q17374977": {
+  "label": "T53-L-11",
+  "desc": "turboshaft engine model by Lycoming"
+ },
+ "Q17374999": {
+  "label": "T53-L-9A",
+  "desc": "turboshaft engine model by Lycoming"
+ },
+ "Q17405091": {
+  "label": "Turbomeca Arriel 1E2",
+  "desc": "550 kW version of the Arriel 1E turboshaft engine"
+ },
+ "Q291796": {
+  "label": "China Eastern Airlines",
+  "desc": "airline headquartered in China"
+ },
+ "Q291944": {
+  "label": "Sichuan Airlines",
+  "desc": "international airline headquartered in Chengdu, Sichuan, People's Republic of China"
+ },
+ "Q292428": {
+  "label": "Hainan Airlines",
+  "desc": "airline headquartered in Haikou, People's Republic of China"
+ },
+ "Q29": {
+  "label": "Spain",
+  "desc": "country in southwestern Europe"
+ },
+ "Q300924": {
+  "label": "AirBaltic",
+  "desc": "Latvian airline; flag-carrier airline of Latvia"
+ },
+ "Q304134": {
+  "label": "Belgian Air Force",
+  "desc": "Belgian aerospace component of the Defense"
+ },
+ "Q308889": {
+  "label": "Cessna",
+  "desc": "aircraft manufacturing subsidiary of Textron"
+ },
+ "Q308911": {
+  "label": "Avianca",
+  "desc": "Colombian airline"
+ },
+ "Q308952": {
+  "label": "Malaysia Airlines",
+  "desc": "flag-carrier airline of Malaysia"
+ },
+ "Q308974": {
+  "label": "Croatia Airlines",
+  "desc": "flag-carrier airline of the Republic of Croatia"
+ },
+ "Q312517": {
+  "label": "Condor Flugdienst",
+  "desc": "German leisure airline"
+ },
+ "Q320018": {
+  "label": "interceptor",
+  "desc": "fighter aircraft classification; tasked with defensive interception of enemy aircraft"
+ },
+ "Q327827": {
+  "label": "Estonian Defence Forces",
+  "desc": "combined military forces of Estonia"
+ },
+ "Q329953": {
+  "label": "Northrop Grumman Corporation",
+  "desc": "American aerospace and defense technology corporation"
+ },
+ "Q381576": {
+  "label": "Italian Air Force",
+  "desc": "air warfare branch of Italy's armed forces"
+ },
+ "Q385642": {
+  "label": "fighter-bomber",
+  "desc": "multi-role combat aircraft designed to both combat other aircraft and to employ bombs against ground targets"
+ },
+ "Q398878": {
+  "label": "AgustaWestland",
+  "desc": "2000-2015 helicopter manufacturer in Europe"
+ },
+ "Q404766": {
+  "label": "Royal Thai Air Force",
+  "desc": "aerial warfare branch of Thailand's military"
+ },
+ "Q406632": {
+  "label": "AirAsia X",
+  "desc": "Malaysian Airline"
+ },
+ "Q406643": {
+  "label": "AirAsia",
+  "desc": "Malaysian low-cost airline"
+ },
+ "Q330658": {
+  "label": "Indian Air Force",
+  "desc": "Aerial service branch of the Indian Armed Forces"
+ },
+ "Q332980": {
+  "label": "Air Europa",
+  "desc": "Spanish airline"
+ },
+ "Q333498": {
+  "label": "Bombardier",
+  "desc": "aerospace and transportation manufacturer in Canada"
+ },
+ "Q333679": {
+  "label": "Azerbaijan Airlines",
+  "desc": "national airline of Azerbaijan"
+ },
+ "Q335147": {
+  "label": "Wizz Air",
+  "desc": "Hungarian low-cost airline"
+ },
+ "Q339237": {
+  "label": "Air Tahiti Nui",
+  "desc": "flag-carrier airline of French Polynesia"
+ },
+ "Q341038": {
+  "label": "aircraft with 8 jet engines",
+  "desc": "aircraft class powered by 8 jet propulsion engines"
+ },
+ "Q374740": {
+  "label": "EgyptAir",
+  "desc": "national airline of Egypt"
+ },
+ "Q378442": {
+  "label": "Islamic Republic of Iran Air Force",
+  "desc": "aerial service branch of the Islamic Republic of Iran Army"
+ },
+ "Q381195": {
+  "label": "Aerosucre",
+  "desc": "Colombian cargo airline"
+ },
+ "Q381508": {
+  "label": "Aeroméxico Connect",
+  "desc": "Mexican regional airline"
+ },
+ "Q381563": {
+  "label": "Aeroméxico",
+  "desc": "Flag Carrier of Mexico"
+ },
+ "Q407497": {
+  "label": "Air Malawi",
+  "desc": "defunct airline in Malawi"
+ },
+ "Q407556": {
+  "label": "Air Mauritius",
+  "desc": "flag-carrier airline of Mauritius"
+ },
+ "Q407622": {
+  "label": "Air National Guard",
+  "desc": "air warfare component of the United States National Guard"
+ },
+ "Q407624": {
+  "label": "Air Namibia",
+  "desc": "defunct national airline of Namibia"
+ },
+ "Q407694": {
+  "label": "Air Nostrum",
+  "desc": "regional airline in Spain"
+ },
+ "Q407783": {
+  "label": "Air Seychelles",
+  "desc": "national airline of the Seychelles"
+ },
+ "Q407842": {
+  "label": "Air Tanzania",
+  "desc": "flag carrier airline of Tanzania"
+ },
+ "Q69906": {
+  "label": "Air India",
+  "desc": "flag-carrier airline of India"
+ },
+ "Q255216": {
+  "label": "twin-boom aircraft",
+  "desc": "aircraft configuration utilizing two longitudinal booms for support of ancillary items"
+ },
+ "Q262330": {
+  "label": "CFM International LEAP",
+  "desc": "turbofan"
+ },
+ "Q276294": {
+  "label": "Armed Forces of Bosnia and Herzegovina",
+  "desc": "combined military forces of Bosnia and Herzegovina"
+ },
+ "Q285246": {
+  "label": "de Havilland Canada",
+  "desc": "former Canadian aerospace manufacturer"
+ },
+ "Q288955": {
+  "label": "Olympus 593",
+  "desc": "1960s British/French turbojet aircraft engine"
+ },
+ "Q291090": {
+  "label": "China Southern Airlines",
+  "desc": "major airline in China, headquartered in Guangzhou, Guangdong"
+ },
+ "Q406695": {
+  "label": "AirTran Airways",
+  "desc": "former American low-cost airline"
+ },
+ "Q406764": {
+  "label": "Air Algérie",
+  "desc": "flag-carrier airline of Algeria"
+ },
+ "Q406847": {
+  "label": "Air Austral",
+  "desc": "Airline from Reunion"
+ },
+ "Q406992": {
+  "label": "Air Caraïbes",
+  "desc": "French regional airline in Guadeloupe"
+ },
+ "Q407015": {
+  "label": "Air Combat Command",
+  "desc": "United States Air Force major command responsible for most US-based combat units"
+ },
+ "Q407064": {
+  "label": "Air Education and Training Command",
+  "desc": "United States Air Force major command responsible for service schools and flight training"
+ },
+ "Q407191": {
+  "label": "Air Force Reserve Command",
+  "desc": "United States Air Force major command responsible for the federal air reserve component"
+ },
+ "Q407292": {
+  "label": "Air Greenland",
+  "desc": "flag carrier airline of Greenland"
+ },
+ "Q407371": {
+  "label": "Air Inuit",
+  "desc": "Canadian regional airline"
+ },
+ "Q597485": {
+  "label": "Kam Air",
+  "desc": "airline in Afghanistan"
+ },
+ "Q605336": {
+  "label": "Boeing C-135 Stratolifter",
+  "desc": "military airlifter family"
+ },
+ "Q610003": {
+  "label": "Uzbekistan Airways",
+  "desc": "flag carrier of Uzbekistan, headquartered in Tashkent"
+ },
+ "Q613254": {
+  "label": "Pilatus Aircraft",
+  "desc": "aircraft manufacturer located in Switzerland"
+ },
+ "Q627537": {
+  "label": "monoplane",
+  "desc": "aircraft class equipped with one main lifting surface"
+ },
+ "Q631668": {
+  "label": "Hellenic Air Force",
+  "desc": "air warfare branch of Greece's military"
+ },
+ "Q632404": {
+  "label": "Westinghouse Electric Corporation",
+  "desc": "former American manufacturing company"
+ },
+ "Q407869": {
+  "label": "Air Transat",
+  "desc": "airline in Canada"
+ },
+ "Q408408": {
+  "label": "Aircalin",
+  "desc": "international airline of New Caledonia"
+ },
+ "Q420843": {
+  "label": "Komsomolsk-on-Amur Aircraft Production Association",
+  "desc": "aerospace manufacturer"
+ },
+ "Q426851": {
+  "label": "Martinair",
+  "desc": "Dutch airline"
+ },
+ "Q431059": {
+  "label": "Royal Danish Air Force",
+  "desc": "air warfare branch of Denmark's armed forces"
+ },
+ "Q431757": {
+  "label": "Volaris",
+  "desc": "Mexican low-cost airline"
+ },
+ "Q438061": {
+  "label": "Armed Forces of the Philippines",
+  "desc": "combined military forces of the Philippines"
+ },
+ "Q459477": {
+  "label": "FedEx",
+  "desc": "American multinational delivery services company"
+ },
+ "Q66": {
+  "label": "Boeing",
+  "desc": "American global aerospace and defense corporation"
+ },
+ "Q67": {
+  "label": "Airbus Commercial Aircraft",
+  "desc": "European aircraft manufacturer, subsidiary of Airbus SE"
+ },
+ "Q38": {
+  "label": "Italy",
+  "desc": "country in southern Europe"
+ },
+ "Q460373": {
+  "label": "Air Serbia",
+  "desc": "flag-carrier airline of Serbia"
+ },
+ "Q460487": {
+  "label": "Dassault Aviation",
+  "desc": "aerospace manufacturer in France"
+ },
+ "Q462211": {
+  "label": "Israeli Air Force",
+  "desc": "aerial warfare branch of the Israel Defense Forces"
+ },
+ "Q32141": {
+  "label": "Cathay Pacific",
+  "desc": "flag carrier of Hong Kong"
+ },
+ "Q32245": {
+  "label": "Singapore Airlines",
+  "desc": "the flag carrier airline of Singapore"
+ },
+ "Q32277": {
+  "label": "Virgin Atlantic",
+  "desc": "British airline"
+ },
+ "Q262": {
+  "label": "Algeria",
+  "desc": "country in North Africa"
+ },
+ "Q634227": {
+  "label": "Beechcraft",
+  "desc": "aircraft manufacturer in the United States"
+ },
+ "Q635303": {
+  "label": "Air Corps",
+  "desc": "air warfare branch of the Irish armed forces"
+ },
+ "Q635598": {
+  "label": "Lithuanian Armed Forces",
+  "desc": "combined military forces of Lithuania"
+ },
+ "Q635824": {
+  "label": "Tyrolean Jet Services",
+  "desc": "Defunct Austrian airline established in 1978"
+ },
+ "Q638900": {
+  "label": "Kenya Airways",
+  "desc": "flag-carrier airline of Kenya"
+ },
+ "Q642610": {
+  "label": "Hawaiian Airlines",
+  "desc": "airline in the western United States"
+ },
+ "Q644459": {
+  "label": "Vought",
+  "desc": "series of related aerospace companies"
+ },
+ "Q645084": {
+  "label": "Virgin America",
+  "desc": "airline in the United States"
+ },
+ "Q32396": {
+  "label": "American Airlines",
+  "desc": "major airline of the United States"
+ },
+ "Q32491": {
+  "label": "Qantas Airways",
+  "desc": "the flag carrier airline of Australia"
+ },
+ "Q34486": {
+  "label": "helicopter",
+  "desc": "aerodyne using powered rotary wings for primary lift generation"
+ },
+ "Q654953": {
+  "label": "Ariana Afghan Airlines",
+  "desc": "flag carrier airline of Afghanistan"
+ },
+ "Q655224": {
+  "label": "British Aircraft Corporation",
+  "desc": "1960-1977 aerospace manufacturer in the United Kingdom"
+ },
+ "Q677831": {
+  "label": "Piedmont Airlines",
+  "desc": "former American regional airline, operating from 1948–89"
+ },
+ "Q688072": {
+  "label": "Swiss Air Force",
+  "desc": "Air component of the Swiss Armed Forces"
+ },
+ "Q690789": {
+  "label": "LATAM Brasil",
+  "desc": "Brazilian airline"
+ },
+ "Q694098": {
+  "label": "Swissair",
+  "desc": "defunct national airline of Switzerland"
+ },
+ "Q698242": {
+  "label": "Bell 212",
+  "desc": "1968 utility helicopter family by Bell"
+ },
+ "Q39": {
+  "label": "Switzerland",
+  "desc": "country in Central Europe"
+ },
+ "Q473231": {
+  "label": "Gulf Air",
+  "desc": "flag carrier of Bahrain"
+ },
+ "Q483229": {
+  "label": "Republic of Korea Air Force",
+  "desc": "air warfare branch of South Korea's military"
+ },
+ "Q502940": {
+  "label": "General Dynamics",
+  "desc": "American aerospace and defense manufacturing conglomerate"
+ },
+ "Q503308": {
+  "label": "Southwest Airlines",
+  "desc": "airline of the United States"
+ },
+ "Q507720": {
+  "label": "strategic bomber",
+  "desc": "aircraft classification intended to conduct strategic bombing missions"
+ },
+ "Q40": {
+  "label": "Austria",
+  "desc": "country in Central Europe"
+ },
+ "Q699945": {
+  "label": "Germania",
+  "desc": "former privately owned German airline"
+ },
+ "Q700849": {
+  "label": "Eurofighter Jagdflugzeug GmbH",
+  "desc": "aerospace manufacturer in Europe"
+ },
+ "Q700918": {
+  "label": "Austrian Air Force",
+  "desc": "air warfare branch of Austria's military"
+ },
+ "Q702659": {
+  "label": "Republic of China Air Force",
+  "desc": "aviation branch of the Republic of China's armed forces on Taiwan"
+ },
+ "Q2556685": {
+  "label": "United Arab Emirates Air Force",
+  "desc": "aerial warfare branch of the United Arab Emirates' military"
+ },
+ "Q2599083": {
+  "label": "IAE V2500",
+  "desc": "turbofan engine"
+ },
+ "Q2628695": {
+  "label": "National Air Force of Angola",
+  "desc": "aerial warfare branch of Angola's armed forces"
+ },
+ "Q2661064": {
+  "label": "Honduran Air Force",
+  "desc": "air warfare branch of Honduras' military"
+ },
+ "Q2665958": {
+  "label": "Argentine Naval Aviation",
+  "desc": "aviation branch of the Navy of the Argentine Republic and one of its four operational commands"
+ },
+ "Q2735392": {
+  "label": "utility helicopter",
+  "desc": "helicopter designed for multiple roles interchangeably"
+ },
+ "Q2736067": {
+  "label": "military transport helicopter",
+  "desc": "helicopter used for transporting goods or troops"
+ },
+ "Q2814794": {
+  "label": "20th Fighter Wing",
+  "desc": "active United States Air Force Air Combat Command formation; Shaw Air Force Base host unit"
+ },
+ "Q2828184": {
+  "label": "Air Canada Rouge",
+  "desc": "low-cost airline based in Canada"
+ },
+ "Q30": {
+  "label": "United States",
+  "desc": "country located primarily in North America"
+ },
+ "Q37230": {
+  "label": "Central Intelligence Agency",
+  "desc": "national foreign intelligence agency of the United States"
+ },
+ "Q40435": {
+  "label": "Buffalo",
+  "desc": "city and county seat of Erie County, New York, United States"
+ },
+ "Q298": {
+  "label": "Chile",
+  "desc": "country in South America"
+ },
+ "Q3046568": {
+  "label": "Eastern Provincial Airways",
+  "desc": "Defunct Canadian airline"
+ },
+ "Q3261888": {
+  "label": "tanker aircraft",
+  "desc": "aircraft intended to supply fuel to other aircraft in flight"
+ },
+ "Q3278675": {
+  "label": "Airbus A321",
+  "desc": "airliner series, stretched series of the A320 family"
+ },
+ "Q3317803": {
+  "label": "Airbus A319",
+  "desc": "airliner series, shortened version of the A320 family"
+ },
+ "Q3492303": {
+  "label": "Southern Airways",
+  "desc": "defunct American airline 1949–1979"
+ },
+ "Q3534114": {
+  "label": "heavy bomber",
+  "desc": "bomber aircraft of the largest size and load carrying capacity"
+ },
+ "Q3574620": {
+  "label": "CFM International CFM56",
+  "desc": "family of turbofan aircraft engines"
+ },
+ "Q3958034": {
+  "label": "Argentine Army Aviation",
+  "desc": "aviation branch of the Argentine Army"
+ },
+ "Q4120025": {
+  "label": "jet airliner",
+  "desc": "aircraft classification based on intended function and type of propulsion"
+ },
+ "Q45798": {
+  "label": "Gifu",
+  "desc": "city in the south-central portion of Gifu Prefecture, Japan"
+ },
+ "Q46397": {
+  "label": "McDonnell Douglas F/A-18 Hornet",
+  "desc": "multi-role combat aircraft family by McDonnell Douglas"
+ },
+ "Q51747": {
+  "label": "Air China",
+  "desc": "flag carrier of the People's Republic of China"
+ },
+ "Q51756": {
+  "label": "China Airlines",
+  "desc": "flag carrier and largest airline in Republic of China"
+ },
+ "Q398": {
+  "label": "Bahrain",
+  "desc": "country in the Persian Gulf"
+ },
+ "Q519560": {
+  "label": "North American Aviation",
+  "desc": "former aerospace manufacturer in the United States"
+ },
+ "Q520693": {
+  "label": "United States Air Forces in Europe – Air Forces Africa",
+  "desc": "United States Air Force major command"
+ },
+ "Q520869": {
+  "label": "TUI fly Netherlands",
+  "desc": "Dutch charter airline"
+ },
+ "Q523553": {
+  "label": "Royal Netherlands East Indies Army",
+  "desc": "military force maintained by the Netherlands in its colony of the Netherlands East Indies"
+ },
+ "Q526550": {
+  "label": "TUI fly Belgium",
+  "desc": "Belgian charter airline with its registered office at Brussels Airport"
+ },
+ "Q4260024": {
+  "label": "Flying Fortress",
+  "desc": "aircraft classification based on intended function, method of lift, and number of engines"
+ },
+ "Q4263139": {
+  "label": "BOC Aviation",
+  "desc": "Aircraft leasing company"
+ },
+ "Q4640633": {
+  "label": "55th Fighter Squadron",
+  "desc": "354th Fighter Squadron"
+ },
+ "Q4643597": {
+  "label": "77th Fighter Squadron",
+  "desc": "military unit"
+ },
+ "Q4643737": {
+  "label": "79th Fighter Squadron",
+  "desc": "military unit"
+ },
+ "Q4687934": {
+  "label": "AerCap",
+  "desc": "aircraft leasing company"
+ },
+ "Q4697690": {
+  "label": "AirTanker Services Limited",
+  "desc": "British aircraft leasing company, operating the RAF Voyager military multi-role tanker transport"
+ },
+ "Q4698079": {
+  "label": "Air Manas",
+  "desc": "former Kyrgyzstani airline"
+ },
+ "Q4883194": {
+  "label": "Huey",
+  "desc": "1956 helicopter family by Bell"
+ },
+ "Q4993068": {
+  "label": "regional jet",
+  "desc": "jet-powered airliner for operating lower-density and/or high-frequency routes"
+ },
+ "Q5029804": {
+  "label": "Canadian Car and Foundry",
+  "desc": "Transportation manufacturer in Canada, 1909-1980s"
+ },
+ "Q5201852": {
+  "label": "Czechoslovak Air Force",
+  "desc": "1918-1992 aerial warfare branch of Czechoslovakia's military"
+ },
+ "Q5583748": {
+  "label": "Goodyear Aerospace",
+  "desc": "defunct aerospace and defense company"
+ },
+ "Q7116474": {
+  "label": "Ozark Air Lines",
+  "desc": "former American regional airline (1950–1986)"
+ },
+ "Q28719599": {
+  "label": "Cyprus Airways",
+  "desc": "Cypriot airline founded in 2016"
+ },
+ "Q33232651": {
+  "label": "easyJet Europe",
+  "desc": "European low-cost airline based in Austria"
+ },
+ "Q55525588": {
+  "label": "Airbus Canada",
+  "desc": "Canadian aircraft manufacturer"
+ },
+ "Q60744961": {
+  "label": "Samsung Aerospace",
+  "desc": "South Korean aerospace manufacturer"
+ },
+ "Q63244919": {
+  "label": "Cessna aircraft",
+  "desc": "aircraft designed or manufactured by Cessna"
+ },
+ "Q66369836": {
+  "label": "Aigle Azur (1946)",
+  "desc": "defunct airline in France 1946-1955"
+ },
+ "Q67487859": {
+  "label": "general aviation monoplane",
+  "desc": "aircraft class"
+ },
+ "Q68053600": {
+  "label": "military monoplane with 1 engine",
+  "desc": "aircraft class designed for military aviation duties with 1 main lifting surface powered by 1 main propulsion engine"
+ },
+ "Q68072093": {
+  "label": "land-based utility aircraft",
+  "desc": "aircraft class designed for multiple duties capable of operation from land surfaces"
+ },
+ "Q68111228": {
+  "label": "monoplane with 4 engines",
+  "desc": "aircraft class with one main lifting surface powered by 4 main propulsion engines"
+ },
+ "Q68119792": {
+  "label": "aircraft with turboprop engines",
+  "desc": "aircraft class powered by turboprop engines"
+ },
+ "Q69129709": {
+  "label": "land-based fighter monoplane",
+  "desc": "aircraft class designed for air combat capable of operation from land with one main lifting surface"
+ },
+ "Q69144217": {
+  "label": "land-based multi-role combat aircraft",
+  "desc": "aircraft class designed for multiple military missions capable of operation from land"
+ },
+ "Q70180928": {
+  "label": "land-based bomber monoplane",
+  "desc": "bomber airplane class"
+ },
+ "Q70181377": {
+  "label": "land-based biplane",
+  "desc": "biplane class"
+ },
+ "Q53085": {
+  "label": "Mexicana de Aviación",
+  "desc": "defunct Mexican airline"
+ },
+ "Q56013": {
+  "label": "German Air Force",
+  "desc": "air warfare branch of Germany's military"
+ },
+ "Q57770": {
+  "label": "Argentine Air Force",
+  "desc": "air warfare branch of Argentina's armed forces"
+ },
+ "Q58707": {
+  "label": "Aeroflot",
+  "desc": "flag carrier of Russia"
+ },
+ "Q43": {
+  "label": "Turkey",
+  "desc": "country in West Asia and Southeast Europe"
+ },
+ "Q408": {
+  "label": "Australia",
+  "desc": "country in Oceania"
+ },
+ "Q645290": {
+  "label": "Líneas Aéreas del Estado (LADE)",
+  "desc": "state-owned airline of Argentina"
+ },
+ "Q646741": {
+  "label": "Vueling",
+  "desc": "Spanish low-cost airline"
+ },
+ "Q649178": {
+  "label": "LATAM Airlines",
+  "desc": "airline of Chile"
+ },
+ "Q650639": {
+  "label": "Aérospatiale",
+  "desc": "1970-1999 aerospace manufacturer"
+ },
+ "Q651778": {
+  "label": "Douglas",
+  "desc": "1921-1967 aerospace manufacturer in the United States"
+ },
+ "Q652023": {
+  "label": "Chilean Air Force",
+  "desc": "air warfare branch of Chile's armed forces"
+ },
+ "Q541179": {
+  "label": "Saudia",
+  "desc": "flag-carrier airline of Saudi Arabia"
+ },
+ "Q414": {
+  "label": "Argentina",
+  "desc": "country in South America"
+ },
+ "Q31": {
+  "label": "Belgium",
+  "desc": "country in western Europe"
+ },
+ "Q4548": {
+  "label": "Turkish Airlines",
+  "desc": "national flag-carrier airline of Turkey"
+ },
+ "Q6387": {
+  "label": "Boeing 737",
+  "desc": "1967 twin-engine jet-powered airliner family"
+ },
+ "Q6475": {
+  "label": "Airbus A320 family",
+  "desc": "1987 jet airliner family by Airbus including the A318, A319, A320, A321 and ACJ series"
+ },
+ "Q25456": {
+  "label": "Royal Canadian Air Force",
+  "desc": "air warfare and space branch of the Canadian Armed Forces"
+ },
+ "Q542164": {
+  "label": "Royal New Zealand Air Force",
+  "desc": "air force component of the New Zealand Defence Force"
+ },
+ "Q549189": {
+  "label": "Sikorsky Aircraft Corporation",
+  "desc": "aerospace manufacturer in the United States"
+ },
+ "Q560406": {
+  "label": "fifth-generation jet fighter",
+  "desc": "classification of jet-powered fighter aircraft developed from the 1990s through the 2020s"
+ },
+ "Q572621": {
+  "label": "double-deck aircraft",
+  "desc": "aircraft with two passenger decks"
+ },
+ "Q580486": {
+  "label": "NA-16",
+  "desc": "1935 military trainer aircraft family by North American Aviation"
+ },
+ "Q580556": {
+  "label": "Royal Netherlands Air Force",
+  "desc": "air warfare branch of the Netherlands' armed forces"
+ },
+ "Q581161": {
+  "label": "Ural Airlines",
+  "desc": "airline based in Russia"
+ },
+ "Q585456": {
+  "label": "Snecma M88",
+  "desc": "French afterburning turbofan engine"
+ },
+ "Q591136": {
+  "label": "Portuguese Air Force",
+  "desc": "aerial warfare branch of Portugal's armed forces"
+ },
+ "Q4829490": {
+  "label": "Avro International Aerospace",
+  "desc": ""
+ },
+ "Q750": {
+  "label": "Bolivia",
+  "desc": "sovereign state in South America"
+ },
+ "Q96": {
+  "label": "Mexico",
+  "desc": "country in North America"
+ },
+ "Q778": {
+  "label": "The Bahamas",
+  "desc": "island sovereign state in the West Indies"
+ },
+ "Q902": {
+  "label": "Bangladesh",
+  "desc": "country in South Asia"
+ },
+ "Q786": {
+  "label": "Dominican Republic",
+  "desc": "island sovereign state in the Caribbean Sea"
+ },
+ "Q800": {
+  "label": "Costa Rica",
+  "desc": "country in Central America"
+ },
+ "Q739": {
+  "label": "Colombia",
+  "desc": "country in South America"
+ },
+ "Q916": {
+  "label": "Angola",
+  "desc": "country on the west coast of Southern Africa"
+ },
+ "Q963": {
+  "label": "Botswana",
+  "desc": "sovereign state in Southern Africa"
+ },
+ "Q889": {
+  "label": "Afghanistan",
+  "desc": "country in Central and South Asia"
+ },
+ "Q7233": {
+  "label": "Lockheed Corporation",
+  "desc": "1926-1995 aerospace manufacturer in the United States"
+ },
+ "Q7240": {
+  "label": "Lockheed Martin",
+  "desc": "US aerospace and defense manufacturer"
+ },
+ "Q783911": {
+  "label": "Swedish Armed Forces",
+  "desc": "combined military forces of Sweden"
+ },
+ "Q795324": {
+  "label": "Boeing Defense, Space & Security",
+  "desc": "unit of The Boeing Company responsible for defense and aerospace products and services"
+ },
+ "Q796197": {
+  "label": "Robinson Helicopter Company",
+  "desc": "helicopter manufacturer in the United States"
+ },
+ "Q797197": {
+  "label": "BWIA West Indies Airways",
+  "desc": "defunct national airline of Trinidad and Tobago (1939–2006)"
+ },
+ "Q811995": {
+  "label": "Bavaria Fluggesellschaft",
+  "desc": "former German airline"
+ },
+ "Q815723": {
+  "label": "Bell Textron",
+  "desc": "aerospace manufacturer in the United States"
+ },
+ "Q715113": {
+  "label": "EVA Air",
+  "desc": "Taiwanese international airline"
+ },
+ "Q723344": {
+  "label": "Bolivarian National Military Aviation of Venezuela",
+  "desc": "aerial warfare branch of Venezuela's armed forces"
+ },
+ "Q727074": {
+  "label": "Virgin Australia",
+  "desc": "airline from Australia"
+ },
+ "Q739416": {
+  "label": "BAE Systems",
+  "desc": "defense, security and aerospace company"
+ },
+ "Q748148": {
+  "label": "Kawasaki Heavy Industries",
+  "desc": "Japanese multinational manufacturing company"
+ },
+ "Q753058": {
+  "label": "attack helicopter",
+  "desc": "aircraft class designed to attack ground targets with lift provided by a powered rotor"
+ },
+ "Q753283": {
+  "label": "stealth aircraft",
+  "desc": "aircraft which use stealth technology to avoid detection"
+ },
+ "Q767627": {
+  "label": "Jetstar Airways",
+  "desc": "Australian low-cost airline"
+ },
+ "Q773662": {
+  "label": "SkyWest Airlines",
+  "desc": "American regional airline"
+ },
+ "Q781770": {
+  "label": "Austrian Airlines",
+  "desc": "Austrian flag carrier airline"
+ },
+ "Q782557": {
+  "label": "FedEx Express",
+  "desc": "cargo airline based in Memphis, Tennessee, United States"
+ },
+ "Q783164": {
+  "label": "Royal Jordanian Air Force",
+  "desc": "air warfare branch of Jordan's military"
+ },
+ "Q8766": {
+  "label": "British Airways",
+  "desc": "flag carrier airline of the United Kingdom"
+ },
+ "Q8779": {
+  "label": "BA CityFlyer",
+  "desc": "subsidiary airline of British Airways"
+ },
+ "Q8793": {
+  "label": "Boeing Commercial Airplanes",
+  "desc": "designs, assembles, markets and sells commercial jet aircraft"
+ },
+ "Q9212": {
+  "label": "United States Army",
+  "desc": "land service branch of the United States Armed Forces"
+ },
+ "Q860379": {
+  "label": "Oman Air",
+  "desc": "flag carrier of Oman"
+ },
+ "Q861031": {
+  "label": "Royal Air Force of Oman",
+  "desc": "air warfare branch of Oman's military"
+ },
+ "Q866103": {
+  "label": "Royal Air Maroc",
+  "desc": "flag-carrier airline of Morocco"
+ },
+ "Q889751": {
+  "label": "Japan Ground Self-Defense Force",
+  "desc": "army branch of the Japanese armed forces"
+ },
+ "Q891779": {
+  "label": "Bombardier Aerospace",
+  "desc": "Canadian aerospace manufacturer"
+ },
+ "Q911456": {
+  "label": "Brewster Aeronautical Corporation",
+  "desc": "defunct aerospace manufacturer"
+ },
+ "Q912979": {
+  "label": "Northrop",
+  "desc": "1939–1994 aerospace manufacturer in the United States"
+ },
+ "Q918504": {
+  "label": "Polish Air Force",
+  "desc": "aerial warfare branch of Poland's armed forces"
+ },
+ "Q822614": {
+  "label": "Alaska Airlines",
+  "desc": "major American airline"
+ },
+ "Q823635": {
+  "label": "Royal Australian Air Force",
+  "desc": "air warfare branch of Australia's armed forces"
+ },
+ "Q824225": {
+  "label": "Royal Jordanian",
+  "desc": "flag-carrier airline of Jordan"
+ },
+ "Q829743": {
+  "label": "German Army Aviation Corps",
+  "desc": "German Army Aviation"
+ },
+ "Q830305": {
+  "label": "Japan Air Self-Defense Force",
+  "desc": "air warfare branch of Japan's armed forces"
+ },
+ "Q832489": {
+  "label": "short takeoff and landing aircraft",
+  "desc": "aircraft class capable of take off and landing from surfaces of limited length"
+ },
+ "Q833218": {
+  "label": "Spanish Air and Space Force",
+  "desc": "air and space warfare branch of Spain's armed forces"
+ },
+ "Q842262": {
+  "label": "narrow-body airliner",
+  "desc": "aircraft classification"
+ },
+ "Q846910": {
+  "label": "Philippine Airlines",
+  "desc": "flag-carrier airline of the Philippines"
+ },
+ "Q847492": {
+  "label": "Finnish Air Force",
+  "desc": "aerial warfare branch of Finland's armed forces"
+ },
+ "Q850403": {
+  "label": "multi-role combat aircraft",
+  "desc": "military aircraft intended to perform different roles in combat"
+ },
+ "Q852650": {
+  "label": "Thomas Cook Airlines",
+  "desc": "defunct British charter airline"
+ },
+ "Q853937": {
+  "label": "Iraqi Airways",
+  "desc": "Flag-carrier airline of Iraq"
+ },
+ "Q859510": {
+  "label": "Middle East Airlines - Air Liban",
+  "desc": "Flag-carrier airline of Lebanon"
+ },
+ "Q93406914": {
+  "label": "utility transport aircraft",
+  "desc": "aircraft class designed for carrying cargo or passengers and capable of multiple transport-related duties"
+ },
+ "Q95615422": {
+  "label": "Olympic Airways",
+  "desc": "former airline (Greece)"
+ },
+ "Q952062": {
+  "label": "Hawker Siddeley",
+  "desc": "1934–1977 aircraft manufacturer in the United Kingdom"
+ },
+ "Q960033": {
+  "label": "Bolivian Air Force",
+  "desc": "air warfare branch of Bolivia's military forces"
+ },
+ "Q974899": {
+  "label": "Shenzhen Airlines",
+  "desc": "airline headquartered in Bao'an, Shenzhen, Guangdong, China and based in Shenzhen Bao'an International Airport"
+ },
+ "Q980781": {
+  "label": "Nature Air",
+  "desc": "defunct airline of Costa Rica"
+ },
+ "Q7247850": {
+  "label": "production vehicle",
+  "desc": "mass-produced, identical units of a vehicle model"
+ },
+ "Q7252596": {
+  "label": "Provincetown-Boston Airlines",
+  "desc": "defunct US airline 1949–1989"
+ },
+ "Q7275641": {
+  "label": "Royal Air Force Transport Command",
+  "desc": "former major British command of the Royal Air Force which controlled all RAF transport aircraft"
+ },
+ "Q8045045": {
+  "label": "Avelo Airlines",
+  "desc": "American ultra low-cost airline"
+ },
+ "Q9070485": {
+  "label": "Rolls-Royce Trent 700",
+  "desc": "1990s British turbofan aircraft engine"
+ },
+ "Q9312113": {
+  "label": "Rolls-Royce Trent XWB",
+  "desc": "Jet engine"
+ },
+ "Q74495557": {
+  "label": "land-based bomber-reconnaissance aircraft",
+  "desc": "aircraft class designed for both aerial bombing and reconnaissance duties capable of operating from land surfaces"
+ },
+ "Q75135823": {
+  "label": "transport landplane",
+  "desc": "fixed-wing aircraft intended to carry cargo or passengers and operate from conventional runways"
+ },
+ "Q83745825": {
+  "label": "reconnaissance monoplane",
+  "desc": "aircraft class designed for aerial reconnaissance duties with 1 main lifting surface"
+ },
+ "Q83762511": {
+  "label": "land-based airliner monoplane",
+  "desc": "airliner class"
+ },
+ "Q83535": {
+  "label": "Aerolíneas Argentinas",
+  "desc": "flag-carrier airline of Argentina"
+ },
+ "Q83716": {
+  "label": "Aer Lingus",
+  "desc": "flag-carrier airline of Ireland"
+ },
+ "Q9325": {
+  "label": "Lufthansa",
+  "desc": "Flag-carrier and largest airline of Germany"
+ },
+ "Q918733": {
+  "label": "British Aerospace",
+  "desc": "1977-1999 aerospace and defense company in the United Kingdom"
+ },
+ "Q919252": {
+  "label": "British European Airways",
+  "desc": "UK public-sector airline company (1946-1974)"
+ },
+ "Q921432": {
+  "label": "Soviet Air Forces",
+  "desc": "aerial warfare branch of the Soviet Union's armed forces"
+ },
+ "Q923346": {
+  "label": "Algerian Air Force",
+  "desc": "air warfare branch of Algeria's military"
+ },
+ "Q934012": {
+  "label": "Piper Aircraft",
+  "desc": "American aircraft manufacturer"
+ },
+ "Q938476": {
+  "label": "maximum takeoff weight",
+  "desc": "maximum weight of a craft at which takeoff is permitted"
+ },
+ "Q940491": {
+  "label": "Pratt & Whitney PW1000G",
+  "desc": "family of turbofan engines"
+ },
+ "Q945198": {
+  "label": "Quebecair",
+  "desc": "former Canadian airline (1947–1986)"
+ },
+ "Q947434": {
+  "label": "General Electric F404",
+  "desc": "turbofan aircraft engine family"
+ },
+ "Q950095": {
+  "label": "Republic Aviation Corporation",
+  "desc": "defunct American aviation company"
+ }
+}

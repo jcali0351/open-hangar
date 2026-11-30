@@ -1,0 +1,406 @@
+{
+ "Lockheed Hudson": [
+  {
+   "id": "Q7233",
+   "label": "Lockheed Corporation"
+  }
+ ],
+ "General Dynamics F-16 Fighting Falcon": [
+  {
+   "id": "Q502940",
+   "label": "General Dynamics"
+  }
+ ],
+ "Cessna 208 Caravan": [
+  {
+   "id": "Q308889",
+   "label": "Cessna"
+  }
+ ],
+ "Cessna Citation family": [
+  {
+   "id": "Q308889",
+   "label": "Cessna"
+  }
+ ],
+ "Boeing 737 Next Generation": [
+  {
+   "id": "Q8793",
+   "label": "Boeing Commercial Airplanes"
+  }
+ ],
+ "Piper J-3 Cub": [
+  {
+   "id": "Q934012",
+   "label": "Piper Aircraft"
+  }
+ ],
+ "Lockheed Martin F-22 Raptor": [
+  {
+   "id": "Q1627738",
+   "label": "Lockheed Martin Aeronautics"
+  }
+ ],
+ "Eurofighter Typhoon": [
+  {
+   "id": "Q700849",
+   "label": "Eurofighter Jagdflugzeug GmbH"
+  }
+ ],
+ "Bell UH-1 Iroquois": [
+  {
+   "id": "Q815723",
+   "label": "Bell Textron"
+  }
+ ],
+ "Boeing AH-64 Apache": [
+  {
+   "id": "Q2411424",
+   "label": "Hughes Helicopters"
+  }
+ ],
+ "Lockheed P-38 Lightning": [
+  {
+   "id": "Q7233",
+   "label": "Lockheed Corporation"
+  }
+ ],
+ "Sukhoi Su-27": [
+  {
+   "id": "Q193007",
+   "label": "Sukhoi"
+  }
+ ],
+ "Boeing B-52 Stratofortress": [
+  {
+   "id": "Q66",
+   "label": "Boeing"
+  }
+ ],
+ "Airbus A318": [
+  {
+   "id": "Q67",
+   "label": "Airbus Commercial Aircraft"
+  }
+ ],
+ "Boeing 747": [
+  {
+   "id": "Q8793",
+   "label": "Boeing Commercial Airplanes"
+  }
+ ],
+ "Northrop B-2 Spirit": [
+  {
+   "id": "Q912979",
+   "label": "Northrop"
+  }
+ ],
+ "Lockheed C-130 Hercules": [
+  {
+   "id": "Q7233",
+   "label": "Lockheed Corporation"
+  }
+ ],
+ "Boeing B-29 Superfortress": [
+  {
+   "id": "Q66",
+   "label": "Boeing"
+  }
+ ],
+ "Boeing B-17 Flying Fortress": [
+  {
+   "id": "Q66",
+   "label": "Boeing"
+  }
+ ],
+ "Lockheed U-2": [
+  {
+   "id": "Q7233",
+   "label": "Lockheed Corporation"
+  }
+ ],
+ "Sikorsky UH-60 Black Hawk": [
+  {
+   "id": "Q549189",
+   "label": "Sikorsky Aircraft Corporation"
+  }
+ ],
+ "Douglas DC-3": [
+  {
+   "id": "Q651778",
+   "label": "Douglas"
+  }
+ ],
+ "Dassault Rafale": [
+  {
+   "id": "Q460487",
+   "label": "Dassault Aviation"
+  }
+ ],
+ "North American P-51 Mustang": [
+  {
+   "id": "Q519560",
+   "label": "North American Aviation"
+  }
+ ],
+ "Fairchild Republic A-10 Thunderbolt II": [
+  {
+   "id": "Q134432346",
+   "label": "Fairchild Republic"
+  }
+ ],
+ "Hawker Hurricane": [
+  {
+   "id": "Q1992531",
+   "label": "Hawker Aircraft"
+  }
+ ],
+ "Avro Lancaster": [
+  {
+   "id": "Q249190",
+   "label": "Avro"
+  }
+ ],
+ "Republic P-47 Thunderbolt": [
+  {
+   "id": "Q950095",
+   "label": "Republic Aviation Corporation"
+  }
+ ],
+ "Boeing CH-47 Chinook": [
+  {
+   "id": "Q66",
+   "label": "Boeing"
+  }
+ ],
+ "Boeing C-17 Globemaster III": [
+  {
+   "id": "Q201815",
+   "label": "McDonnell Douglas"
+  }
+ ],
+ "Rockwell B-1 Lancer": [
+  {
+   "id": "Q1348664",
+   "label": "Rockwell International"
+  }
+ ],
+ "Avro Vulcan": [
+  {
+   "id": "Q249190",
+   "label": "Avro"
+  }
+ ],
+ "Boeing F/A-18E/F Super Hornet": [
+  {
+   "id": "Q795324",
+   "label": "Boeing Defense, Space & Security"
+  }
+ ],
+ "Cessna 172": [
+  {
+   "id": "Q308889",
+   "label": "Cessna"
+  }
+ ],
+ "Boeing E-3 Sentry": [
+  {
+   "id": "Q795324",
+   "label": "Boeing Defense, Space & Security"
+  }
+ ],
+ "De Havilland Canada DHC-2 Beaver": [
+  {
+   "id": "Q285246",
+   "label": "de Havilland Canada"
+  }
+ ],
+ "Supermarine Spitfire": [
+  {
+   "id": "Q2061821",
+   "label": "Supermarine"
+  }
+ ],
+ "Lockheed Martin F-35 Lightning II": [
+  {
+   "id": "Q1627738",
+   "label": "Lockheed Martin Aeronautics"
+  }
+ ],
+ "McDonnell Douglas F-15 Eagle": [
+  {
+   "id": "Q201815",
+   "label": "McDonnell Douglas"
+  }
+ ],
+ "Airbus A321": [
+  {
+   "id": "Q67",
+   "label": "Airbus Commercial Aircraft"
+  }
+ ],
+ "Embraer E-Jet family": [
+  {
+   "id": "Q105557",
+   "label": "Embraer"
+  }
+ ],
+ "Eurocopter EC145": [
+  {
+   "id": "Q155573",
+   "label": "Airbus Helicopters"
+  }
+ ],
+ "Robinson R44": [
+  {
+   "id": "Q796197",
+   "label": "Robinson Helicopter Company"
+  }
+ ],
+ "North American T-6 Texan": [
+  {
+   "id": "Q519560",
+   "label": "North American Aviation"
+  }
+ ],
+ "Airbus A220": [
+  {
+   "id": "Q891779",
+   "label": "Bombardier Aerospace"
+  },
+  {
+   "id": "Q55525588",
+   "label": "Airbus Canada"
+  }
+ ],
+ "McDonnell Douglas F/A-18 Hornet": [
+  {
+   "id": "Q201815",
+   "label": "McDonnell Douglas"
+  }
+ ],
+ "Vought F4U Corsair": [
+  {
+   "id": "Q644459",
+   "label": "Vought"
+  }
+ ],
+ "Boeing KC-46 Pegasus": [
+  {
+   "id": "Q66",
+   "label": "Boeing"
+  }
+ ],
+ "North American B-25 Mitchell": [
+  {
+   "id": "Q519560",
+   "label": "North American Aviation"
+  }
+ ],
+ "Airbus A380": [
+  {
+   "id": "Q67",
+   "label": "Airbus Commercial Aircraft"
+  }
+ ],
+ "British Aerospace 146": [
+  {
+   "id": "Q918733",
+   "label": "British Aerospace"
+  }
+ ],
+ "Boeing 717": [
+  {
+   "id": "Q66",
+   "label": "Boeing"
+  }
+ ],
+ "Boeing 757": [
+  {
+   "id": "Q8793",
+   "label": "Boeing Commercial Airplanes"
+  }
+ ],
+ "Boeing 777": [
+  {
+   "id": "Q8793",
+   "label": "Boeing Commercial Airplanes"
+  }
+ ],
+ "Boeing 787 Dreamliner": [
+  {
+   "id": "Q8793",
+   "label": "Boeing Commercial Airplanes"
+  }
+ ],
+ "Embraer Legacy 450/500 and Praetor 500/600": [
+  {
+   "id": "Q105557",
+   "label": "Embraer"
+  }
+ ],
+ "Airbus A320 family": [
+  {
+   "id": "Q67",
+   "label": "Airbus Commercial Aircraft"
+  }
+ ],
+ "Airbus A330": [
+  {
+   "id": "Q67",
+   "label": "Airbus Commercial Aircraft"
+  }
+ ],
+ "Airbus A350": [
+  {
+   "id": "Q67",
+   "label": "Airbus Commercial Aircraft"
+  }
+ ],
+ "Concorde": [
+  {
+   "id": "Q655224",
+   "label": "British Aircraft Corporation"
+  },
+  {
+   "id": "Q650639",
+   "label": "Aérospatiale"
+  }
+ ],
+ "Boeing-Stearman Model 75": [
+  {
+   "id": "Q1671891",
+   "label": "Stearman Aircraft"
+  }
+ ],
+ "Pilatus PC-12": [
+  {
+   "id": "Q613254",
+   "label": "Pilatus Aircraft"
+  }
+ ],
+ "Beechcraft Twin Bonanza": [
+  {
+   "id": "Q634227",
+   "label": "Beechcraft"
+  }
+ ],
+ "Bell UH-1N Twin Huey": [
+  {
+   "id": "Q815723",
+   "label": "Bell Textron"
+  }
+ ],
+ "Boeing KC-135 Stratotanker": [
+  {
+   "id": "Q66",
+   "label": "Boeing"
+  }
+ ],
+ "Gulfstream IV": [
+  {
+   "id": "Q1554299",
+   "label": "Gulfstream Aerospace"
+  }
+ ]
+}

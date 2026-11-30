@@ -1,0 +1,608 @@
+[
+ {
+  "title": "National Air and Space Museum",
+  "slug": "national-air-and-space-museum",
+  "qid": "Q752669",
+  "desc": "aerospace museum in Washington, D.C.",
+  "place": "Washington, D.C.",
+  "country": "United States",
+  "founded": "1946",
+  "website": "https://airandspace.si.edu/",
+  "picture": "national-air-and-space-museum",
+  "photo": {
+   "author": "David Bjorgen",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Smithsonian_Air_and_Space_Museum.jpg"
+  },
+  "wiki_lead": [
+   "The National Air and Space Museum (NASM) of the Smithsonian Institution is a museum in Washington, D.C., United States, dedicated to human flight and space exploration.",
+   "Established in 1946 as the National Air Museum, its main building opened on the National Mall near L'Enfant Plaza in 1976. In 2023, the museum welcomed 3.1 million visitors, making it the fourth-most visited museum in the United States and eleventh-most in the world."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/National_Air_and_Space_Museum"
+ },
+ {
+  "title": "Musée de l'Air",
+  "slug": "mus-e-de-l-air",
+  "qid": "Q1189955",
+  "desc": "aerospace museum at Le Bourget Airport in Paris, France",
+  "place": "Dugny",
+  "country": "France",
+  "founded": "1919",
+  "website": "",
+  "picture": "mus-e-de-l-air",
+  "photo": {
+   "author": "The original uploader was Stahlkocher at German Wikipedia .",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_l%27Air_et_de_l%27Espace_Voisin_Farman_1bis.jpg"
+  },
+  "wiki_lead": [
+   "The Musée de l'air et de l'espace (French pronunciation: [myze də lɛʁ e də lɛspas], lit. 'Air and Space Museum') is a French aerospace museum, located at the south-eastern edge of Paris–Le Bourget Airport, north of Paris, and in the commune of Le Bourget. It was inaugurated in 1919 after a proposal by the celebrated aeronautics engineer Albert Caquot (1881–1976)."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Mus%C3%A9e_de_l%27air_et_de_l%27espace"
+ },
+ {
+  "title": "Aeroscopia",
+  "slug": "aeroscopia",
+  "qid": "Q15714017",
+  "desc": "aeronautics museum",
+  "place": "Blagnac",
+  "country": "France",
+  "founded": "2015",
+  "website": "https://www.aeroscopia.fr/es",
+  "picture": "aeroscopia",
+  "photo": {
+   "author": "Patrice Bon",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Aeroscopia_Blagnac.jpg"
+  },
+  "wiki_lead": [
+   "Aeroscopia is a French aerospace museum, located at the north-western edge of Toulouse, in the commune of Blagnac. It was opened on 14 January 2015.",
+   "This museum notably hosts two Concorde airliners."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Aeroscopia"
+ },
+ {
+  "title": "Polish Aviation Museum",
+  "slug": "polish-aviation-museum",
+  "qid": "Q377904",
+  "desc": "aviation museum in Kraków, Poland",
+  "place": "Kraków",
+  "country": "Poland",
+  "founded": "1964",
+  "website": "https://muzeumlotnictwa.pl/muzeum/en/",
+  "picture": "polish-aviation-museum",
+  "photo": {
+   "author": "Pawelsuder",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20180919-DJI_0726.jpg"
+  },
+  "wiki_lead": [
+   "The Polish Aviation Museum (Polish: Muzeum Lotnictwa Polskiego w Krakowie) is a large museum of historic aircraft and aircraft engines in Kraków, Poland. It is located at the site of the no-longer functional Kraków-Rakowice-Czyżyny Airport.  This airfield, established by Austria-Hungary in 1912, is one of the oldest in the world.  The museum opened in 1964, after the airfield closed in 1963. It was listed among the world's best aviation museums by CNN.",
+   "For the first half century of its existence the museum used four hangars of the former airfield to display its exhibits.  These buildings were not originally designed for this purpose and suffered from various inadequacies, notably insufficient heating in winter. The situation improved when a new main building for the museum opened on 18 September 2010."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Polish_Aviation_Museum"
+ },
+ {
+  "title": "National Museum of the United States Air Force",
+  "slug": "national-museum-of-the-united-states-air-force",
+  "qid": "Q1422977",
+  "desc": "aerospace museum at Wright-Patterson Air Force Base in Ohio, United States",
+  "place": "Dayton",
+  "country": "United States",
+  "founded": "1923",
+  "website": "https://www.nationalmuseum.af.mil",
+  "picture": "national-museum-of-the-united-states-air-force",
+  "photo": {
+   "author": "Rogerd (assumed)",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:NMUSAFExterior.jpg"
+  },
+  "wiki_lead": [
+   "The National Museum of the United States Air Force (formerly the United States Air Force Museum) is the official museum of the United States Air Force located at Wright-Patterson Air Force Base, six miles (9.7 km) northeast of Dayton, Ohio. The NMUSAF is the oldest and largest military aviation museum in the world, with more than 360 aircraft and missiles on display. The museum is a central component of the National Aviation Heritage Area. The museum draws about a million visitors each year, making it one of the most frequently visited tourist attractions in Ohio."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/National_Museum_of_the_United_States_Air_Force"
+ },
+ {
+  "title": "Museum of Aviation",
+  "slug": "museum-of-aviation",
+  "qid": "Q2539582",
+  "desc": "aerospace museum at Belgrade Nikola Tesla Airport in Serbia",
+  "place": "Surčin City Municipality",
+  "country": "Serbia",
+  "founded": "1957",
+  "website": "",
+  "picture": "museum-of-aviation",
+  "photo": {
+   "author": "Dungodung",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Belgrade-avio-museum.jpg"
+  },
+  "wiki_lead": [
+   "The Aeronautical Museum, formerly known as the Yugoslav Aviation Museum, is a museum located in Surčin, Belgrade, the capital of Serbia. Founded in 1957, the museum is located adjacent to Belgrade Nikola Tesla Airport. The current facility, designed by architect Ivan Štraus, was opened to the public on 21 May 1989."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Aeronautical_Museum_(Belgrade)"
+ },
+ {
+  "title": "Steven F. Udvar-Hazy Center",
+  "slug": "steven-f-udvar-hazy-center",
+  "qid": "Q1055100",
+  "desc": "aerospace museum in Washington, D.C. area",
+  "place": "Fairfax County",
+  "country": "United States",
+  "founded": "",
+  "website": "",
+  "picture": "steven-f-udvar-hazy-center",
+  "photo": {
+   "author": "See the file page",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:StevenFUdvarHazy.png"
+  },
+  "wiki_lead": [
+   "The Steven F. Udvar-Hazy Center is an annex of the Smithsonian Institution's National Air and Space Museum located at Dulles International Airport in Chantilly, Virginia, which houses much of the museum's collection of aircraft, spacecraft, and rockets, which are too large to be displayed at the main facility on the National Mall. The large hangar contains some of the most iconic artifacts in aviation history, including the Space Shuttle Discovery, the Enola Gay, and the Boeing 367-80, as well as examples of the SR-71 Blackbird and Concorde.",
+   "The 760,000-square-foot (71,000 m2; 17-acre; 7.1 ha) facility was made possible by a $65 million donation in October 1999 to the Smithsonian Institution by Steven F. Udvar-Házy, an immigrant from Hungary and co-founder of the International Lease Finance Corporation, an aircraft leasing corporation."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Steven_F._Udvar-Hazy_Center"
+ },
+ {
+  "title": "Technik Museum Speyer",
+  "slug": "technik-museum-speyer",
+  "qid": "Q578657",
+  "desc": "technology museum",
+  "place": "Speyer",
+  "country": "Germany",
+  "founded": "1991",
+  "website": "",
+  "picture": "technik-museum-speyer",
+  "photo": {
+   "author": "Sebastian Ballard",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Technik_Museum_Speyer_-_geo.hlipp.de_-_647.jpg"
+  },
+  "wiki_lead": [
+   "The Technik Museum Speyer is a technology museum in Speyer (Rhineland-Palatinate), Germany."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Technik_Museum_Speyer"
+ },
+ {
+  "title": "RAF Museum London",
+  "slug": "raf-museum-london",
+  "qid": "Q1890450",
+  "desc": "aviation museum in London, United Kingdom",
+  "place": "London Borough of Barnet",
+  "country": "United Kingdom",
+  "founded": "1972",
+  "website": "https://www.rafmuseum.org.uk/",
+  "picture": "raf-museum-london",
+  "photo": {
+   "author": "Panhard",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:RAF_Museum_London_053.jpg"
+  },
+  "wiki_lead": [
+   "The Royal Air Force Museum London (also commonly known as the RAF Museum) is located on the former Hendon Aerodrome, in North London's Borough of Barnet. It includes five buildings and hangars showing the history of aviation and the Royal Air Force. It is part of the Royal Air Force Museum.",
+   "There is another site at Royal Air Force Museum Midlands at RAF Cosford in Shropshire."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Royal_Air_Force_Museum_London"
+ },
+ {
+  "title": "Intrepid Sea, Air & Space Museum",
+  "slug": "intrepid-sea-air-space-museum",
+  "qid": "Q952270",
+  "desc": "aerospace, military, and maritime history museum in New York City, New York, USA",
+  "place": "Manhattan",
+  "country": "United States",
+  "founded": "1982",
+  "website": "https://www.intrepidmuseum.org/",
+  "picture": "intrepid-sea-air-space-museum",
+  "photo": {
+   "author": "See the file page",
+   "license": "Attribution",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Intrepid_Sea-Air-Space_Museum,_Manhattan.jpg"
+  },
+  "wiki_lead": [
+   "The Intrepid Museum (originally the Intrepid Sea, Air & Space Museum) is a military, aerospace, and history museum in New York City, United States. It is located at Pier 86 at 46th Street, along the Hudson River, in the Hell's Kitchen neighborhood on the West Side of Manhattan. The museum is composed of exhibits, aircraft, and the Space Shuttle Pavilion aboard the museum ship USS Intrepid, a World War II–era aircraft carrier and National Historic Landmark. Its collections include a cruise missile submarine named USS Growler and a Concorde on Pier 86. The Intrepid Museum Foundation, a 501(c)(3) organization established in 1979, operates the museum."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Intrepid_Museum"
+ },
+ {
+  "title": "Canada Aviation and Space Museum",
+  "slug": "canada-aviation-and-space-museum",
+  "qid": "Q1031932",
+  "desc": "aviation museum in Ottawa, Ontario, Canada",
+  "place": "Ottawa",
+  "country": "Canada",
+  "founded": "1964",
+  "website": "https://ingeniumcanada.org/fr/aviation",
+  "picture": "canada-aviation-and-space-museum",
+  "photo": {
+   "author": "Ahunt at English Wikipedia",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:CanadaAviationMuseum05June2005.jpg"
+  },
+  "wiki_lead": [
+   "The Canada Aviation and Space Museum (French: Musée de l'Aviation et de l'Espace du Canada) (formerly the Canada Aviation Museum (Musée de l'aviation du Canada) and National Aeronautical Collection (Collection aéronautique nationale)) is Canada's national aviation history museum. The museum is located in Ottawa, Ontario, Canada, at Ottawa/Rockcliffe Airport."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Canada_Aviation_and_Space_Museum"
+ },
+ {
+  "title": "Finnish Aviation Museum",
+  "slug": "finnish-aviation-museum",
+  "qid": "Q1418126",
+  "desc": "aviation museum in Vantaa, Finland",
+  "place": "Vantaa",
+  "country": "Finland",
+  "founded": "1972",
+  "website": "https://ilmailumuseo.fi/en/",
+  "picture": "finnish-aviation-museum",
+  "photo": {
+   "author": "Thermos",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:FinnishAviationMuseumBuilding.jpg"
+  },
+  "wiki_lead": [
+   "The Finnish Aviation Museum (Finnish: Suomen ilmailumuseo, Swedish: Finlands flygmuseum) is a museum specialising in aircraft, located near Helsinki Airport in Veromies, Vantaa, Finland."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Finnish_Aviation_Museum"
+ },
+ {
+  "title": "Swedish Air Force Museum",
+  "slug": "swedish-air-force-museum",
+  "qid": "Q1434569",
+  "desc": "Swedish military museum",
+  "place": "Linköping Municipality",
+  "country": "Sweden",
+  "founded": "1984",
+  "website": "",
+  "picture": "swedish-air-force-museum",
+  "photo": {
+   "author": "Xauxa",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Flygvapenmuseum01.jpg"
+  },
+  "wiki_lead": [
+   "The Swedish Air Force Museum (Swedish: Flygvapenmuseum) is located at Malmen Airbase in Malmslätt, just outside Linköping, Sweden. Malmen is where Baron Carl Cederström, nicknamed the \"Flyer Baron\" founded his flying school in 1912. Malmen Airbase is home to the Royal Swedish Airschool operating SAAB 105 (SK60) jet trainers. Along with the Swedish Army Museum (Armémuseum) in Stockholm, Flygvapenmusem constitutes the government agency the National Swedish Museums of Military History (Statens försvarshistoriska museer).",
+   "The museum’s collection of artifacts includes aircraft, engines, instruments and uniforms. The museum has a knowledge centre (faktarum), with library and archives, containing literature, periodicals, plans, photographs and personal files relating to aviation."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Swedish_Air_Force_Museum"
+ },
+ {
+  "title": "Istanbul Aviation Museum",
+  "slug": "istanbul-aviation-museum",
+  "qid": "Q3394116",
+  "desc": "museum in Istanbul, Turkey",
+  "place": "Istanbul",
+  "country": "Turkey",
+  "founded": "1983",
+  "website": "",
+  "picture": "istanbul-aviation-museum",
+  "photo": {
+   "author": "User:Darwinek",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_5372.jpg"
+  },
+  "wiki_lead": [
+   "The Istanbul Aviation Museum, a.k.a. Turkish Air Force Museum, (Turkish: Havacılık Müzesi or Hava Kuvvetleri Müzesi) is a military-based museum for aviation, owned and operated by the Turkish Air Force. The museum is located in Yeşilköy neighborhood of Bakırköy district in Istanbul, Turkey. The area of the museum is 65,000 m2 (700,000 sq ft)",
+   "The museum not only presents various warplanes, helicopters and weapons used by the Turkish Air Force, but also civilian air transport and many samples of Turkish aeronautics history, starting from the Ottoman era."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Istanbul_Aviation_Museum"
+ },
+ {
+  "title": "Museo de Aeronáutica y Astronáutica",
+  "slug": "museo-de-aeron-utica-y-astron-utica",
+  "qid": "Q11057120",
+  "desc": "aviation museum in Madrid",
+  "place": "Cuatro Vientos",
+  "country": "Spain",
+  "founded": "1979",
+  "website": "https://ejercitodelaire.defensa.gob.es/EA/museodelaire/",
+  "picture": "museo-de-aeron-utica-y-astron-utica",
+  "photo": {
+   "author": "Outisnn",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CASA_C-207_Azor,_Museo_del_Aire.jpg"
+  },
+  "wiki_lead": [
+   "Museum of Aeronautics and Astronautics (Spanish: Museo de Aeronáutica y Astronáutica), also known as Air Museum (Museo del Aire), is an aviation museum located at the Cuatro Vientos Air Base in Madrid, Spain, devoted to the history of the Spanish Air and Space Force. It is one of the National Museums of Spain and it is attached to the Ministry of Defence.",
+   "The objective of the museum is to acquire, conserve and display the aircraft, equipment and associated paraphernalia that constitute the historical heritage of the Spanish Air and Space Force. It has an exterior exhibition and seven hangars."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Museum_of_Aeronautics_and_Astronautics_(Madrid)"
+ },
+ {
+  "title": "Chinese Aviation Museum",
+  "slug": "chinese-aviation-museum",
+  "qid": "Q776446",
+  "desc": "aviation museum in Beijing, China",
+  "place": "Datangshan",
+  "country": "People's Republic of China",
+  "founded": "1989",
+  "website": "https://www.zghkbwg.mil.cn",
+  "picture": "chinese-aviation-museum",
+  "photo": {
+   "author": "Shizhao",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:China_Aviation_Museum.jpg"
+  },
+  "wiki_lead": [
+   "The China Aviation Museum (Chinese: 中国航空博物馆; pinyin: Zhōngguó Hángkōng Bówùguǎn) is an aviation museum located in Beijing, China. It is affiliated with the People's Liberation Army Air Force and co-sponsored by the Aviation Industry Corporation of China. The museum is a national first-class museum accredited by the National Cultural Heritage Administration.",
+   "The China Aviation Museum was first opened to the public on 11 November 1989, to celebrate the 40th anniversary of the founding of the People's Liberation Army Air Force. Part of the museum is located inside a cave in the side of Datangshan Mountain. The cavern was originally part of the tunnels and underground bunker system of Shahezhen Airbase, and is 586 metres (1,923 feet) long by 11 metres (36 feet) high by 40 metres (130 feet) wide."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/China_Aviation_Museum"
+ },
+ {
+  "title": "Aviodrome",
+  "slug": "aviodrome",
+  "qid": "Q791082",
+  "desc": "aerospace museum at Lelystad Airport in the Netherlands",
+  "place": "Lelystad",
+  "country": "Netherlands",
+  "founded": "2003",
+  "website": "",
+  "picture": "aviodrome",
+  "photo": {
+   "author": "Mw007 at Dutch Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ingang_Aviodrome.JPG"
+  },
+  "wiki_lead": [
+   "The Nationaal Luchtvaart-Themapark Aviodrome (also known simply as Aviodrome) is a large aerospace museum in the Netherlands that has been located on Lelystad Airport since 2003. Previously the museum was located at Schiphol Airport."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Aviodrome"
+ },
+ {
+  "title": "Kbely Aviation Museum",
+  "slug": "kbely-aviation-museum",
+  "qid": "Q1505384",
+  "desc": "aviation museum at Kbely Airbase, Prague, Czech Republic",
+  "place": "Kbely",
+  "country": "Czech Republic",
+  "founded": "1968",
+  "website": "",
+  "picture": "kbely-aviation-museum",
+  "photo": {
+   "author": "Dezidor",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Leteck%C3%A9_muzeum_Kbely_(1).jpg"
+  },
+  "wiki_lead": [
+   "Kbely Aviation Museum (Czech: Letecké Muzeum Kbely) is the largest aviation museum in the Czech Republic and one of the largest of its kind in Europe. It is located to the north-east of Prague, at the military airport Kbely."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Kbely_Aviation_Museum"
+ },
+ {
+  "title": "Indian Air Force Museum Palam",
+  "slug": "indian-air-force-museum-palam",
+  "qid": "Q15228644",
+  "desc": "aviation museum in Palam, Delhi",
+  "place": "Palam",
+  "country": "India",
+  "founded": "",
+  "website": "https://indianairforce.nic.in/content/air-force-museumcc",
+  "picture": "indian-air-force-museum-palam",
+  "photo": {
+   "author": "Rahul buddala",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Air_Force_Museum,_Palam,_New_Delhi.JPG"
+  },
+  "wiki_lead": [
+   "The Indian Air Force Museum Palam, is the museum of the Indian Air Force (IAF), and is located at the Palam Air Force Station in Delhi Cantonment, New Delhi, India.",
+   "It was established in 1967 and exhibits details about combat operations undertaken by the air force depicting its history since its formation in 1932. Also on display are various aircraft and equipment on the IAF’s inventory since its inception.",
+   "The museum was the only one of its kind in India until the opening of the Naval Aviation Museum in Goa in 1998 and HAL Aerospace Museum in Bangalore in 2001."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Indian_Air_Force_Museum,_Palam"
+ },
+ {
+  "title": "Gianni Caproni Museum of Aeronautics",
+  "slug": "gianni-caproni-museum-of-aeronautics",
+  "qid": "Q946065",
+  "desc": "aviation museum",
+  "place": "Trento",
+  "country": "Italy",
+  "founded": "1927",
+  "website": "",
+  "picture": "gianni-caproni-museum-of-aeronautics",
+  "photo": {
+   "author": "Matteo Ianeselli",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Trento-museo_Gianni_Caproni-esterno.jpg"
+  },
+  "wiki_lead": [
+   "The Gianni Caproni Museum of Aeronautics (Italian: Museo dell'Aeronautica Gianni Caproni) is Italy's oldest aviation museum, as well as the country's oldest corporate museum. It was established in 1927 as the Caproni Museum (Museo Caproni) by Italian aviation pioneer and aeronautical engineer, Giovanni Battista \"Gianni\" Caproni and his wife, Timina Guasti Caproni.",
+   "The museum was originally located in Taliedo, in the suburbs of Milan. The aircraft in the collection were moved to Venegono Superiore during World War II, and the exhibition was reopened in Vizzola Ticino (in the province of Varese) in the 1960s. At the end of the 1980s, the museum moved to its present location. The current  museum building, 5 kilometres (3.1 mi) south of Trento and adjacent to the Trento Airport (itself dedicated to the memory of Gianni Caproni), was opened on 3 October 1992."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Gianni_Caproni_Museum_of_Aeronautics"
+ },
+ {
+  "title": "Fantasy of Flight",
+  "slug": "fantasy-of-flight",
+  "qid": "Q1395903",
+  "desc": "aviation museum in Polk City, Florida, USA",
+  "place": "Florida",
+  "country": "United States",
+  "founded": "1995",
+  "website": "",
+  "picture": "fantasy-of-flight",
+  "photo": {
+   "author": "Valder137",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Standard_D-25_1931_9_Waldo_Wright_Fantasy_of_Flight_Splash_ramp_SNFSI_FOF_15April2010_(14630315535).jpg"
+  },
+  "wiki_lead": [
+   "Fantasy of Flight is an aviation museum in Polk City, Florida."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Fantasy_of_Flight"
+ },
+ {
+  "title": "The Museum of Flight",
+  "slug": "the-museum-of-flight",
+  "qid": "Q1402597",
+  "desc": "aerospace museum in Seattle, Washington, United States",
+  "place": "Washington",
+  "country": "United States",
+  "founded": "1965",
+  "website": "",
+  "picture": "the-museum-of-flight",
+  "photo": {
+   "author": "Fawcett5 at English Wikipedia",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Flight,_Seattle.jpg"
+  },
+  "wiki_lead": [
+   "The Museum of Flight is a private non-profit air and space museum in the Seattle metropolitan area of Washington in the United States. It is located at the southern end of King County International Airport (Boeing Field) in the city of Tukwila, immediately south of Seattle. It was established in 1965 and is the largest private air and space museum in the world. The Museum of Flight is fully accredited by the American Alliance of Museums.",
+   "The museum had over 465,000 visitors in 2024 and over 11,000 members. It had $27 million in operating revenues and a total endowment value of $72.9 million in 2024. The museum also serves more than 140,000 students annually through its onsite programs: a Challenger Learning Center, an Aviation Learning Center, and a summer camp (ACE), as well as outreach programs that travel throughout Washington and Oregon."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Museum_of_Flight"
+ },
+ {
+  "title": "Italian Air Force Museum",
+  "slug": "italian-air-force-museum",
+  "qid": "Q1675176",
+  "desc": "aviation museum in Bracciano",
+  "place": "Bracciano",
+  "country": "Italy",
+  "founded": "1977",
+  "website": "https://www.aeronautica.difesa.it/home/storia-e-tradizione/museo-storico/",
+  "picture": "italian-air-force-museum",
+  "photo": {
+   "author": "Blackcat",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vigna_di_Valle_20110812_%E2%80%94_Macchi-Castoldi_M.C.72_MM_181.jpg"
+  },
+  "wiki_lead": [
+   "The Italian Air Force Museum is an aircraft museum at Vigna di Valle, on Lake Bracciano (Lazio), in central Italy. It is operated by the Aeronautica Militare. The museum's collection has an emphasis on Italian machines and seaplanes. While maintaining the technical and historical aspects, the museum is also dedicated to the influence aviation has had on Italian art, featuring works by Futurist painters Pietro Annigoni, Giacomo Balla, and Tato; and contemporary art such as Flight: Papiers froissés (literally crumpled paper) by Antonio Papasso."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Italian_Air_Force_Museum"
+ },
+ {
+  "title": "Estonian Aviation Museum",
+  "slug": "estonian-aviation-museum",
+  "qid": "Q12361289",
+  "desc": "aviation museum in Tartu County, Estonia",
+  "place": "",
+  "country": "Estonia",
+  "founded": "1999",
+  "website": "",
+  "picture": "estonian-aviation-museum",
+  "photo": {
+   "author": "Estonian Aviation Museum",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Estonian_Aviation_Museum_(2012).jpg"
+  },
+  "wiki_lead": [
+   "The Estonian Aviation Museum (Estonian: Eesti Lennundusmuuseum) is located in Lange near Tartu in Estonia. It is the only aviation museum in the country.",
+   "The museum was founded in December 1999 in accordance with a private initiative procedure and officially opened to the public on 14 June 2002. It has been developed in different stages on the basis of European Union support financing and with the help of the private- and public sector.",
+   "Founder and director of the museum is Estonian engineer and former politician Mati Meos."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Estonian_Aviation_Museum"
+ },
+ {
+  "title": "Finnish Air Force Museum",
+  "slug": "finnish-air-force-museum",
+  "qid": "Q681327",
+  "desc": "aviation museum in Tikkakoski, Jyväskylä, Finland",
+  "place": "Jyväskylä",
+  "country": "Finland",
+  "founded": "1979",
+  "website": "https://ilmavoimamuseo.fi/",
+  "picture": "finnish-air-force-museum",
+  "photo": {
+   "author": "See the file page",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Valmet_Vihuri.JPG"
+  },
+  "wiki_lead": [
+   "The Finnish Air Force Museum (Finnish: Suomen Ilmavoimamuseo), formerly the Aviation Museum of Central Finland (Finnish: Keski-Suomen ilmailumuseo), is an aviation museum located near Jyväskylä Airport in Tikkakoski, Jyväskylä, Finland. The museum exhibits the aviation history of Finland, from the early 1900s until today. The museum is owned by the Foundation of Aviation Museum of Central Finland (Finnish: Keski-Suomen Ilmailumuseosäätiö).",
+   "The exhibition consists of aircraft, engines and aircrew equipment which has been used by the Finnish Air Force. The equipment of the Air Force Signals Museum has its own section. A large collection of scale models gives a wider perspective to the whole field of aviation.",
+   "The museum has around 25,000 visitors."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Finnish_Air_Force_Museum"
+ },
+ {
+  "title": "Tokorozawa Aviation Museum",
+  "slug": "tokorozawa-aviation-museum",
+  "qid": "Q1041232",
+  "desc": "museum in Saitama Prefecture, Japan",
+  "place": "Namiki",
+  "country": "Japan",
+  "founded": "1993",
+  "website": "https://tam-web.jsf.or.jp/",
+  "picture": "tokorozawa-aviation-museum",
+  "photo": {
+   "author": "Tokoroten",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokorozawa_Aviation_Museum_in_Koku-koen_park_060910.jpg"
+  },
+  "wiki_lead": [
+   "The Tokorozawa Aviation Museum (所沢航空発祥記念館, Tokorozawa Kōkū Hasshō Kinenkan) is a museum located in the city of Tokorozawa, Saitama, dedicated to the history of aviation in Japan. It contains aircraft and other displays (many of which are interactive) and an IMAX theatre. Located on the site of Japan's first airfield which started operations in 1911 with a flight by Yoshitoshi Tokugawa, the original single runway is still visible and has been incorporated into a larger multifunction park adjacent to the museum. It is located in the Tokorozawa Aviation Memorial Park."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Tokorozawa_Aviation_Museum"
+ },
+ {
+  "title": "National Naval Aviation Museum",
+  "slug": "national-naval-aviation-museum",
+  "qid": "Q1368608",
+  "desc": "aerospace museum in Florida, USA",
+  "place": "Florida",
+  "country": "United States",
+  "founded": "1962",
+  "website": "",
+  "picture": "national-naval-aviation-museum",
+  "photo": {
+   "author": "Ebyabe",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pensacola_FL_Naval_Aviation_msm01.jpg"
+  },
+  "wiki_lead": [
+   "The National Naval Aviation Museum, formerly known as the National Museum of Naval Aviation and the Naval Aviation Museum, is a military and aerospace museum located at Naval Air Station Pensacola, Florida, US.",
+   "Founded in 1962 and moved to its current location in 1974, the museum has now been reopened to the public starting May 2023, after a temporary close in 2019."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/National_Naval_Aviation_Museum"
+ },
+ {
+  "title": "Pima Air & Space Museum",
+  "slug": "pima-air-space-museum",
+  "qid": "Q3062422",
+  "desc": "aerospace museum in Tucson, Arizona, USA",
+  "place": "Tucson",
+  "country": "United States",
+  "founded": "1976",
+  "website": "https://pimaair.org",
+  "picture": "pima-air-space-museum",
+  "photo": {
+   "author": "The original uploader was MCB at English Wikipedia . Later versions were uploaded by Nv8200p at en.wikipedia .",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Pima-air-and-space-MCB.jpg"
+  },
+  "wiki_lead": [
+   "The Pima Air & Space Museum is an aerospace museum in Tucson, Arizona, US. It features a display of nearly 400 aircraft spread out over 80 acres (32 ha) on a campus occupying 127 acres (51 ha). It has also been the home to the Arizona Aviation Hall of Fame since 1991."
+  ],
+  "wiki_url": "https://en.wikipedia.org/wiki/Pima_Air_%26_Space_Museum"
+ }
+]

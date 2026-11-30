@@ -1,0 +1,745 @@
+{
+ "Q67": {
+  "qid": "Q67",
+  "label": "Airbus Commercial Aircraft",
+  "desc": "European aircraft manufacturer, subsidiary of Airbus SE",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1969-12-18",
+   "1970-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Blagnac"
+  ],
+  "website": [
+   "https://www.airbus.com/en/products-services/commercial-aircraft"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Airbus_Commercial_Aircraft"
+ },
+ "Q66": {
+  "qid": "Q66",
+  "label": "Boeing",
+  "desc": "American global aerospace and defense corporation",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1916-07-15"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Chicago"
+  ],
+  "website": [
+   "https://boeing.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Boeing"
+ },
+ "Q155573": {
+  "qid": "Q155573",
+  "label": "Airbus Helicopters",
+  "desc": "European helicopter manufacturing and support company",
+  "country": [
+   "France",
+   "Germany"
+  ],
+  "inception": [
+   "1989-11-15",
+   "1992-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Marignane"
+  ],
+  "website": [
+   "https://www.airbus.com/en/products-services/helicopters"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Airbus_Helicopters"
+ },
+ "Q193007": {
+  "qid": "Q193007",
+  "label": "Sukhoi",
+  "desc": "aircraft manufacturer in Russia",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1939-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Moscow"
+  ],
+  "website": [
+   "http://www.sukhoi.org/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Sukhoi"
+ },
+ "Q105557": {
+  "qid": "Q105557",
+  "label": "Embraer",
+  "desc": "aircraft manufacturer in Brazil",
+  "country": [
+   "Brazil"
+  ],
+  "inception": [
+   "1969-08-19"
+  ],
+  "dissolved": [],
+  "hq": [
+   "São José dos Campos"
+  ],
+  "website": [
+   "https://www.embraer.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Embraer"
+ },
+ "Q7233": {
+  "qid": "Q7233",
+  "label": "Lockheed Corporation",
+  "desc": "1926-1995 aerospace manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1970-01-01"
+  ],
+  "dissolved": [
+   "1995-01-01"
+  ],
+  "hq": [
+   "Burbank"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Lockheed_Corporation"
+ },
+ "Q8793": {
+  "qid": "Q8793",
+  "label": "Boeing Commercial Airplanes",
+  "desc": "designs, assembles, markets and sells commercial jet aircraft",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1997-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Chicago"
+  ],
+  "website": [
+   "http://www.boeing.com/commercial"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Boeing_Commercial_Airplanes"
+ },
+ "Q201815": {
+  "qid": "Q201815",
+  "label": "McDonnell Douglas",
+  "desc": "1967-1997 aerospace manufacturer and defense contractor",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1967-01-01"
+  ],
+  "dissolved": [
+   "1996-01-01"
+  ],
+  "hq": [
+   "St. Louis"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/McDonnell_Douglas"
+ },
+ "Q249190": {
+  "qid": "Q249190",
+  "label": "Avro",
+  "desc": "former British aircraft manufacturer",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1910-01-01"
+  ],
+  "dissolved": [
+   "1963-01-01"
+  ],
+  "hq": [
+   "Manchester"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Avro"
+ },
+ "Q285246": {
+  "qid": "Q285246",
+  "label": "de Havilland Canada",
+  "desc": "former Canadian aerospace manufacturer",
+  "country": [
+   "Canada"
+  ],
+  "inception": [
+   "1928-03-05"
+  ],
+  "dissolved": [
+   "1998-01-01"
+  ],
+  "hq": [
+   "Toronto"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/De_Havilland_Canada_(1928%E2%80%931986)"
+ },
+ "Q308889": {
+  "qid": "Q308889",
+  "label": "Cessna",
+  "desc": "aircraft manufacturing subsidiary of Textron",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1927-01-01"
+  ],
+  "dissolved": [
+   "2014-03-14"
+  ],
+  "hq": [
+   "Wichita"
+  ],
+  "website": [
+   "https://cessna.txtav.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Cessna"
+ },
+ "Q460487": {
+  "qid": "Q460487",
+  "label": "Dassault Aviation",
+  "desc": "aerospace manufacturer in France",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1929-01-01",
+   "1971-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Paris"
+  ],
+  "website": [
+   "https://www.dassault-aviation.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Dassault_Aviation"
+ },
+ "Q644459": {
+  "qid": "Q644459",
+  "label": "Vought",
+  "desc": "series of related aerospace companies",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1917-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Dallas"
+  ],
+  "website": [
+   "http://www.triumphgroup.com/companies/triumph-aerostructures-vought-aircraft-division"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Vought"
+ },
+ "Q650639": {
+  "qid": "Q650639",
+  "label": "Aérospatiale",
+  "desc": "1970-1999 aerospace manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1970-01-01"
+  ],
+  "dissolved": [
+   "1999-01-01"
+  ],
+  "hq": [
+   "Paris",
+   "Toulouse"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/A%C3%A9rospatiale"
+ },
+ "Q651778": {
+  "qid": "Q651778",
+  "label": "Douglas",
+  "desc": "1921-1967 aerospace manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1921-01-01"
+  ],
+  "dissolved": [
+   "1967-01-01"
+  ],
+  "hq": [
+   "Long Beach",
+   "Santa Monica"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Douglas_Aircraft_Company"
+ },
+ "Q502940": {
+  "qid": "Q502940",
+  "label": "General Dynamics",
+  "desc": "American aerospace and defense manufacturing conglomerate",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1952-02-21"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Reston"
+  ],
+  "website": [
+   "https://www.gd.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/General_Dynamics"
+ },
+ "Q519560": {
+  "qid": "Q519560",
+  "label": "North American Aviation",
+  "desc": "former aerospace manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1928-12-06"
+  ],
+  "dissolved": [
+   "1967-09-22"
+  ],
+  "hq": [
+   "Los Angeles"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/North_American_Aviation"
+ },
+ "Q891779": {
+  "qid": "Q891779",
+  "label": "Bombardier Aerospace",
+  "desc": "Canadian aerospace manufacturer",
+  "country": [
+   "Canada"
+  ],
+  "inception": [
+   "1986-12-23"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Montreal",
+   "Dorval"
+  ],
+  "website": [
+   "http://www.aerospace.bombardier.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Bombardier_Aviation"
+ },
+ "Q912979": {
+  "qid": "Q912979",
+  "label": "Northrop",
+  "desc": "1939–1994 aerospace manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1939-01-01"
+  ],
+  "dissolved": [
+   "1994-01-01"
+  ],
+  "hq": [
+   "Hawthorne"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Northrop_Corporation"
+ },
+ "Q655224": {
+  "qid": "Q655224",
+  "label": "British Aircraft Corporation",
+  "desc": "1960-1977 aerospace manufacturer in the United Kingdom",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1960-01-01"
+  ],
+  "dissolved": [
+   "1977-04-29"
+  ],
+  "hq": [
+   "London"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/British_Aircraft_Corporation"
+ },
+ "Q700849": {
+  "qid": "Q700849",
+  "label": "Eurofighter Jagdflugzeug GmbH",
+  "desc": "aerospace manufacturer in Europe",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1986-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Hallbergmoos"
+  ],
+  "website": [
+   "http://www.eurofighter.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Eurofighter_GmbH"
+ },
+ "Q795324": {
+  "qid": "Q795324",
+  "label": "Boeing Defense, Space & Security",
+  "desc": "unit of The Boeing Company responsible for defense and aerospace products and services",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "2002-10-06"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Berkeley"
+  ],
+  "website": [
+   "http://www.boeing.com/defense/",
+   "http://www.boeing.com/space/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Boeing_Defense,_Space_%26_Security"
+ },
+ "Q796197": {
+  "qid": "Q796197",
+  "label": "Robinson Helicopter Company",
+  "desc": "helicopter manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1973-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Zamperini Field"
+  ],
+  "website": [
+   "http://www.robinsonheli.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Robinson_Helicopter_Company"
+ },
+ "Q815723": {
+  "qid": "Q815723",
+  "label": "Bell Textron",
+  "desc": "aerospace manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1935-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Fort Worth"
+  ],
+  "website": [
+   "https://www.bellflight.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Bell_Textron"
+ },
+ "Q549189": {
+  "qid": "Q549189",
+  "label": "Sikorsky Aircraft Corporation",
+  "desc": "aerospace manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1923-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Connecticut",
+   "Stratford"
+  ],
+  "website": [
+   "http://www.sikorsky.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Sikorsky_Aircraft"
+ },
+ "Q613254": {
+  "qid": "Q613254",
+  "label": "Pilatus Aircraft",
+  "desc": "aircraft manufacturer located in Switzerland",
+  "country": [
+   "Switzerland"
+  ],
+  "inception": [
+   "1939-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Stans"
+  ],
+  "website": [
+   "http://www.pilatus-aircraft.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Pilatus_Aircraft"
+ },
+ "Q634227": {
+  "qid": "Q634227",
+  "label": "Beechcraft",
+  "desc": "aircraft manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1932-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Beech Factory Airport"
+  ],
+  "website": [
+   "http://beechcraft.txtav.com/en"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Beechcraft"
+ },
+ "Q918733": {
+  "qid": "Q918733",
+  "label": "British Aerospace",
+  "desc": "1977-1999 aerospace and defense company in the United Kingdom",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1977-04-29"
+  ],
+  "dissolved": [
+   "1999-11-30"
+  ],
+  "hq": [
+   "Farnborough"
+  ],
+  "website": [
+   "http://www.bae.co.uk/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/British_Aerospace"
+ },
+ "Q934012": {
+  "qid": "Q934012",
+  "label": "Piper Aircraft",
+  "desc": "American aircraft manufacturer",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1927-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Florida",
+   "Vero Beach",
+   "Vero Beach Regional Airport"
+  ],
+  "website": [
+   "http://www.piper.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Piper_Aircraft"
+ },
+ "Q950095": {
+  "qid": "Q950095",
+  "label": "Republic Aviation Corporation",
+  "desc": "defunct American aviation company",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1931-01-01"
+  ],
+  "dissolved": [
+   "1965-01-01"
+  ],
+  "hq": [
+   "Farmingdale"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Republic_Aviation"
+ },
+ "Q1348664": {
+  "qid": "Q1348664",
+  "label": "Rockwell International",
+  "desc": "1973-2001 aerospace manufacturer",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1973-02-01"
+  ],
+  "dissolved": [
+   "2001-01-01"
+  ],
+  "hq": [
+   "United States"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Rockwell_International"
+ },
+ "Q1554299": {
+  "qid": "Q1554299",
+  "label": "Gulfstream Aerospace",
+  "desc": "American business aviation manufacturer",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1929-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Savannah"
+  ],
+  "website": [
+   "http://www.gulfstream.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Gulfstream_Aerospace"
+ },
+ "Q1627738": {
+  "qid": "Q1627738",
+  "label": "Lockheed Martin Aeronautics",
+  "desc": "major unit of Lockheed Martin",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1995-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Fort Worth"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Lockheed_Martin_Aeronautics"
+ },
+ "Q1671891": {
+  "qid": "Q1671891",
+  "label": "Stearman Aircraft",
+  "desc": "American manufacturing company",
+  "country": [
+   "United States"
+  ],
+  "inception": [],
+  "dissolved": [],
+  "hq": [
+   "Wichita"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Stearman_Aircraft"
+ },
+ "Q1992531": {
+  "qid": "Q1992531",
+  "label": "Hawker Aircraft",
+  "desc": "1920–1963 aircraft manufacturer in the United Kingdom",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1920-01-01"
+  ],
+  "dissolved": [
+   "1963-01-01"
+  ],
+  "hq": [
+   "Royal Borough of Kingston upon Thames",
+   "Blackpool",
+   "Dunsfold"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Hawker_Aircraft"
+ },
+ "Q2061821": {
+  "qid": "Q2061821",
+  "label": "Supermarine",
+  "desc": "1913–1960 aircraft manufacturer",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1913-01-01"
+  ],
+  "dissolved": [
+   "1960-01-01"
+  ],
+  "hq": [
+   "Woolston"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Supermarine"
+ },
+ "Q2411424": {
+  "qid": "Q2411424",
+  "label": "Hughes Helicopters",
+  "desc": "former military vehicle company",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1947-01-01"
+  ],
+  "dissolved": [
+   "1984-01-01"
+  ],
+  "hq": [
+   "Mesa",
+   "Culver City"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Hughes_Helicopters"
+ },
+ "Q55525588": {
+  "qid": "Q55525588",
+  "label": "Airbus Canada",
+  "desc": "Canadian aircraft manufacturer",
+  "country": [
+   "Canada"
+  ],
+  "inception": [
+   "2016-06-23"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Mirabel"
+  ],
+  "website": [],
+  "article": ""
+ },
+ "Q134432346": {
+  "qid": "Q134432346",
+  "label": "Fairchild Republic",
+  "desc": "subsidiary company of Fairchild Industries in the United States",
+  "country": [],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": ""
+ }
+}

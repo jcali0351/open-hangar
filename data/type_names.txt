@@ -1,0 +1,67 @@
+Airbus A318
+Airbus A320
+Airbus A321
+Airbus A330
+Airbus A350
+Airbus A380
+Airbus A220
+Boeing 717
+Boeing 737 Next Generation
+Boeing 747
+Boeing 747-400
+Boeing 757
+Boeing 777
+Boeing 787 Dreamliner
+Concorde
+Avro RJ85
+Embraer E175
+Embraer E190
+Embraer Praetor 500
+Gulfstream IV
+Pilatus PC-12
+Cessna 208 Caravan
+Cessna 172
+Beechcraft Twin Bonanza
+Piper J-3 Cub
+de Havilland Canada DHC-2 Beaver
+Fairchild Republic A-10 Thunderbolt II
+Northrop B-2 Spirit
+General Dynamics F-16 Fighting Falcon
+Lockheed U-2
+Rockwell B-1 Lancer
+Boeing B-52 Stratofortress
+Boeing E-3 Sentry
+Boeing C-17 Globemaster III
+Dassault Rafale
+McDonnell Douglas F-15 Eagle
+Lockheed Martin F-22 Raptor
+Lockheed Martin F-35 Lightning II
+McDonnell Douglas F/A-18 Hornet
+Boeing F/A-18E/F Super Hornet
+Lockheed C-130 Hercules
+Boeing KC-135 Stratotanker
+Boeing KC-46 Pegasus
+Eurofighter Typhoon
+Sukhoi Su-27
+Avro Vulcan
+Sikorsky UH-60 Black Hawk
+Bell UH-1N Twin Huey
+Bell UH-1 Iroquois
+Boeing AH-64 Apache
+Boeing CH-47 Chinook
+Airbus Helicopters H145
+Robinson R44
+Boeing B-29 Superfortress
+Republic P-47 Thunderbolt
+Avro Lancaster
+Boeing B-17 Flying Fortress
+Boeing-Stearman Model 75
+Douglas DC-3
+Hawker Hurricane
+North American P-51 Mustang
+Lockheed P-38 Lightning
+North American B-25 Mitchell
+North American T-6 Texan
+Supermarine Spitfire
+Vought F4U Corsair
+Lockheed Hudson

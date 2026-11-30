@@ -1,0 +1,9018 @@
+{
+ "Q1328822": {
+  "qid": "Q1328822",
+  "title": "Lockheed Hudson",
+  "manufacturer": [
+   {
+    "id": "Q7233",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q74495557",
+    "label": ""
+   },
+   {
+    "id": "Q1808230",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q165862",
+    "label": ""
+   },
+   {
+    "id": "Q11223",
+    "label": ""
+   },
+   {
+    "id": "Q823635",
+    "label": ""
+   },
+   {
+    "id": "Q25456",
+    "label": ""
+   },
+   {
+    "id": "Q797197",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1938-12-10",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1939-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 19.96,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 3.62,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 3150000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 7470.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 2941.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Lockheed Hudson",
+  "desc": "1938 multi-role military aircraft family"
+ },
+ "Q100026": {
+  "qid": "Q100026",
+  "title": "General Dynamics F-16 Fighting Falcon",
+  "manufacturer": [
+   {
+    "id": "Q502940",
+    "label": ""
+   },
+   {
+    "id": "Q928183",
+    "label": ""
+   },
+   {
+    "id": "Q60744961",
+    "label": ""
+   },
+   {
+    "id": "Q155896",
+    "label": ""
+   },
+   {
+    "id": "Q2002470",
+    "label": ""
+   },
+   {
+    "id": "Q7240",
+    "label": ""
+   },
+   {
+    "id": "Q7233",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q1309410",
+    "label": ""
+   },
+   {
+    "id": "Q1188543",
+    "label": ""
+   },
+   {
+    "id": "Q69129709",
+    "label": ""
+   },
+   {
+    "id": "Q320018",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q398",
+    "label": ""
+   },
+   {
+    "id": "Q520693",
+    "label": ""
+   },
+   {
+    "id": "Q20993617",
+    "label": ""
+   },
+   {
+    "id": "Q4643737",
+    "label": ""
+   },
+   {
+    "id": "Q4643597",
+    "label": ""
+   },
+   {
+    "id": "Q404766",
+    "label": ""
+   },
+   {
+    "id": "Q23548",
+    "label": ""
+   },
+   {
+    "id": "Q2002451",
+    "label": ""
+   },
+   {
+    "id": "Q2814794",
+    "label": ""
+   },
+   {
+    "id": "Q2556685",
+    "label": ""
+   },
+   {
+    "id": "Q591136",
+    "label": ""
+   },
+   {
+    "id": "Q631668",
+    "label": ""
+   },
+   {
+    "id": "Q1983085",
+    "label": ""
+   },
+   {
+    "id": "Q407064",
+    "label": ""
+   },
+   {
+    "id": "Q783164",
+    "label": ""
+   },
+   {
+    "id": "Q2045517",
+    "label": ""
+   },
+   {
+    "id": "Q407191",
+    "label": ""
+   },
+   {
+    "id": "Q462211",
+    "label": ""
+   },
+   {
+    "id": "Q11220",
+    "label": ""
+   },
+   {
+    "id": "Q723344",
+    "label": ""
+   },
+   {
+    "id": "Q1351405",
+    "label": ""
+   },
+   {
+    "id": "Q1137453",
+    "label": ""
+   },
+   {
+    "id": "Q407622",
+    "label": ""
+   },
+   {
+    "id": "Q381576",
+    "label": ""
+   },
+   {
+    "id": "Q4640633",
+    "label": ""
+   },
+   {
+    "id": "Q739",
+    "label": ""
+   },
+   {
+    "id": "Q2443729",
+    "label": ""
+   },
+   {
+    "id": "Q483229",
+    "label": ""
+   },
+   {
+    "id": "Q702659",
+    "label": ""
+   },
+   {
+    "id": "Q2062751",
+    "label": ""
+   },
+   {
+    "id": "Q652023",
+    "label": ""
+   },
+   {
+    "id": "Q861031",
+    "label": ""
+   },
+   {
+    "id": "Q1304002",
+    "label": ""
+   },
+   {
+    "id": "Q31",
+    "label": ""
+   },
+   {
+    "id": "Q407015",
+    "label": ""
+   },
+   {
+    "id": "Q580556",
+    "label": ""
+   },
+   {
+    "id": "Q431059",
+    "label": ""
+   },
+   {
+    "id": "Q918504",
+    "label": ""
+   },
+   {
+    "id": "Q1639447",
+    "label": ""
+   },
+   {
+    "id": "Q11223",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q1154115",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1974-01-20",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1979-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 15.06,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 14.52,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 9.96,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 9.45,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 4.88,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "speed": [
+   {
+    "n": 2.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 1.2,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 4604.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": "2018-01-01"
+   },
+   {
+    "n": 4573.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "General Dynamics F-16 Fighting Falcon",
+  "desc": "1974 multi-role combat aircraft family developed by General Dynamics and built by several manufacturers"
+ },
+ "Q1056131": {
+  "qid": "Q1056131",
+  "title": "Cessna 208 Caravan",
+  "manufacturer": [
+   {
+    "id": "Q308889",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q63244919",
+    "label": ""
+   },
+   {
+    "id": "Q21090272",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q459477",
+    "label": ""
+   },
+   {
+    "id": "Q1814147",
+    "label": ""
+   },
+   {
+    "id": "Q778",
+    "label": ""
+   },
+   {
+    "id": "Q1922297",
+    "label": ""
+   },
+   {
+    "id": "Q2222528",
+    "label": ""
+   },
+   {
+    "id": "Q980781",
+    "label": ""
+   },
+   {
+    "id": "Q407497",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q15643532",
+    "label": "",
+    "count": "1"
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1982-08-08",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1984-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 11.46050256,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 11.46,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 15.88011126,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 15.88,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 4.32,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "mass": [
+   {
+    "n": 3310.0,
+    "unit": "Q11570",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "Q938476",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 1797000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 1796440.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 8412.49656,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 7745.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 1500.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "capacity": [
+   {
+    "n": 9.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Cessna 208 Caravan",
+  "desc": "1982 utility aircraft family"
+ },
+ "Q1057353": {
+  "qid": "Q1057353",
+  "title": "Cessna Citation family",
+  "manufacturer": [
+   {
+    "id": "Q308889",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q1062135",
+    "label": ""
+   },
+   {
+    "id": "Q2125613",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q414",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1969-09-15",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "label": "Citation",
+  "desc": "business jet family"
+ },
+ "Q1084919": {
+  "qid": "Q1084919",
+  "title": "Boeing 737 Next Generation",
+  "manufacturer": [
+   {
+    "id": "Q8793",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q210932",
+    "label": ""
+   },
+   {
+    "id": "Q6387",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q503308",
+    "label": ""
+   },
+   {
+    "id": "Q174769",
+    "label": ""
+   },
+   {
+    "id": "Q170614",
+    "label": ""
+   },
+   {
+    "id": "Q8045045",
+    "label": ""
+   },
+   {
+    "id": "Q187854",
+    "label": ""
+   },
+   {
+    "id": "Q822614",
+    "label": ""
+   },
+   {
+    "id": "Q32396",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q3574620",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1997-02-09",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1997-12-01",
+    "prec": 10,
+    "rank": "NormalRank"
+   }
+  ],
+  "label": "Boeing 737 Next Generation",
+  "desc": "airliner family (1997–present)"
+ },
+ "Q1162019": {
+  "qid": "Q1162019",
+  "title": "Piper J-3 Cub",
+  "manufacturer": [
+   {
+    "id": "Q934012",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q1130697",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1938-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1937-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_retirement": [
+   {
+    "v": "1948-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "capacity": [
+   {
+    "n": 1.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Piper J-3 Cub",
+  "desc": "light aircraft family"
+ },
+ "Q133324": {
+  "qid": "Q133324",
+  "title": "Lockheed Martin F-22 Raptor",
+  "manufacturer": [
+   {
+    "id": "Q795324",
+    "label": ""
+   },
+   {
+    "id": "Q1627738",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q135214932",
+    "label": ""
+   },
+   {
+    "id": "Q560406",
+    "label": ""
+   },
+   {
+    "id": "Q1518049",
+    "label": ""
+   },
+   {
+    "id": "Q753283",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q11223",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q1087856",
+    "label": "",
+    "count": "2"
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1997-09-07",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "2005-12-15",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 18.92,
+    "unit": "Q11573",
+    "rank": "PreferredRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 18.922021248,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 13.56,
+    "unit": "Q11573",
+    "rank": "PreferredRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 13.5636267,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 5.08,
+    "unit": "Q11573",
+    "rank": "PreferredRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 5.081026002,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "mass": [
+   {
+    "n": 19700.0,
+    "unit": "Q11570",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "Q25304553",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 38000.0,
+    "unit": "Q11570",
+    "rank": "PreferredRank",
+    "of": "",
+    "crit": "Q938476",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 3000000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "Q21014457",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 15000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 195.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Lockheed Martin F-22 Raptor",
+  "desc": "stealth aircraft developed by Lockheed Martin and Boeing"
+ },
+ "Q151384": {
+  "qid": "Q151384",
+  "title": "Eurofighter Typhoon",
+  "manufacturer": [
+   {
+    "id": "Q700849",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q145",
+    "label": ""
+   },
+   {
+    "id": "Q183",
+    "label": ""
+   },
+   {
+    "id": "Q38",
+    "label": ""
+   },
+   {
+    "id": "Q29",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q1188543",
+    "label": ""
+   },
+   {
+    "id": "Q2125613",
+    "label": ""
+   },
+   {
+    "id": "Q850403",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q861031",
+    "label": ""
+   },
+   {
+    "id": "Q1414724",
+    "label": ""
+   },
+   {
+    "id": "Q833218",
+    "label": ""
+   },
+   {
+    "id": "Q381576",
+    "label": ""
+   },
+   {
+    "id": "Q165862",
+    "label": ""
+   },
+   {
+    "id": "Q56013",
+    "label": ""
+   },
+   {
+    "id": "Q700918",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q1375030",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1994-03-27",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "2003-08-04",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 15.96,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 10.95,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 5.28,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "mass": [
+   {
+    "n": 24098.0,
+    "unit": "Q11570",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 23400.0,
+    "unit": "Q11570",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 1389000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 16765.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 926.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Eurofighter Typhoon",
+  "desc": "European multi-role combat aircraft family by Eurofighter GmbH"
+ },
+ "Q154106": {
+  "qid": "Q154106",
+  "title": "Bell UH-1 Iroquois",
+  "manufacturer": [
+   {
+    "id": "Q815723",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q1543102",
+    "label": ""
+   },
+   {
+    "id": "Q4883194",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q3958034",
+    "label": ""
+   },
+   {
+    "id": "Q829743",
+    "label": ""
+   },
+   {
+    "id": "Q276294",
+    "label": ""
+   },
+   {
+    "id": "Q960033",
+    "label": ""
+   },
+   {
+    "id": "Q750",
+    "label": ""
+   },
+   {
+    "id": "Q2329219",
+    "label": ""
+   },
+   {
+    "id": "Q889",
+    "label": ""
+   },
+   {
+    "id": "Q9212",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q17374977",
+    "label": "",
+    "count": null
+   },
+   {
+    "id": "Q17374999",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1956-10-20",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1959-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 12.77,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 4.39,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 507000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 16000.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Bell UH-1 Iroquois",
+  "desc": "1961 utility helicopter family by Bell"
+ },
+ "Q171468": {
+  "qid": "Q171468",
+  "title": "Boeing AH-64 Apache",
+  "manufacturer": [
+   {
+    "id": "Q201815",
+    "label": ""
+   },
+   {
+    "id": "Q795324",
+    "label": ""
+   },
+   {
+    "id": "Q398878",
+    "label": ""
+   },
+   {
+    "id": "Q2411424",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q753058",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q483229",
+    "label": ""
+   },
+   {
+    "id": "Q462211",
+    "label": ""
+   },
+   {
+    "id": "Q1351405",
+    "label": ""
+   },
+   {
+    "id": "Q580556",
+    "label": ""
+   },
+   {
+    "id": "Q9212",
+    "label": ""
+   },
+   {
+    "id": "Q327827",
+    "label": ""
+   },
+   {
+    "id": "Q889751",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1975-09-30",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1984-01-26",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 14.68,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 4.72,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 476000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 475964.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 2000.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 2000.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": "2013-03-01"
+   }
+  ],
+  "label": "Hughes AH-64 Apache",
+  "desc": "1975 attack helicopter family by Hughes"
+ },
+ "Q172913": {
+  "qid": "Q172913",
+  "title": "Lockheed P-38 Lightning",
+  "manufacturer": [
+   {
+    "id": "Q7233",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q255216",
+    "label": ""
+   },
+   {
+    "id": "Q69129709",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q11223",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1939-01-27",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1943-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_retirement": [
+   {
+    "v": "1949-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 11.53,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 15.85,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 3.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 10037.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Lockheed P-38 Lightning",
+  "desc": "1939 fighter aircraft family"
+ },
+ "Q173680": {
+  "qid": "Q173680",
+  "title": "Sukhoi Su-27",
+  "manufacturer": [
+   {
+    "id": "Q420843",
+    "label": ""
+   },
+   {
+    "id": "Q193007",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q15180",
+    "label": ""
+   },
+   {
+    "id": "Q159",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q1188543",
+    "label": ""
+   },
+   {
+    "id": "Q69144217",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q2628695",
+    "label": ""
+   },
+   {
+    "id": "Q209833",
+    "label": ""
+   },
+   {
+    "id": "Q262",
+    "label": ""
+   },
+   {
+    "id": "Q212",
+    "label": ""
+   },
+   {
+    "id": "Q916",
+    "label": ""
+   },
+   {
+    "id": "Q184",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q1322080",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1977-05-20",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1985-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 21.9,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 14.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 14.7,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 5.93,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 3530000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 18500.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 809.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Sukhoi Su-27",
+  "desc": "fighter aircraft family by Sukhoi"
+ },
+ "Q174534": {
+  "qid": "Q174534",
+  "title": "Boeing B-52 Stratofortress",
+  "manufacturer": [
+   {
+    "id": "Q66",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q341038",
+    "label": ""
+   },
+   {
+    "id": "Q119142340",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q11223",
+    "label": ""
+   },
+   {
+    "id": "Q23548",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q2107961",
+    "label": "",
+    "count": "8"
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1952-04-15",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1955-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 48.03,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 56.42,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 12.4,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 15000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 744.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Boeing B-52 Stratofortress",
+  "desc": "bomber aircraft family"
+ },
+ "Q1784324": {
+  "qid": "Q1784324",
+  "title": "Airbus A318",
+  "manufacturer": [
+   {
+    "id": "Q67",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q142",
+    "label": ""
+   },
+   {
+    "id": "Q183",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q6475",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q790790",
+    "label": ""
+   },
+   {
+    "id": "Q1139541",
+    "label": ""
+   },
+   {
+    "id": "Q8766",
+    "label": ""
+   },
+   {
+    "id": "Q53085",
+    "label": ""
+   },
+   {
+    "id": "Q240656",
+    "label": ""
+   },
+   {
+    "id": "Q308911",
+    "label": ""
+   },
+   {
+    "id": "Q635824",
+    "label": ""
+   },
+   {
+    "id": "Q649178",
+    "label": ""
+   },
+   {
+    "id": "Q131005",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "2002-01-15",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 34.1,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 12.56,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 80.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "capacity": [
+   {
+    "n": 132.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Airbus A318",
+  "desc": "2002 airliner series by Airbus"
+ },
+ "Q179": {
+  "qid": "Q179",
+  "title": "Boeing 747",
+  "manufacturer": [
+   {
+    "id": "Q8793",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q4120025",
+    "label": ""
+   },
+   {
+    "id": "Q572621",
+    "label": ""
+   },
+   {
+    "id": "Q19394992",
+    "label": ""
+   },
+   {
+    "id": "Q75135823",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q8766",
+    "label": ""
+   },
+   {
+    "id": "Q654953",
+    "label": ""
+   },
+   {
+    "id": "Q541179",
+    "label": ""
+   },
+   {
+    "id": "Q213147",
+    "label": ""
+   },
+   {
+    "id": "Q51756",
+    "label": ""
+   },
+   {
+    "id": "Q597485",
+    "label": ""
+   },
+   {
+    "id": "Q9325",
+    "label": ""
+   },
+   {
+    "id": "Q312517",
+    "label": ""
+   },
+   {
+    "id": "Q187854",
+    "label": ""
+   },
+   {
+    "id": "Q131005",
+    "label": ""
+   },
+   {
+    "id": "Q141146",
+    "label": ""
+   },
+   {
+    "id": "Q181912",
+    "label": ""
+   },
+   {
+    "id": "Q187972",
+    "label": ""
+   },
+   {
+    "id": "Q694098",
+    "label": ""
+   },
+   {
+    "id": "Q153975",
+    "label": ""
+   },
+   {
+    "id": "Q83716",
+    "label": ""
+   },
+   {
+    "id": "Q208232",
+    "label": ""
+   },
+   {
+    "id": "Q1372406",
+    "label": ""
+   },
+   {
+    "id": "Q95615422",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1969-02-09",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1970-01-22",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 59.64,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 1574.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Boeing 747",
+  "desc": "widebody airliner family (1968–2023)"
+ },
+ "Q180285": {
+  "qid": "Q180285",
+  "title": "Northrop B-2 Spirit",
+  "manufacturer": [
+   {
+    "id": "Q329953",
+    "label": ""
+   },
+   {
+    "id": "Q912979",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q1414106",
+    "label": ""
+   },
+   {
+    "id": "Q119143001",
+    "label": ""
+   },
+   {
+    "id": "Q753283",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q11223",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q1124739",
+    "label": "",
+    "count": "4"
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1989-07-17",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1993-12-17",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 21.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 52.4,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 33.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Northrop B-2 Spirit",
+  "desc": "bomber aircraft family manufactured by Northrop"
+ },
+ "Q182027": {
+  "qid": "Q182027",
+  "title": "Lockheed C-130 Hercules",
+  "manufacturer": [
+   {
+    "id": "Q7240",
+    "label": ""
+   },
+   {
+    "id": "Q7233",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q68111228",
+    "label": ""
+   },
+   {
+    "id": "Q104882966",
+    "label": ""
+   },
+   {
+    "id": "Q68119792",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q31",
+    "label": ""
+   },
+   {
+    "id": "Q40",
+    "label": ""
+   },
+   {
+    "id": "Q833218",
+    "label": ""
+   },
+   {
+    "id": "Q960033",
+    "label": ""
+   },
+   {
+    "id": "Q57770",
+    "label": ""
+   },
+   {
+    "id": "Q750",
+    "label": ""
+   },
+   {
+    "id": "Q1519024",
+    "label": ""
+   },
+   {
+    "id": "Q2628695",
+    "label": ""
+   },
+   {
+    "id": "Q923346",
+    "label": ""
+   },
+   {
+    "id": "Q414",
+    "label": ""
+   },
+   {
+    "id": "Q902",
+    "label": ""
+   },
+   {
+    "id": "Q408",
+    "label": ""
+   },
+   {
+    "id": "Q963",
+    "label": ""
+   },
+   {
+    "id": "Q113525",
+    "label": ""
+   },
+   {
+    "id": "Q155",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q1710103",
+    "label": "",
+    "count": "4"
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1954-08-23",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1956-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 29.78,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 40.41,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 11.66,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 2600.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Lockheed C-130 Hercules",
+  "desc": "1954 airlifter family"
+ },
+ "Q184870": {
+  "qid": "Q184870",
+  "title": "Boeing B-29 Superfortress",
+  "manufacturer": [
+   {
+    "id": "Q66",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q70180928",
+    "label": ""
+   },
+   {
+    "id": "Q3534114",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q165862",
+    "label": ""
+   },
+   {
+    "id": "Q11223",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1942-09-21",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1944-05-08",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_retirement": [
+   {
+    "v": "1960-06-21",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 30.18,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 43.06,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 8.45,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 9710.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 3970.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Boeing B-29 Superfortress",
+  "desc": "1942 bomber aircraft family; heaviest bomber widely used by US forces in World War II"
+ },
+ "Q185000": {
+  "qid": "Q185000",
+  "title": "Boeing B-17 Flying Fortress",
+  "manufacturer": [
+   {
+    "id": "Q66",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q4260024",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q165862",
+    "label": ""
+   },
+   {
+    "id": "Q11223",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1935-07-28",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1938-04-01",
+    "prec": 10,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_retirement": [
+   {
+    "v": "1968-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 22.8,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 31.6,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 5.8,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 10850.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 12731.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Boeing B-17 Flying Fortress",
+  "desc": "1935 bomber aircraft family by Boeing"
+ },
+ "Q189064": {
+  "qid": "Q189064",
+  "title": "Lockheed U-2",
+  "manufacturer": [
+   {
+    "id": "Q7233",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q125891697",
+    "label": ""
+   },
+   {
+    "id": "Q1309410",
+    "label": ""
+   },
+   {
+    "id": "Q83745825",
+    "label": ""
+   },
+   {
+    "id": "Q118958753",
+    "label": ""
+   },
+   {
+    "id": "Q1385866",
+    "label": ""
+   },
+   {
+    "id": "Q68053600",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q37230",
+    "label": ""
+   },
+   {
+    "id": "Q11223",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1955-08-01",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1956-06-20",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "produced": [
+   {
+    "n": 104.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Lockheed U-2",
+  "desc": "1955 reconnaissance aircraft family by Lockheed"
+ },
+ "Q189491": {
+  "qid": "Q189491",
+  "title": "Sikorsky UH-60 Black Hawk",
+  "manufacturer": [
+   {
+    "id": "Q549189",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q2735392",
+    "label": ""
+   },
+   {
+    "id": "Q15817988",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q408",
+    "label": ""
+   },
+   {
+    "id": "Q9212",
+    "label": ""
+   },
+   {
+    "id": "Q298",
+    "label": ""
+   },
+   {
+    "id": "Q96",
+    "label": ""
+   },
+   {
+    "id": "Q783911",
+    "label": ""
+   },
+   {
+    "id": "Q398",
+    "label": ""
+   },
+   {
+    "id": "Q635598",
+    "label": ""
+   },
+   {
+    "id": "Q2301347",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1974-10-17",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1979-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "produced": [
+   {
+    "n": 4000.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Sikorsky UH-60 Black Hawk",
+  "desc": "series of military utility transport helicopters"
+ },
+ "Q190211": {
+  "qid": "Q190211",
+  "title": "Douglas DC-3",
+  "manufacturer": [
+   {
+    "id": "Q651778",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q18518652",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q66369836",
+    "label": ""
+   },
+   {
+    "id": "Q56013",
+    "label": ""
+   },
+   {
+    "id": "Q919252",
+    "label": ""
+   },
+   {
+    "id": "Q7275641",
+    "label": ""
+   },
+   {
+    "id": "Q187854",
+    "label": ""
+   },
+   {
+    "id": "Q32396",
+    "label": ""
+   },
+   {
+    "id": "Q811995",
+    "label": ""
+   },
+   {
+    "id": "Q131005",
+    "label": ""
+   },
+   {
+    "id": "Q95615422",
+    "label": ""
+   },
+   {
+    "id": "Q9325",
+    "label": ""
+   },
+   {
+    "id": "Q1243903",
+    "label": ""
+   },
+   {
+    "id": "Q407371",
+    "label": ""
+   },
+   {
+    "id": "Q245233",
+    "label": ""
+   },
+   {
+    "id": "Q204296",
+    "label": ""
+   },
+   {
+    "id": "Q3046568",
+    "label": ""
+   },
+   {
+    "id": "Q645290",
+    "label": ""
+   },
+   {
+    "id": "Q7116474",
+    "label": ""
+   },
+   {
+    "id": "Q677831",
+    "label": ""
+   },
+   {
+    "id": "Q7252596",
+    "label": ""
+   },
+   {
+    "id": "Q3492303",
+    "label": ""
+   },
+   {
+    "id": "Q426851",
+    "label": ""
+   },
+   {
+    "id": "Q1530156",
+    "label": ""
+   },
+   {
+    "id": "Q407497",
+    "label": ""
+   },
+   {
+    "id": "Q381195",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q113179801",
+    "label": "",
+    "count": "2"
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1935-12-17",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1936-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 19.6469,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 19.63,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 28.96,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 28.956,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "speed": [
+   {
+    "n": 103.26624,
+    "unit": "Q182429",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 3419856.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 7345.69446,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 607.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "capacity": [
+   {
+    "n": 27.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 32.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "power": [
+   {
+    "n": 1565970.0,
+    "unit": "Q25236",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Douglas DC-3",
+  "desc": "1935 airliner family"
+ },
+ "Q190973": {
+  "qid": "Q190973",
+  "title": "Dassault Rafale",
+  "manufacturer": [
+   {
+    "id": "Q460487",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q142",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q1188543",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q1351405",
+    "label": ""
+   },
+   {
+    "id": "Q17485530",
+    "label": ""
+   },
+   {
+    "id": "Q330658",
+    "label": ""
+   },
+   {
+    "id": "Q117464905",
+    "label": ""
+   },
+   {
+    "id": "Q217406",
+    "label": ""
+   },
+   {
+    "id": "Q1304002",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q585456",
+    "label": "",
+    "count": "2"
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1991-05-19",
+    "prec": 11,
+    "rank": "NormalRank"
+   },
+   {
+    "v": "1986-07-04",
+    "prec": 11,
+    "rank": "PreferredRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "2002-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 15.27,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 10.86,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 5.34,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 1850000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 16750.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 313.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": "2025-12-31"
+   }
+  ],
+  "crew_q": [
+   {
+    "n": null,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "Q19799463",
+    "when": ""
+   },
+   {
+    "n": null,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Dassault Rafale",
+  "desc": "French multi-role combat aircraft"
+ },
+ "Q192075": {
+  "qid": "Q192075",
+  "title": "North American P-51 Mustang",
+  "manufacturer": [
+   {
+    "id": "Q519560",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q18491097",
+    "label": ""
+   },
+   {
+    "id": "Q69129709",
+    "label": ""
+   },
+   {
+    "id": "Q385642",
+    "label": ""
+   },
+   {
+    "id": "Q135214932",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q800",
+    "label": ""
+   },
+   {
+    "id": "Q542164",
+    "label": ""
+   },
+   {
+    "id": "Q960033",
+    "label": ""
+   },
+   {
+    "id": "Q2341000",
+    "label": ""
+   },
+   {
+    "id": "Q11223",
+    "label": ""
+   },
+   {
+    "id": "Q786",
+    "label": ""
+   },
+   {
+    "id": "Q113525",
+    "label": ""
+   },
+   {
+    "id": "Q381576",
+    "label": ""
+   },
+   {
+    "id": "Q823635",
+    "label": ""
+   },
+   {
+    "id": "Q165862",
+    "label": ""
+   },
+   {
+    "id": "Q483229",
+    "label": ""
+   },
+   {
+    "id": "Q438061",
+    "label": ""
+   },
+   {
+    "id": "Q1519024",
+    "label": ""
+   },
+   {
+    "id": "Q918504",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1940-10-26",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1942-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_retirement": [
+   {
+    "v": "1984-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 11.28,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 4.08,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 12800.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 16974.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "North American P-51 Mustang",
+  "desc": "US fighter aircraft"
+ },
+ "Q192443": {
+  "qid": "Q192443",
+  "title": "Fairchild Republic A-10 Thunderbolt II",
+  "manufacturer": [
+   {
+    "id": "Q134432346",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q233132",
+    "label": ""
+   },
+   {
+    "id": "Q2125613",
+    "label": ""
+   },
+   {
+    "id": "Q208187",
+    "label": ""
+   },
+   {
+    "id": "Q1050818",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q11223",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q17103978",
+    "label": "",
+    "count": "2"
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1972-05-10",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1977-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 16.56,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 17.53,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 716.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Fairchild Republic A-10 Thunderbolt II",
+  "desc": "attack aircraft family by Fairchild"
+ },
+ "Q194251": {
+  "qid": "Q194251",
+  "title": "Hawker Hurricane",
+  "manufacturer": [
+   {
+    "id": "Q781156",
+    "label": ""
+   },
+   {
+    "id": "Q1532217",
+    "label": ""
+   },
+   {
+    "id": "Q5029804",
+    "label": ""
+   },
+   {
+    "id": "Q1992531",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q145",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q135214932",
+    "label": ""
+   },
+   {
+    "id": "Q18491097",
+    "label": ""
+   },
+   {
+    "id": "Q69129709",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q918504",
+    "label": ""
+   },
+   {
+    "id": "Q523553",
+    "label": ""
+   },
+   {
+    "id": "Q304134",
+    "label": ""
+   },
+   {
+    "id": "Q165862",
+    "label": ""
+   },
+   {
+    "id": "Q378442",
+    "label": ""
+   },
+   {
+    "id": "Q1351405",
+    "label": ""
+   },
+   {
+    "id": "Q921432",
+    "label": ""
+   },
+   {
+    "id": "Q5201852",
+    "label": ""
+   },
+   {
+    "id": "Q1983085",
+    "label": ""
+   },
+   {
+    "id": "Q591136",
+    "label": ""
+   },
+   {
+    "id": "Q1519024",
+    "label": ""
+   },
+   {
+    "id": "Q631668",
+    "label": ""
+   },
+   {
+    "id": "Q542164",
+    "label": ""
+   },
+   {
+    "id": "Q2331387",
+    "label": ""
+   },
+   {
+    "id": "Q1619018",
+    "label": ""
+   },
+   {
+    "id": "Q1137453",
+    "label": ""
+   },
+   {
+    "id": "Q847492",
+    "label": ""
+   },
+   {
+    "id": "Q330658",
+    "label": ""
+   },
+   {
+    "id": "Q25456",
+    "label": ""
+   },
+   {
+    "id": "Q635303",
+    "label": ""
+   },
+   {
+    "id": "Q823635",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q1412885",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1935-11-06",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1937-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "produced": [
+   {
+    "n": 14532.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Hawker Hurricane",
+  "desc": "1935 fighter aircraft family by Hawker"
+ },
+ "Q203622": {
+  "qid": "Q203622",
+  "title": "Avro Lancaster",
+  "manufacturer": [
+   {
+    "id": "Q249190",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q145",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q3534114",
+    "label": ""
+   },
+   {
+    "id": "Q70180928",
+    "label": ""
+   },
+   {
+    "id": "Q119144457",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q25456",
+    "label": ""
+   },
+   {
+    "id": "Q165862",
+    "label": ""
+   },
+   {
+    "id": "Q823635",
+    "label": ""
+   },
+   {
+    "id": "Q113525",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q1412885",
+    "label": "",
+    "count": "4"
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1941-01-09",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 21.11,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 31.0896612,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 5.94,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 7500.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 7377.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Avro Lancaster",
+  "desc": "1941 bomber aircraft family"
+ },
+ "Q207089": {
+  "qid": "Q207089",
+  "title": "Republic P-47 Thunderbolt",
+  "manufacturer": [
+   {
+    "id": "Q40435",
+    "label": ""
+   },
+   {
+    "id": "Q950095",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q69129709",
+    "label": ""
+   },
+   {
+    "id": "Q385642",
+    "label": ""
+   },
+   {
+    "id": "Q135214932",
+    "label": ""
+   },
+   {
+    "id": "Q18491097",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q921432",
+    "label": ""
+   },
+   {
+    "id": "Q11223",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q1851343",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1941-05-06",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1942-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_retirement": [
+   {
+    "v": "1966-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 12.42,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 4.42,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 13100.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 15686.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Republic P-47 Thunderbolt",
+  "desc": "US fighter aircraft"
+ },
+ "Q209613": {
+  "qid": "Q209613",
+  "title": "Boeing CH-47 Chinook",
+  "manufacturer": [
+   {
+    "id": "Q398878",
+    "label": ""
+   },
+   {
+    "id": "Q66",
+    "label": ""
+   },
+   {
+    "id": "Q795324",
+    "label": ""
+   },
+   {
+    "id": "Q1400",
+    "label": ""
+   },
+   {
+    "id": "Q748148",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q2736067",
+    "label": ""
+   },
+   {
+    "id": "Q2735392",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q11223",
+    "label": ""
+   },
+   {
+    "id": "Q1351405",
+    "label": ""
+   },
+   {
+    "id": "Q1983085",
+    "label": ""
+   },
+   {
+    "id": "Q9212",
+    "label": ""
+   },
+   {
+    "id": "Q580556",
+    "label": ""
+   },
+   {
+    "id": "Q165862",
+    "label": ""
+   },
+   {
+    "id": "Q631668",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1961-09-21",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1962-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 30.1,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 15.54,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 5.7,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 6100.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 1200.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Boeing CH-47 Chinook",
+  "desc": "military transport helicopter family by Boeing Vertol"
+ },
+ "Q211369": {
+  "qid": "Q211369",
+  "title": "Boeing C-17 Globemaster III",
+  "manufacturer": [
+   {
+    "id": "Q201815",
+    "label": ""
+   },
+   {
+    "id": "Q66",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q2125613",
+    "label": ""
+   },
+   {
+    "id": "Q1445518",
+    "label": ""
+   },
+   {
+    "id": "Q2523684",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q823635",
+    "label": ""
+   },
+   {
+    "id": "Q11223",
+    "label": ""
+   },
+   {
+    "id": "Q165862",
+    "label": ""
+   },
+   {
+    "id": "Q330658",
+    "label": ""
+   },
+   {
+    "id": "Q25456",
+    "label": ""
+   },
+   {
+    "id": "Q408",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1991-09-15",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1995-01-17",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 53.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 52.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 16.79,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 14000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 279.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Boeing C-17 Globemaster III",
+  "desc": "military transport aircraft series"
+ },
+ "Q218636": {
+  "qid": "Q218636",
+  "title": "Rockwell B-1 Lancer",
+  "manufacturer": [
+   {
+    "id": "Q66",
+    "label": ""
+   },
+   {
+    "id": "Q1348664",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q119142340",
+    "label": ""
+   },
+   {
+    "id": "Q2523684",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q11223",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q218657",
+    "label": "",
+    "count": "4"
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1974-12-23",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1986-10-01",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 44.5,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 10.4,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 11997256.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 100.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Rockwell B-1 Lancer",
+  "desc": "strategic bomber aircraft family by Rockwell, later Boeing"
+ },
+ "Q218931": {
+  "qid": "Q218931",
+  "title": "Avro Vulcan",
+  "manufacturer": [
+   {
+    "id": "Q952062",
+    "label": ""
+   },
+   {
+    "id": "Q249190",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q145",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q507720",
+    "label": ""
+   },
+   {
+    "id": "Q2047097",
+    "label": ""
+   },
+   {
+    "id": "Q4260024",
+    "label": ""
+   },
+   {
+    "id": "Q2523684",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q165862",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1952-08-30",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1956-07-20",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_retirement": [
+   {
+    "v": "1984-03-01",
+    "prec": 10,
+    "rank": "NormalRank"
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 30.3,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 16764.033,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 136.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Avro Vulcan",
+  "desc": "1952 strategic bomber family"
+ },
+ "Q223318": {
+  "qid": "Q223318",
+  "title": "Boeing F/A-18E/F Super Hornet",
+  "manufacturer": [
+   {
+    "id": "Q795324",
+    "label": ""
+   },
+   {
+    "id": "Q201815",
+    "label": ""
+   },
+   {
+    "id": "Q66",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q46397",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q11220",
+    "label": ""
+   },
+   {
+    "id": "Q408",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1995-11-29",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "2001-09-01",
+    "prec": 10,
+    "rank": "NormalRank"
+   }
+  ],
+  "label": "Boeing F/A-18 Super Hornet",
+  "desc": "multi-role combat aircraft series by Boeing"
+ },
+ "Q244479": {
+  "qid": "Q244479",
+  "title": "Cessna 172",
+  "manufacturer": [
+   {
+    "id": "Q308889",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q68072093",
+    "label": ""
+   },
+   {
+    "id": "Q627537",
+    "label": ""
+   },
+   {
+    "id": "Q63244919",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q2628695",
+    "label": ""
+   },
+   {
+    "id": "Q916",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1955-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1956-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 8.2,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 10.92,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 44000.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "capacity": [
+   {
+    "n": 3.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Cessna 172 Skyhawk",
+  "desc": "1955 touring aircraft family"
+ },
+ "Q261384": {
+  "qid": "Q261384",
+  "title": "Boeing E-3 Sentry",
+  "manufacturer": [
+   {
+    "id": "Q795324",
+    "label": ""
+   },
+   {
+    "id": "Q632404",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q18379969",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q11223",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q101142300",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1972-02-09",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1977-03-01",
+    "prec": 10,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 46.61,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 44.42,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 9250000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 9260000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 8788.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 8839.2174,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 68.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Boeing E-3 Sentry",
+  "desc": "airborne early warning aircraft family"
+ },
+ "Q291804": {
+  "qid": "Q291804",
+  "title": "De Havilland Canada DHC-2 Beaver",
+  "manufacturer": [
+   {
+    "id": "Q285246",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q16",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q832489",
+    "label": ""
+   },
+   {
+    "id": "Q93406914",
+    "label": ""
+   },
+   {
+    "id": "Q20078720",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q11223",
+    "label": ""
+   },
+   {
+    "id": "Q66369836",
+    "label": ""
+   },
+   {
+    "id": "Q823635",
+    "label": ""
+   },
+   {
+    "id": "Q9212",
+    "label": ""
+   },
+   {
+    "id": "Q945198",
+    "label": ""
+   },
+   {
+    "id": "Q407371",
+    "label": ""
+   },
+   {
+    "id": "Q407497",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1947-08-16",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1948-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 9.24,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 14.64,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 7620.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 1657.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "capacity": [
+   {
+    "n": 6.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "de Havilland Canada DHC-2 Beaver",
+  "desc": "1947 utility aircraft family by de Havilland Canada"
+ },
+ "Q29190": {
+  "qid": "Q29190",
+  "title": "Supermarine Spitfire",
+  "manufacturer": [
+   {
+    "id": "Q2061821",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q145",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q135214932",
+    "label": ""
+   },
+   {
+    "id": "Q69129709",
+    "label": ""
+   },
+   {
+    "id": "Q18491097",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q165862",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1936-03-05",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1938-08-04",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_retirement": [
+   {
+    "v": "1961-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "speed": [
+   {
+    "n": 165.4048,
+    "unit": "Q182429",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 20351.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Supermarine Spitfire",
+  "desc": "British fighter aircraft"
+ },
+ "Q29261": {
+  "qid": "Q29261",
+  "title": "Lockheed Martin F-35 Lightning II",
+  "manufacturer": [
+   {
+    "id": "Q7240",
+    "label": ""
+   },
+   {
+    "id": "Q1627738",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q385642",
+    "label": ""
+   },
+   {
+    "id": "Q560406",
+    "label": ""
+   },
+   {
+    "id": "Q850403",
+    "label": ""
+   },
+   {
+    "id": "Q753283",
+    "label": ""
+   },
+   {
+    "id": "Q216916",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q483229",
+    "label": ""
+   },
+   {
+    "id": "Q172771",
+    "label": ""
+   },
+   {
+    "id": "Q431059",
+    "label": ""
+   },
+   {
+    "id": "Q823635",
+    "label": ""
+   },
+   {
+    "id": "Q381576",
+    "label": ""
+   },
+   {
+    "id": "Q1137453",
+    "label": ""
+   },
+   {
+    "id": "Q918504",
+    "label": ""
+   },
+   {
+    "id": "Q830305",
+    "label": ""
+   },
+   {
+    "id": "Q462211",
+    "label": ""
+   },
+   {
+    "id": "Q165862",
+    "label": ""
+   },
+   {
+    "id": "Q580556",
+    "label": ""
+   },
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q1368421",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "2006-12-15",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "2015-07-31",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 15.5448306,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 15.7,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 10.668021,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 10.7,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 4.38,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "speed": [
+   {
+    "n": 1.6,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 548.6111111111111,
+    "unit": "Q182429",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 536.448,
+    "unit": "Q182429",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 610.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ]
+ },
+ "Q29251": {
+  "qid": "Q29251",
+  "title": "McDonnell Douglas F-15 Eagle",
+  "manufacturer": [
+   {
+    "id": "Q66",
+    "label": ""
+   },
+   {
+    "id": "Q201815",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q233132",
+    "label": ""
+   },
+   {
+    "id": "Q1188543",
+    "label": ""
+   },
+   {
+    "id": "Q69129709",
+    "label": ""
+   },
+   {
+    "id": "Q135214932",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q462211",
+    "label": ""
+   },
+   {
+    "id": "Q2002451",
+    "label": ""
+   },
+   {
+    "id": "Q483229",
+    "label": ""
+   },
+   {
+    "id": "Q830305",
+    "label": ""
+   },
+   {
+    "id": "Q11223",
+    "label": ""
+   },
+   {
+    "id": "Q1414724",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q1154115",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1972-07-27",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1976-01-09",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 19.44,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 13.04,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 13.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 5.6,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 1198.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "McDonnell Douglas F-15 Eagle",
+  "desc": "US fighter aircraft"
+ },
+ "Q3278675": {
+  "qid": "Q3278675",
+  "title": "Airbus A321",
+  "manufacturer": [
+   {
+    "id": "Q67",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q183",
+    "label": ""
+   },
+   {
+    "id": "Q142",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q6475",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q32396",
+    "label": ""
+   },
+   {
+    "id": "Q131005",
+    "label": ""
+   },
+   {
+    "id": "Q187854",
+    "label": ""
+   },
+   {
+    "id": "Q9325",
+    "label": ""
+   },
+   {
+    "id": "Q208033",
+    "label": ""
+   },
+   {
+    "id": "Q8766",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1993-03-11",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1994-01-01",
+    "prec": 10,
+    "rank": "NormalRank"
+   }
+  ],
+  "label": "Airbus A321",
+  "desc": "airliner series, stretched series of the A320 family"
+ },
+ "Q3495319": {
+  "qid": "Q3495319",
+  "title": "Embraer E-Jet family",
+  "manufacturer": [
+   {
+    "id": "Q105557",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q155",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q210932",
+    "label": ""
+   },
+   {
+    "id": "Q4993068",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q381508",
+    "label": ""
+   },
+   {
+    "id": "Q773662",
+    "label": ""
+   },
+   {
+    "id": "Q161086",
+    "label": ""
+   },
+   {
+    "id": "Q8779",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "2002-02-19",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "2004-03-17",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "produced": [
+   {
+    "n": 1544.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "E-Jet",
+  "desc": "twinjet regional airliner family"
+ },
+ "Q39679": {
+  "qid": "Q39679",
+  "title": "Eurocopter EC145",
+  "manufacturer": [
+   {
+    "id": "Q155573",
+    "label": ""
+   },
+   {
+    "id": "Q748148",
+    "label": ""
+   },
+   {
+    "id": "Q45798",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q2735392",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q2085043",
+    "label": ""
+   },
+   {
+    "id": "Q960033",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q17405091",
+    "label": "",
+    "count": "2"
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1999-06-12",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "2002-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "label": "Airbus Helicopters H145",
+  "desc": "series of utility helicopters"
+ },
+ "Q39675": {
+  "qid": "Q39675",
+  "title": "Robinson R44",
+  "manufacturer": [
+   {
+    "id": "Q796197",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q34486",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q750",
+    "label": ""
+   },
+   {
+    "id": "Q960033",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1990-03-31",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 11.66,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 3.28,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 560000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "R44",
+  "desc": "family of light helicopter"
+ },
+ "Q40021": {
+  "qid": "Q40021",
+  "title": "North American T-6 Texan",
+  "manufacturer": [
+   {
+    "id": "Q519560",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q580486",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1935-04-01",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1937-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_retirement": [
+   {
+    "v": "1995-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 8.99,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 8.85,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 12.8,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 3.56,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 1175000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 7400.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 15495.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "T-6 Texan",
+  "desc": "1935 trainer aircraft family by North American Aviation"
+ },
+ "Q426074": {
+  "qid": "Q426074",
+  "title": "Airbus A220",
+  "manufacturer": [
+   {
+    "id": "Q891779",
+    "label": ""
+   },
+   {
+    "id": "Q55525588",
+    "label": ""
+   },
+   {
+    "id": "Q333498",
+    "label": ""
+   },
+   {
+    "id": "Q67",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q16",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q18380285",
+    "label": ""
+   },
+   {
+    "id": "Q210932",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q213147",
+    "label": ""
+   },
+   {
+    "id": "Q300924",
+    "label": ""
+   },
+   {
+    "id": "Q188920",
+    "label": ""
+   },
+   {
+    "id": "Q156776",
+    "label": ""
+   },
+   {
+    "id": "Q1347762",
+    "label": ""
+   },
+   {
+    "id": "Q108251249",
+    "label": ""
+   },
+   {
+    "id": "Q131005",
+    "label": ""
+   },
+   {
+    "id": "Q185339",
+    "label": ""
+   },
+   {
+    "id": "Q374740",
+    "label": ""
+   },
+   {
+    "id": "Q407842",
+    "label": ""
+   },
+   {
+    "id": "Q4698079",
+    "label": ""
+   },
+   {
+    "id": "Q32491",
+    "label": ""
+   },
+   {
+    "id": "Q406847",
+    "label": ""
+   },
+   {
+    "id": "Q822130",
+    "label": ""
+   },
+   {
+    "id": "Q28719599",
+    "label": ""
+   },
+   {
+    "id": "Q853937",
+    "label": ""
+   },
+   {
+    "id": "Q308974",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q940491",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "2015-02-27",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "2016-07-15",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "produced": [
+   {
+    "n": 455.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Airbus A220",
+  "desc": "Airliner produced by Airbus and Bombardier"
+ },
+ "Q46397": {
+  "qid": "Q46397",
+  "title": "McDonnell Douglas F/A-18 Hornet",
+  "manufacturer": [
+   {
+    "id": "Q201815",
+    "label": ""
+   },
+   {
+    "id": "Q795324",
+    "label": ""
+   },
+   {
+    "id": "Q66",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q385642",
+    "label": ""
+   },
+   {
+    "id": "Q18520599",
+    "label": ""
+   },
+   {
+    "id": "Q21027020",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q688072",
+    "label": ""
+   },
+   {
+    "id": "Q408",
+    "label": ""
+   },
+   {
+    "id": "Q833218",
+    "label": ""
+   },
+   {
+    "id": "Q11220",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q947434",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1978-11-18",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1983-01-07",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 17.1,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 4.9,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 531000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 15250.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 1480.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "McDonnell Douglas F/A-18 Hornet",
+  "desc": "multi-role combat aircraft family by McDonnell Douglas"
+ },
+ "Q465806": {
+  "qid": "Q465806",
+  "title": "Vought F4U Corsair",
+  "manufacturer": [
+   {
+    "id": "Q911456",
+    "label": ""
+   },
+   {
+    "id": "Q644459",
+    "label": ""
+   },
+   {
+    "id": "Q5583748",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q104635298",
+    "label": ""
+   },
+   {
+    "id": "Q135214932",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q1427735",
+    "label": ""
+   },
+   {
+    "id": "Q542164",
+    "label": ""
+   },
+   {
+    "id": "Q11218",
+    "label": ""
+   },
+   {
+    "id": "Q11220",
+    "label": ""
+   },
+   {
+    "id": "Q2665958",
+    "label": ""
+   },
+   {
+    "id": "Q2329219",
+    "label": ""
+   },
+   {
+    "id": "Q217406",
+    "label": ""
+   },
+   {
+    "id": "Q2661064",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q1851343",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1940-05-29",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1942-12-28",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_retirement": [
+   {
+    "v": "1979-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 10.2,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 12.5,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 4.5,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 1633000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 12618.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Vought F4U Corsair",
+  "desc": "1940 fighter aircraft family by Chance Vought"
+ },
+ "Q499738": {
+  "qid": "Q499738",
+  "title": "Boeing KC-46 Pegasus",
+  "manufacturer": [
+   {
+    "id": "Q66",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q1445518",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q11223",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "2015-09-25",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "2019-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 50.5,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 47.5,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 16.1,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "KC-46 Pegasus",
+  "desc": "military aerial refueling and strategic military transport aircraft"
+ },
+ "Q502117": {
+  "qid": "Q502117",
+  "title": "North American B-25 Mitchell",
+  "manufacturer": [
+   {
+    "id": "Q519560",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q18518465",
+    "label": ""
+   },
+   {
+    "id": "Q70180928",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q11223",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q1659797",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1940-08-19",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1941-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_retirement": [
+   {
+    "v": "1979-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "inception": [
+   {
+    "v": "1941-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 16.1,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 20.6,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 4.8,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 2170000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 7600.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 9984.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "North American B-25 Mitchell",
+  "desc": "1940 bomber aircraft family"
+ },
+ "Q5830": {
+  "qid": "Q5830",
+  "title": "Airbus A380",
+  "manufacturer": [
+   {
+    "id": "Q67",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q142",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q572621",
+    "label": ""
+   },
+   {
+    "id": "Q83762511",
+    "label": ""
+   },
+   {
+    "id": "Q19394992",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q308952",
+    "label": ""
+   },
+   {
+    "id": "Q32245",
+    "label": ""
+   },
+   {
+    "id": "Q204284",
+    "label": ""
+   },
+   {
+    "id": "Q208033",
+    "label": ""
+   },
+   {
+    "id": "Q212304",
+    "label": ""
+   },
+   {
+    "id": "Q131005",
+    "label": ""
+   },
+   {
+    "id": "Q180432",
+    "label": ""
+   },
+   {
+    "id": "Q188710",
+    "label": ""
+   },
+   {
+    "id": "Q211165",
+    "label": ""
+   },
+   {
+    "id": "Q32491",
+    "label": ""
+   },
+   {
+    "id": "Q8766",
+    "label": ""
+   },
+   {
+    "id": "Q213147",
+    "label": ""
+   },
+   {
+    "id": "Q9325",
+    "label": ""
+   },
+   {
+    "id": "Q291090",
+    "label": ""
+   },
+   {
+    "id": "Q14628877",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q9070485",
+    "label": "",
+    "count": "4"
+   },
+   {
+    "id": "Q1342413",
+    "label": "",
+    "count": "4"
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "2005-04-27",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "2007-10-25",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 72.72,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 79.8,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 24.1,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 15200000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 13106.4258,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 251.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": "2021-01-01"
+   }
+  ],
+  "label": "Airbus A380",
+  "desc": "wide-body, double-deck, four-engine aircraft"
+ },
+ "Q589498": {
+  "qid": "Q589498",
+  "title": "British Aerospace 146",
+  "manufacturer": [
+   {
+    "id": "Q4829490",
+    "label": ""
+   },
+   {
+    "id": "Q918733",
+    "label": ""
+   },
+   {
+    "id": "Q739416",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q145",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q2523684",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q153571",
+    "label": ""
+   },
+   {
+    "id": "Q32396",
+    "label": ""
+   },
+   {
+    "id": "Q407694",
+    "label": ""
+   },
+   {
+    "id": "Q1243903",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1981-09-03",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 26.16,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 26.34,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 394.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "British Aerospace BAe 146 / Avro RJ",
+  "desc": "airliner family by Hawker-Siddeley"
+ },
+ "Q6401": {
+  "qid": "Q6401",
+  "title": "Boeing 717",
+  "manufacturer": [
+   {
+    "id": "Q66",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q221414",
+    "label": ""
+   },
+   {
+    "id": "Q18380285",
+    "label": ""
+   },
+   {
+    "id": "Q210932",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q406695",
+    "label": ""
+   },
+   {
+    "id": "Q642610",
+    "label": ""
+   },
+   {
+    "id": "Q32396",
+    "label": ""
+   },
+   {
+    "id": "Q214675",
+    "label": ""
+   },
+   {
+    "id": "Q188920",
+    "label": ""
+   },
+   {
+    "id": "Q2021591",
+    "label": ""
+   },
+   {
+    "id": "Q1347762",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1998-09-02",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1999-10-12",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 37.8,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 28.47,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 8.92,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 11277.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 156.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "capacity": [
+   {
+    "n": 117.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Boeing 717",
+  "desc": "1998 airliner series"
+ },
+ "Q6418": {
+  "qid": "Q6418",
+  "title": "Boeing 757",
+  "manufacturer": [
+   {
+    "id": "Q8793",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q18380285",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q188920",
+    "label": ""
+   },
+   {
+    "id": "Q21084531",
+    "label": ""
+   },
+   {
+    "id": "Q32396",
+    "label": ""
+   },
+   {
+    "id": "Q8766",
+    "label": ""
+   },
+   {
+    "id": "Q1318737",
+    "label": ""
+   },
+   {
+    "id": "Q312517",
+    "label": ""
+   },
+   {
+    "id": "Q174769",
+    "label": ""
+   },
+   {
+    "id": "Q459477",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1982-02-19",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1983-01-01",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 47.32,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 37.95,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 1050.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Boeing 757",
+  "desc": "airliner family (1982–2005)"
+ },
+ "Q6425": {
+  "qid": "Q6425",
+  "title": "Boeing 777",
+  "manufacturer": [
+   {
+    "id": "Q8793",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q2125613",
+    "label": ""
+   },
+   {
+    "id": "Q210932",
+    "label": ""
+   },
+   {
+    "id": "Q18683432",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q32141",
+    "label": ""
+   },
+   {
+    "id": "Q131005",
+    "label": ""
+   },
+   {
+    "id": "Q208489",
+    "label": ""
+   },
+   {
+    "id": "Q174769",
+    "label": ""
+   },
+   {
+    "id": "Q208033",
+    "label": ""
+   },
+   {
+    "id": "Q204284",
+    "label": ""
+   },
+   {
+    "id": "Q374740",
+    "label": ""
+   },
+   {
+    "id": "Q58707",
+    "label": ""
+   },
+   {
+    "id": "Q781770",
+    "label": ""
+   },
+   {
+    "id": "Q51756",
+    "label": ""
+   },
+   {
+    "id": "Q8766",
+    "label": ""
+   },
+   {
+    "id": "Q245233",
+    "label": ""
+   },
+   {
+    "id": "Q180432",
+    "label": ""
+   },
+   {
+    "id": "Q32396",
+    "label": ""
+   },
+   {
+    "id": "Q188920",
+    "label": ""
+   },
+   {
+    "id": "Q782557",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1994-06-12",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1995-06-07",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "produced": [
+   {
+    "n": 1662.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Boeing 777",
+  "desc": "Wide-body twin-engine jet airliner (1994–present)"
+ },
+ "Q6428": {
+  "qid": "Q6428",
+  "title": "Boeing 787 Dreamliner",
+  "manufacturer": [
+   {
+    "id": "Q8793",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q18683432",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q131005",
+    "label": ""
+   },
+   {
+    "id": "Q106504531",
+    "label": ""
+   },
+   {
+    "id": "Q213140",
+    "label": ""
+   },
+   {
+    "id": "Q333679",
+    "label": ""
+   },
+   {
+    "id": "Q649178",
+    "label": ""
+   },
+   {
+    "id": "Q767627",
+    "label": ""
+   },
+   {
+    "id": "Q1319404",
+    "label": ""
+   },
+   {
+    "id": "Q4263139",
+    "label": ""
+   },
+   {
+    "id": "Q208033",
+    "label": ""
+   },
+   {
+    "id": "Q208489",
+    "label": ""
+   },
+   {
+    "id": "Q520869",
+    "label": ""
+   },
+   {
+    "id": "Q1713277",
+    "label": ""
+   },
+   {
+    "id": "Q292428",
+    "label": ""
+   },
+   {
+    "id": "Q204284",
+    "label": ""
+   },
+   {
+    "id": "Q1156859",
+    "label": ""
+   },
+   {
+    "id": "Q381563",
+    "label": ""
+   },
+   {
+    "id": "Q9325",
+    "label": ""
+   },
+   {
+    "id": "Q51747",
+    "label": ""
+   },
+   {
+    "id": "Q541179",
+    "label": ""
+   },
+   {
+    "id": "Q339237",
+    "label": ""
+   },
+   {
+    "id": "Q215392",
+    "label": ""
+   },
+   {
+    "id": "Q866103",
+    "label": ""
+   },
+   {
+    "id": "Q4548",
+    "label": ""
+   },
+   {
+    "id": "Q291090",
+    "label": ""
+   },
+   {
+    "id": "Q291796",
+    "label": ""
+   },
+   {
+    "id": "Q32277",
+    "label": ""
+   },
+   {
+    "id": "Q69906",
+    "label": ""
+   },
+   {
+    "id": "Q32245",
+    "label": ""
+   },
+   {
+    "id": "Q32491",
+    "label": ""
+   },
+   {
+    "id": "Q32396",
+    "label": ""
+   },
+   {
+    "id": "Q638900",
+    "label": ""
+   },
+   {
+    "id": "Q204296",
+    "label": ""
+   },
+   {
+    "id": "Q473231",
+    "label": ""
+   },
+   {
+    "id": "Q204268",
+    "label": ""
+   },
+   {
+    "id": "Q332980",
+    "label": ""
+   },
+   {
+    "id": "Q824225",
+    "label": ""
+   },
+   {
+    "id": "Q1059770",
+    "label": ""
+   },
+   {
+    "id": "Q406847",
+    "label": ""
+   },
+   {
+    "id": "Q185339",
+    "label": ""
+   },
+   {
+    "id": "Q610003",
+    "label": ""
+   },
+   {
+    "id": "Q8766",
+    "label": ""
+   },
+   {
+    "id": "Q212304",
+    "label": ""
+   },
+   {
+    "id": "Q181912",
+    "label": ""
+   },
+   {
+    "id": "Q715113",
+    "label": ""
+   },
+   {
+    "id": "Q1050783",
+    "label": ""
+   },
+   {
+    "id": "Q526550",
+    "label": ""
+   },
+   {
+    "id": "Q308911",
+    "label": ""
+   },
+   {
+    "id": "Q860379",
+    "label": ""
+   },
+   {
+    "id": "Q188710",
+    "label": ""
+   },
+   {
+    "id": "Q863432",
+    "label": ""
+   },
+   {
+    "id": "Q213147",
+    "label": ""
+   },
+   {
+    "id": "Q174386",
+    "label": ""
+   },
+   {
+    "id": "Q174769",
+    "label": ""
+   },
+   {
+    "id": "Q147208",
+    "label": ""
+   },
+   {
+    "id": "Q245233",
+    "label": ""
+   },
+   {
+    "id": "Q4687934",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q1501584",
+    "label": "",
+    "count": null
+   },
+   {
+    "id": "Q129136",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "2009-12-15",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "2011-10-26",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 56.7,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 52.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 16.9,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "mass": [
+   {
+    "n": 247208.0,
+    "unit": "Q11570",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 13100.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 1005.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 972.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": "2019-07-01"
+   }
+  ],
+  "label": "Boeing 787 Dreamliner",
+  "desc": "wide-body twin-engine jet airliner"
+ },
+ "Q58487052": {
+  "qid": "Q58487052",
+  "title": "Embraer Legacy 450/500 and Praetor 500/600",
+  "manufacturer": [
+   {
+    "id": "Q105557",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q155",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q1062135",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056995",
+    "label": ""
+   },
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "label": "Embraer Praetor",
+  "desc": "family of mid-size and super mid-size business jets"
+ },
+ "Q6475": {
+  "qid": "Q6475",
+  "title": "Airbus A320 family",
+  "manufacturer": [
+   {
+    "id": "Q67",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q842262",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q9325",
+    "label": ""
+   },
+   {
+    "id": "Q185339",
+    "label": ""
+   },
+   {
+    "id": "Q1139541",
+    "label": ""
+   },
+   {
+    "id": "Q974899",
+    "label": ""
+   },
+   {
+    "id": "Q646741",
+    "label": ""
+   },
+   {
+    "id": "Q156776",
+    "label": ""
+   },
+   {
+    "id": "Q32396",
+    "label": ""
+   },
+   {
+    "id": "Q8766",
+    "label": ""
+   },
+   {
+    "id": "Q649178",
+    "label": ""
+   },
+   {
+    "id": "Q859510",
+    "label": ""
+   },
+   {
+    "id": "Q699945",
+    "label": ""
+   },
+   {
+    "id": "Q187854",
+    "label": ""
+   },
+   {
+    "id": "Q204296",
+    "label": ""
+   },
+   {
+    "id": "Q1190598",
+    "label": ""
+   },
+   {
+    "id": "Q645084",
+    "label": ""
+   },
+   {
+    "id": "Q69906",
+    "label": ""
+   },
+   {
+    "id": "Q188920",
+    "label": ""
+   },
+   {
+    "id": "Q291796",
+    "label": ""
+   },
+   {
+    "id": "Q1115295",
+    "label": ""
+   },
+   {
+    "id": "Q581161",
+    "label": ""
+   },
+   {
+    "id": "Q153571",
+    "label": ""
+   },
+   {
+    "id": "Q431757",
+    "label": ""
+   },
+   {
+    "id": "Q168836",
+    "label": ""
+   },
+   {
+    "id": "Q291090",
+    "label": ""
+   },
+   {
+    "id": "Q161086",
+    "label": ""
+   },
+   {
+    "id": "Q406643",
+    "label": ""
+   },
+   {
+    "id": "Q83716",
+    "label": ""
+   },
+   {
+    "id": "Q211165",
+    "label": ""
+   },
+   {
+    "id": "Q4548",
+    "label": ""
+   },
+   {
+    "id": "Q335147",
+    "label": ""
+   },
+   {
+    "id": "Q191551",
+    "label": ""
+   },
+   {
+    "id": "Q208232",
+    "label": ""
+   },
+   {
+    "id": "Q208033",
+    "label": ""
+   },
+   {
+    "id": "Q33232651",
+    "label": ""
+   },
+   {
+    "id": "Q174769",
+    "label": ""
+   },
+   {
+    "id": "Q2828184",
+    "label": ""
+   },
+   {
+    "id": "Q58707",
+    "label": ""
+   },
+   {
+    "id": "Q1057110",
+    "label": ""
+   },
+   {
+    "id": "Q155038",
+    "label": ""
+   },
+   {
+    "id": "Q781770",
+    "label": ""
+   },
+   {
+    "id": "Q22691812",
+    "label": ""
+   },
+   {
+    "id": "Q767627",
+    "label": ""
+   },
+   {
+    "id": "Q852650",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q940491",
+    "label": "",
+    "count": null
+   },
+   {
+    "id": "Q3574620",
+    "label": "",
+    "count": null
+   },
+   {
+    "id": "Q2599083",
+    "label": "",
+    "count": null
+   },
+   {
+    "id": "Q262330",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1987-02-22",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1988-03-01",
+    "prec": 10,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 33.84,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 44.51,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 31.45,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 37.57,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 34.1,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 12.56,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "Q1784324",
+    "when": ""
+   },
+   {
+    "n": 11.76,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "Q3278675",
+    "when": ""
+   },
+   {
+    "n": 11.76,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "Q3317803",
+    "when": ""
+   },
+   {
+    "n": 11.76,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "Q18784360",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 12130.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 9693.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": "2020-12-31"
+   }
+  ],
+  "label": "Airbus A320 family",
+  "desc": "1987 jet airliner family by Airbus including the A318, A319, A320, A321 and ACJ series"
+ },
+ "Q6478": {
+  "qid": "Q6478",
+  "title": "Airbus A330",
+  "manufacturer": [
+   {
+    "id": "Q67",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q142",
+    "label": ""
+   },
+   {
+    "id": "Q183",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q18683432",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q51747",
+    "label": ""
+   },
+   {
+    "id": "Q32141",
+    "label": ""
+   },
+   {
+    "id": "Q83716",
+    "label": ""
+   },
+   {
+    "id": "Q83535",
+    "label": ""
+   },
+   {
+    "id": "Q20857830",
+    "label": ""
+   },
+   {
+    "id": "Q187854",
+    "label": ""
+   },
+   {
+    "id": "Q185339",
+    "label": ""
+   },
+   {
+    "id": "Q852650",
+    "label": ""
+   },
+   {
+    "id": "Q407869",
+    "label": ""
+   },
+   {
+    "id": "Q406764",
+    "label": ""
+   },
+   {
+    "id": "Q727074",
+    "label": ""
+   },
+   {
+    "id": "Q332980",
+    "label": ""
+   },
+   {
+    "id": "Q108251249",
+    "label": ""
+   },
+   {
+    "id": "Q387901",
+    "label": ""
+   },
+   {
+    "id": "Q9325",
+    "label": ""
+   },
+   {
+    "id": "Q212304",
+    "label": ""
+   },
+   {
+    "id": "Q291090",
+    "label": ""
+   },
+   {
+    "id": "Q406632",
+    "label": ""
+   },
+   {
+    "id": "Q58707",
+    "label": ""
+   },
+   {
+    "id": "Q407556",
+    "label": ""
+   },
+   {
+    "id": "Q188920",
+    "label": ""
+   },
+   {
+    "id": "Q32396",
+    "label": ""
+   },
+   {
+    "id": "Q4548",
+    "label": ""
+   },
+   {
+    "id": "Q208033",
+    "label": ""
+   },
+   {
+    "id": "Q201821",
+    "label": ""
+   },
+   {
+    "id": "Q407783",
+    "label": ""
+   },
+   {
+    "id": "Q213147",
+    "label": ""
+   },
+   {
+    "id": "Q642610",
+    "label": ""
+   },
+   {
+    "id": "Q1035195",
+    "label": ""
+   },
+   {
+    "id": "Q131005",
+    "label": ""
+   },
+   {
+    "id": "Q460373",
+    "label": ""
+   },
+   {
+    "id": "Q291796",
+    "label": ""
+   },
+   {
+    "id": "Q406992",
+    "label": ""
+   },
+   {
+    "id": "Q32491",
+    "label": ""
+   },
+   {
+    "id": "Q308911",
+    "label": ""
+   },
+   {
+    "id": "Q1783588",
+    "label": ""
+   },
+   {
+    "id": "Q32245",
+    "label": ""
+   },
+   {
+    "id": "Q187972",
+    "label": ""
+   },
+   {
+    "id": "Q4697690",
+    "label": ""
+   },
+   {
+    "id": "Q541179",
+    "label": ""
+   },
+   {
+    "id": "Q153571",
+    "label": ""
+   },
+   {
+    "id": "Q407624",
+    "label": ""
+   },
+   {
+    "id": "Q407292",
+    "label": ""
+   },
+   {
+    "id": "Q408408",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q128862",
+    "label": "",
+    "count": "2"
+   },
+   {
+    "id": "Q1501579",
+    "label": "",
+    "count": "2"
+   },
+   {
+    "id": "Q9070485",
+    "label": "",
+    "count": "2"
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1992-11-02",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1994-01-17",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 63.67,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 58.82,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 60.3,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 16.79,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 13450000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 12527.30466,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 1378.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": "2017-11-30"
+   }
+  ],
+  "label": "Airbus A330",
+  "desc": "1992 twinjet airliner family by Airbus"
+ },
+ "Q6484": {
+  "qid": "Q6484",
+  "title": "Airbus A350",
+  "manufacturer": [
+   {
+    "id": "Q67",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q142",
+    "label": ""
+   },
+   {
+    "id": "Q183",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q18683432",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q291796",
+    "label": ""
+   },
+   {
+    "id": "Q201821",
+    "label": ""
+   },
+   {
+    "id": "Q211165",
+    "label": ""
+   },
+   {
+    "id": "Q174386",
+    "label": ""
+   },
+   {
+    "id": "Q846910",
+    "label": ""
+   },
+   {
+    "id": "Q8766",
+    "label": ""
+   },
+   {
+    "id": "Q292428",
+    "label": ""
+   },
+   {
+    "id": "Q690789",
+    "label": ""
+   },
+   {
+    "id": "Q188710",
+    "label": ""
+   },
+   {
+    "id": "Q23979091",
+    "label": ""
+   },
+   {
+    "id": "Q32141",
+    "label": ""
+   },
+   {
+    "id": "Q187972",
+    "label": ""
+   },
+   {
+    "id": "Q188920",
+    "label": ""
+   },
+   {
+    "id": "Q308952",
+    "label": ""
+   },
+   {
+    "id": "Q208033",
+    "label": ""
+   },
+   {
+    "id": "Q32245",
+    "label": ""
+   },
+   {
+    "id": "Q291944",
+    "label": ""
+   },
+   {
+    "id": "Q407556",
+    "label": ""
+   },
+   {
+    "id": "Q406992",
+    "label": ""
+   },
+   {
+    "id": "Q245233",
+    "label": ""
+   },
+   {
+    "id": "Q1035195",
+    "label": ""
+   },
+   {
+    "id": "Q51747",
+    "label": ""
+   },
+   {
+    "id": "Q51756",
+    "label": ""
+   },
+   {
+    "id": "Q291090",
+    "label": ""
+   },
+   {
+    "id": "Q9325",
+    "label": ""
+   },
+   {
+    "id": "Q15407859",
+    "label": ""
+   },
+   {
+    "id": "Q213140",
+    "label": ""
+   },
+   {
+    "id": "Q213147",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q9312113",
+    "label": "",
+    "count": null
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "2013-06-14",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "2015-01-15",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 64.75,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 295.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": "2019-07-31"
+   }
+  ],
+  "label": "Airbus A350",
+  "desc": "2013-present family of long-range, wide-body jet airliners"
+ },
+ "Q6505": {
+  "qid": "Q6505",
+  "title": "Concorde",
+  "manufacturer": [
+   {
+    "id": "Q918733",
+    "label": ""
+   },
+   {
+    "id": "Q2311",
+    "label": ""
+   },
+   {
+    "id": "Q1428793",
+    "label": ""
+   },
+   {
+    "id": "Q655224",
+    "label": ""
+   },
+   {
+    "id": "Q739416",
+    "label": ""
+   },
+   {
+    "id": "Q650639",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q170007",
+    "label": ""
+   },
+   {
+    "id": "Q18379889",
+    "label": ""
+   },
+   {
+    "id": "Q83762511",
+    "label": ""
+   },
+   {
+    "id": "Q1239346",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056995",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q8766",
+    "label": ""
+   },
+   {
+    "id": "Q131005",
+    "label": ""
+   }
+  ],
+  "engine": [
+   {
+    "id": "Q288955",
+    "label": "",
+    "count": "4"
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1969-03-02",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1976-01-21",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_retirement": [
+   {
+    "v": "2003-11-26",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 61.66,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 25.56,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 12.2,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "mass": [
+   {
+    "n": 185065.0,
+    "unit": "Q11570",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "Q938476",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "range": [
+   {
+    "n": 6580000.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 18288.036,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 18300.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 20.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "Q207977",
+    "when": ""
+   },
+   {
+    "n": 14.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "Q7247850",
+    "when": ""
+   }
+  ],
+  "label": "Concorde",
+  "desc": "British-French supersonic airliner (1969–2003)"
+ },
+ "Q660944": {
+  "qid": "Q660944",
+  "title": "Boeing-Stearman Model 75",
+  "manufacturer": [
+   {
+    "id": "Q1671891",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q70181377",
+    "label": ""
+   },
+   {
+    "id": "Q18552419",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1934-11-26",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1936-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 7.56,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 9.8,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 2.95,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 9783.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Boeing-Stearman Model 75",
+  "desc": "training aircraft family by Stearman, a subsidiary of Boeing"
+ },
+ "Q685211": {
+  "qid": "Q685211",
+  "title": "Pilatus PC-12",
+  "manufacturer": [
+   {
+    "id": "Q613254",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q39",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q15126142",
+    "label": ""
+   },
+   {
+    "id": "Q2125613",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056995",
+    "label": ""
+   },
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1991-05-31",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1994-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 9200.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Pilatus PC-12",
+  "desc": "executive and utility transport aircraft"
+ },
+ "Q814003": {
+  "qid": "Q814003",
+  "title": "Beechcraft Twin Bonanza",
+  "manufacturer": [
+   {
+    "id": "Q634227",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q67487859",
+    "label": ""
+   },
+   {
+    "id": "Q104708087",
+    "label": ""
+   },
+   {
+    "id": "Q18552353",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1949-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1951-01-01",
+    "prec": 9,
+    "rank": "NormalRank"
+   }
+  ],
+  "produced": [
+   {
+    "n": 975.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Beechcraft Twin Bonanza",
+  "desc": "1949 executive aircraft family"
+ },
+ "Q8245816": {
+  "qid": "Q8245816",
+  "title": "Bell UH-1N Twin Huey",
+  "manufacturer": [
+   {
+    "id": "Q815723",
+    "label": ""
+   }
+  ],
+  "country": [
+   {
+    "id": "Q30",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q154106",
+    "label": ""
+   },
+   {
+    "id": "Q698242",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056995",
+    "label": ""
+   },
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1969-04-01",
+    "prec": 10,
+    "rank": "NormalRank"
+   }
+  ],
+  "label": "Bell UH-1N Iroquois",
+  "desc": "utility transport helicopter"
+ },
+ "Q829092": {
+  "qid": "Q829092",
+  "title": "Boeing KC-135 Stratotanker",
+  "manufacturer": [
+   {
+    "id": "Q66",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q3261888",
+    "label": ""
+   },
+   {
+    "id": "Q605336",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q43",
+    "label": ""
+   },
+   {
+    "id": "Q11223",
+    "label": ""
+   },
+   {
+    "id": "Q142",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1956-08-31",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1957-06-01",
+    "prec": 10,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 41.5,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   },
+   {
+    "n": 41.53,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 39.88,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "height": [
+   {
+    "n": 12.7,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "ceiling": [
+   {
+    "n": 15240.0,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 803.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Boeing KC-135 Stratotanker",
+  "desc": "tanker aircraft family by Boeing"
+ },
+ "Q861792": {
+  "qid": "Q861792",
+  "title": "Gulfstream IV",
+  "manufacturer": [
+   {
+    "id": "Q1554299",
+    "label": ""
+   }
+  ],
+  "subclass": [
+   {
+    "id": "Q1062135",
+    "label": ""
+   }
+  ],
+  "instance": [
+   {
+    "id": "Q15056993",
+    "label": ""
+   }
+  ],
+  "operator": [
+   {
+    "id": "Q262",
+    "label": ""
+   },
+   {
+    "id": "Q113525",
+    "label": ""
+   },
+   {
+    "id": "Q923346",
+    "label": ""
+   },
+   {
+    "id": "Q963",
+    "label": ""
+   }
+  ],
+  "first_flight": [
+   {
+    "v": "1985-09-19",
+    "prec": 11,
+    "rank": "NormalRank"
+   }
+  ],
+  "service_entry": [
+   {
+    "v": "1987-04-01",
+    "prec": 10,
+    "rank": "NormalRank"
+   }
+  ],
+  "length": [
+   {
+    "n": 26.92,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "wingspan": [
+   {
+    "n": 23.72,
+    "unit": "Q11573",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "produced": [
+   {
+    "n": 535.0,
+    "unit": "",
+    "rank": "NormalRank",
+    "of": "",
+    "crit": "",
+    "part": "",
+    "when": ""
+   }
+  ],
+  "label": "Gulfstream IV",
+  "desc": "executive aircraft family by Gulfstream Aerospace"
+ }
+}
