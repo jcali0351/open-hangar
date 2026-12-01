@@ -298,4 +298,101 @@
       sel.value = st.cc; load(st.cc);
     }).catch(function () { count.textContent = "The airports directory didn’t load. Please refresh the page."; });
   })();
+
+  // ---------------------------------------------------------------- 6. the World Aircraft Catalogue (.oh-world)
+  // Every aircraft model and family in Wikidata (world/aircraft.json in the template, built by tools/wd_world_aircraft.py
+  // and tools/world_photos.py): search, filters, cards with the Commons picture and its credit, a detail panel.
+  (function () {
+    var box = document.querySelector(".oh-world"); if (!box) return;
+    var sj = Array.prototype.slice.call(document.scripts).filter(function (s) { return /site\.js(\?|$)/.test(s.src); })[0];
+    var SRC = (sj ? sj.src.replace(/site\.js(\?.*)?$/, "") : "") + "world/aircraft.json";
+    var THUMB = "https://upload.wikimedia.org/wikipedia/commons/thumb/";
+    var q0 = new URLSearchParams(location.search);
+    var st = { q: q0.get("q") || "", r: q0.get("role") || "", c: q0.get("country") || "", dec: q0.get("decade") || "", pic: q0.get("photo") === "1", sort: q0.get("sort") || "known" };
+    var D = [], shown = 48;
+    box.innerHTML = '<p class="oh-w-count" aria-live="polite">Loading the world’s aircraft…</p>' +
+      '<div class="oh-w-bar"><label class="oh-w-q"><span>Search</span><input type="search" placeholder="Name, maker or ICAO code (B738, Spitfire, Antonov)" autocomplete="off"></label>' +
+      '<label><span>Role</span><select class="oh-w-r"><option value="">All roles</option></select></label>' +
+      '<label><span>Country</span><select class="oh-w-c"><option value="">All countries</option></select></label>' +
+      '<label><span>Decade</span><select class="oh-w-dec"><option value="">Any decade</option></select></label>' +
+      '<label><span>Sort</span><select class="oh-w-sort"><option value="known">Best known first</option><option value="az">A to Z</option><option value="old">Oldest first</option><option value="new">Newest first</option><option value="built">Most built</option></select></label>' +
+      '<label class="oh-w-pic"><input type="checkbox"> With a photo</label></div>' +
+      '<div class="oh-w-grid"></div><p class="oh-w-more-wrap"><button type="button" class="btn oh-w-more">Show more</button></p>' +
+      '<dialog class="oh-w-dlg" aria-label="Aircraft details"><button type="button" class="oh-w-x" aria-label="Close">×</button><div class="oh-w-body"></div></dialog>';
+    var $ = function (s) { return box.querySelector(s); };
+    var inp = $(".oh-w-q input"), selR = $(".oh-w-r"), selC = $(".oh-w-c"), selD = $(".oh-w-dec"), selS = $(".oh-w-sort"), chk = $(".oh-w-pic input");
+    var grid = $(".oh-w-grid"), count = $(".oh-w-count"), more = $(".oh-w-more"), dlg = $(".oh-w-dlg"), body = $(".oh-w-body");
+    inp.value = st.q; chk.checked = st.pic;
+    function keep() {
+      var p = new URLSearchParams();
+      if (st.q) p.set("q", st.q); if (st.r) p.set("role", st.r); if (st.c) p.set("country", st.c); if (st.dec) p.set("decade", st.dec);
+      if (st.pic) p.set("photo", "1"); if (st.sort !== "known") p.set("sort", st.sort);
+      history.replaceState(null, "", location.pathname + (p.toString() ? "?" + p : ""));
+    }
+    function n(x) { return Number(x).toLocaleString("en-US"); }
+    function file(a) { return "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(a.i.replace(/ /g, "_")); }
+    function card(a, k) {
+      return '<button type="button" class="oh-w-card" data-k="' + k + '">' +
+        (a.t ? '<img src="' + THUMB + esc(a.t) + '" alt="" loading="lazy" decoding="async" width="500" height="333">' : '<span class="oh-w-nopic" aria-hidden="true">✈</span>') +
+        '<span class="oh-w-txt"><b>' + esc(a.n) + "</b><small>" + esc([a.m ? a.m[0] : "", a.y || ""].filter(Boolean).join(" · ")) + "</small>" +
+        '<em>' + esc(a.r === "Other" ? "Aircraft" : a.r) + (a.c ? " · " + esc(a.c[0]) : "") + "</em></span></button>";
+    }
+    var hits = [];
+    function draw(reset) {
+      if (reset) shown = 48;
+      var words = st.q.toLowerCase().split(/\s+/).filter(Boolean);
+      hits = D.filter(function (a) {
+        if (st.r && a.r !== st.r) return false;
+        if (st.c && !(a.c && a.c.indexOf(st.c) >= 0)) return false;
+        if (st.dec && !(a.y && String(Math.floor(a.y / 10) * 10) === st.dec)) return false;
+        if (st.pic && !a.t) return false;
+        if (!words.length) return true;
+        var hay = a._h || (a._h = (a.n + " " + (a.w || "") + " " + (a.m || []).join(" ") + " " + (a.icao || "") + " " + a.d).toLowerCase());
+        return words.every(function (w) { return hay.indexOf(w) >= 0; });
+      });
+      var by = { az: function (a, b) { return a.n.localeCompare(b.n); }, old: function (a, b) { return (a.y || 9999) - (b.y || 9999); },
+        "new": function (a, b) { return (b.y || 0) - (a.y || 0); }, built: function (a, b) { return (b.b || 0) - (a.b || 0); } }[st.sort];
+      if (by) hits = hits.slice().sort(by);
+      count.textContent = n(hits.length) + (hits.length === 1 ? " aircraft type" : " aircraft types") + (hits.length < D.length ? " of " + n(D.length) : " from every country and era") + ".";
+      grid.innerHTML = hits.slice(0, shown).map(function (a) { return card(a, D.indexOf(a)); }).join("") || '<p class="oh-w-none">Nothing matches. Try fewer words or another filter.</p>';
+      more.parentNode.hidden = hits.length <= shown;
+    }
+    function row(k, v) { return v ? "<div><dt>" + k + "</dt><dd>" + v + "</dd></div>" : ""; }
+    function open(a) {
+      var links = [];
+      if (a.p) links.push('<a class="btn" href="' + esc(link("aircraft-" + a.p)) + '">Full spec sheet and photos</a>');
+      if (a.w) links.push('<a href="https://en.wikipedia.org/wiki/' + encodeURIComponent(a.w.replace(/ /g, "_")) + '" target="_blank" rel="noopener">Wikipedia</a>');
+      links.push('<a href="https://www.wikidata.org/wiki/' + a.q + '" target="_blank" rel="noopener">Wikidata ' + a.q + "</a>");
+      body.innerHTML = (a.t ? '<figure><img src="' + THUMB + esc(a.t.replace(/\/500px-/, "/960px-")) + '" alt="' + esc(a.n) + '" onerror="this.onerror=null;this.src=\'' + THUMB + esc(a.t) + '\'">' +
+          '<figcaption>Photo: <a href="' + file(a) + '" target="_blank" rel="noopener">' + esc(a.a || "Wikimedia Commons") + "</a>" + (a.l ? ", " + esc(a.l) : "") + ", via Wikimedia Commons</figcaption></figure>" : "") +
+        "<h2>" + esc(a.n) + "</h2>" + (a.d ? '<p class="oh-w-desc">' + esc(a.d.charAt(0).toUpperCase() + a.d.slice(1)) + "</p>" : "") +
+        "<dl>" + row("Role", esc(a.r === "Other" ? "" : a.r)) + row("Maker", esc((a.m || []).join(", "))) + row("Country", esc((a.c || []).join(", "))) +
+        row("First flight or introduced", a.y || "") + row("Number built", a.b ? n(a.b) : "") + row("ICAO type designator", esc(a.icao || "")) + "</dl>" +
+        '<p class="oh-w-links">' + links.join(" ") + "</p><p class=\"oh-w-src\"><small>Facts from Wikidata (CC0). Not every type has every value; a blank means no source gives it yet.</small></p>";
+      if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+    }
+    grid.addEventListener("click", function (e) { var b = e.target.closest(".oh-w-card"); if (b) open(D[+b.getAttribute("data-k")]); });
+    $(".oh-w-x").addEventListener("click", function () { dlg.close(); });
+    dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+    var t = null;
+    inp.addEventListener("input", function () { clearTimeout(t); t = setTimeout(function () { st.q = inp.value.trim(); keep(); draw(true); }, 220); });
+    [[selR, "r"], [selC, "c"], [selD, "dec"], [selS, "sort"]].forEach(function (p) { p[0].addEventListener("change", function () { st[p[1]] = p[0].value; keep(); draw(true); }); });
+    chk.addEventListener("change", function () { st.pic = chk.checked; keep(); draw(true); });
+    more.addEventListener("click", function () { shown += 48; draw(false); });
+    fetch(SRC).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
+      D = d;
+      var tally = function (f) { var m = {}; D.forEach(function (a) { [].concat(f(a) || []).forEach(function (v) { m[v] = (m[v] || 0) + 1; }); }); return m; };
+      var opts = function (sel, m, sortFn, cur) {
+        sel.innerHTML += Object.keys(m).sort(sortFn || function (a, b) { return a.localeCompare(b); }).map(function (v) { return '<option value="' + esc(v) + '">' + esc(v === "Other" ? "Other aircraft" : v) + " (" + n(m[v]) + ")</option>"; }).join("");
+        sel.value = cur;
+      };
+      opts(selR, tally(function (a) { return a.r; }), null, st.r);
+      var cm = tally(function (a) { return a.c; }); Object.keys(cm).forEach(function (k) { if (cm[k] < 3) delete cm[k]; });
+      opts(selC, cm, null, st.c);
+      opts(selD, tally(function (a) { return a.y ? String(Math.floor(a.y / 10) * 10) : null; }), function (a, b) { return a - b; }, st.dec);
+      selD.querySelectorAll("option").forEach(function (o) { if (o.value) o.textContent = o.textContent.replace(/^(\d+)/, "$1s"); });
+      selS.value = st.sort;
+      draw(true);
+    }).catch(function () { count.textContent = "The catalogue didn’t load. Please refresh the page."; });
+  })();
 })();
