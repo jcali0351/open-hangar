@@ -306,7 +306,7 @@
     var box = document.querySelector(".oh-world"); if (!box) return;
     var sj = Array.prototype.slice.call(document.scripts).filter(function (s) { return /site\.js(\?|$)/.test(s.src); })[0];
     var SRC = (sj ? sj.src.replace(/site\.js(\?.*)?$/, "") : "") + "world/aircraft.json";
-    var THUMB = "https://upload.wikimedia.org/wikipedia/commons/thumb/";
+    var THUMB = "https://upload.wikimedia.org/wikipedia/commons/";
     var q0 = new URLSearchParams(location.search);
     var st = { q: q0.get("q") || "", r: q0.get("role") || "", c: q0.get("country") || "", dec: q0.get("decade") || "", pic: q0.get("photo") === "1", sort: q0.get("sort") || "known" };
     var D = [], shown = 48;

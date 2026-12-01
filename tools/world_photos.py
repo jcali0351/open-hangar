@@ -1,10 +1,10 @@
 """Credits for the World Aircraft Catalogue's pictures, read from Wikimedia Commons: each P18 file's author and licence
 and a 500 px thumbnail address. Files whose licence isn't free (never on Commons, but checked) or that can't be read
-lose their picture. Updates data/world/aircraft.json in place: "t" (thumbnail path after .../commons/thumb/), "a"
+lose their picture. Updates data/world/aircraft.json in place: "t" (picture path after .../wikipedia/commons/: a 500 px thumb/..., or the file itself when it is smaller), "a"
 (author), "l" (licence).   python tools/world_photos.py"""
 import html, json, re, time, urllib.parse, urllib.request
 UA = {"User-Agent": "OpenHangarBuilder/1.0 (public non-commercial aircraft gallery; https://github.com/jcali0351/open-hangar)"}
-FREE = re.compile(r"^(cc0|cc[- ]?zero|public domain|pd\b|pd-|cc by(-sa)?( \d\.\d)?|attribution|copyrighted free use|no restrictions|gfdl|fal|free art)", re.I)
+FREE = re.compile(r"^(cc0|cc[- ]?zero|public domain|pd\b|pd-|cc by(-sa)?( \d\.\d)?|attribution|copyrighted free use|no restrictions|gfdl|fal|free art|ogl|kogl|pdm|gpl)", re.I)
 NOT_FREE = re.compile(r"\b(nc|nd)\b|non-?commercial|no ?deriv|fair use", re.I)
 PRE = "https://upload.wikimedia.org/wikipedia/commons/thumb/"
 
@@ -28,14 +28,14 @@ for n in range(0, len(need), 50):
         if p.get("missing") or not p.get("imageinfo"): continue
         ii = p["imageinfo"][0]; m = ii.get("extmetadata", {})
         name = back.get(p["title"], p["title"])[5:]
-        meta[name] = {"t": re.sub(r"^https://(thumb|upload)\.wikimedia\.org/wikipedia/commons/thumb/", "", (ii.get("thumburl") or "").split("?")[0]), "a": clean(m.get("Artist", {}).get("value"))[:80], "l": clean(m.get("LicenseShortName", {}).get("value"))[:40]}
+        meta[name] = {"t": re.sub(r"^https://(thumb|upload)\.wikimedia\.org/wikipedia/commons/", "", (ii.get("thumburl") or "").split("?")[0]), "a": clean(m.get("Artist", {}).get("value"))[:80], "l": clean(m.get("LicenseShortName", {}).get("value"))[:40]}
     if n % 1000 == 0: print(n, "/", len(need), flush=True)
     time.sleep(0.6)
 kept = dropped = 0
 for r in D:
     if not r.get("i") or r.get("t"): continue
     m = meta.get(r["i"]) or meta.get(r["i"].replace("_", " "))
-    if m and m["t"].startswith(("0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "a", "b", "c", "d", "e", "f")) and FREE.search(m["l"]) and not NOT_FREE.search(m["l"]):
+    if m and re.match(r"(thumb/)?[0-9a-f]/[0-9a-f]{2}/", m["t"]) and FREE.search(m["l"]) and not NOT_FREE.search(m["l"]):
         r.update(m); kept += 1
     else:
         r.pop("i"); dropped += 1
