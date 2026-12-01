@@ -33,3 +33,14 @@ Then, in a browser tab signed in to the CMS:
 ## Licenses
 
 Database: Open Database License 1.0. Original text: CC BY 4.0. Photographs: the license stated on each file.
+
+## Logo
+
+The header logo is light gray (#C9CED6) and white on a dark header (#1E2430). Files are in `img/brand/`.
+To set it on the live CMS site, in a browser tab signed in to the CMS:
+
+    window.OHL = { raw: "https://raw.githubusercontent.com/jcali0351/open-hangar/<commit>/", deploy: true };
+    eval(await (await fetch(OHL.raw + "tools/cms_logo.js")).text());
+
+Omit `deploy: true` to write the CMS without publishing. The full builder (`tools/cms-build.js`) is generated
+from `tools/cms_site.py`; regenerate it before a full rebuild so it keeps the gray logo.

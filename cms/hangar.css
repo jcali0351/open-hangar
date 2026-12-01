@@ -3,7 +3,7 @@
    Aluminum, sky, chart cream and insignia navy: a well-lit hangar and a clearly printed type plate. Photographs lead;
    every section starts at the logo's left edge. Tokens: navy #1E3A5F, hangar black #1B1D1F, sky #5B8DB8,
    aluminum #8A9096, wing gold #C4A35A, chart cream #F3EEE4, paper #F7F5F1. */
-:root { --oh-navy: #1E3A5F; --oh-ink: #1B1D1F; --oh-sky: #5B8DB8; --oh-al: #8A9096; --oh-gold: #C4A35A; --oh-cream: #F3EEE4; --oh-paper: #F7F5F1;
+:root { --oh-navy: #1E3A5F; --oh-header: #1E2430; --oh-ink: #1B1D1F; --oh-sky: #5B8DB8; --oh-al: #8A9096; --oh-gold: #C4A35A; --oh-cream: #F3EEE4; --oh-paper: #F7F5F1;
   --oh-green: #2F6F57; --oh-orange: #C45C26; --oh-line: #DED8CC; }
 body { background: var(--oh-paper); }
 a { color: #2C5E8C; }
@@ -19,8 +19,8 @@ body .tw-flight-map .fm-intro { padding: 0; }
 body .tw-flight-map .fm-intro > * { max-width: 780px; }
 body .tw-flight-map .fm-full { --fm-h: calc(100vh - 150px); }
 
-/* header: insignia navy, white logo, quiet menu with a gold underline */
-body .style-bold .top, body .top.tc-header { background: var(--oh-navy); border-bottom: 0; box-shadow: 0 1px 0 rgba(255,255,255,.06), 0 6px 18px -12px rgba(0,0,0,.5); }
+/* header: dark slate #1E2430 (logo is light gray #C9CED6 and white; disappears on a white header) */
+body .style-bold .top, body .top.tc-header { background: var(--oh-header); border-bottom: 0; box-shadow: 0 1px 0 rgba(255,255,255,.06), 0 6px 18px -12px rgba(0,0,0,.5); }
 .top .brand img { height: 40px; width: auto; display: block; }
 .top-in { min-height: 72px; }
 .menu a { color: #E8EDF2; font-weight: 600; letter-spacing: .02em; padding: 26px 11px; border-bottom: 3px solid transparent; font-size: .93rem; }
@@ -32,7 +32,7 @@ body .top .menu a.tc-cta::before, body .top .menu a.btn::before { content: ""; w
 body .top .menu a.tc-cta:hover, body .top .menu a.btn:hover { background: #D6B76B; border-bottom: 0; }
 @media (max-width: 1100px) {
   .menu-btn { display: block; color: #fff; border-color: rgba(255,255,255,.5); }
-  .menu { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 20px 18px; background: var(--oh-navy) !important;
+  .menu { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 20px 18px; background: var(--oh-header) !important;
     box-shadow: 0 18px 30px -18px rgba(0,0,0,.6); }
   .menu.open, .menu-btn[aria-expanded="true"] + .menu { display: flex; }
   .menu a { padding: 13px 4px; border-bottom: 1px solid rgba(255,255,255,.1); }
