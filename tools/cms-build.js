@@ -41,8 +41,8 @@
   say("template ready");
 
   // 2. the site
-  let sid = O.siteId;
-  if (!sid) {
+  let sid = O.siteId, created = false;
+  if (!sid) { created = true;
     const r = await api("POST", "/api/sites", { name: "The UFO Archive", template: TPL, subdomain: "ufo", description: "UFO sightings, investigations and explanations, from the sources." });
     sid = r.site.id; say("created site " + sid);
   }
@@ -86,6 +86,7 @@
   const media = {};
   for (const m of ((await api("GET", "/api/sites/" + sid + "/media")).items || [])) if (m.title) media[m.title] = m.id;
   for (const slug of Object.keys(TYPES)) {
+    if (O.pagesOnly) break;
     const list = await (await raw("data/cms/" + slug + ".json")).json();
     const up = list.filter((e) => e.photo && !media[e.photo.title]);
     await pool(up, 3, async (e) => {
@@ -111,7 +112,8 @@
   // 4. pages (a page someone already edited in the CMS keeps its text unless refresh is set)
   const P = {};
   (await (await fetch("/sites/" + sid + "/pages", { cache: "no-store" })).text()).replace(/data-id="(\d+)"[\s\S]*?<small>\/([a-z0-9-]*?)(?:\.html)? ·/g, (_, id, s) => { P[s || "index"] = +id; return ""; });
-  const fresh = new Set(Object.keys(P).length <= 3 ? Object.keys(P) : []);
+  // a site created in this run (or named in O.starter) still has the template's starter pages: those are rewritten
+  const fresh = new Set(created || O.starter ? Object.keys(P) : []);
   const order = [];
   async function page(slug, title, blocks, opts) {
     let id = P[slug], isNew = !id;
