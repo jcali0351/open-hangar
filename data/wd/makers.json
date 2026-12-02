@@ -1,124 +1,22 @@
 {
- "Q155896": {
-  "qid": "Q155896",
-  "label": "Fokker",
-  "desc": "1912-1996 Dutch aircraft manufacturer",
-  "country": [
-   "Netherlands"
-  ],
-  "inception": [
-   "1912-02-22"
-  ],
-  "dissolved": [
-   "1996-03-15"
-  ],
-  "hq": [
-   "Berlin",
-   "Amsterdam"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Fokker"
- },
- "Q161168": {
-  "qid": "Q161168",
-  "label": "Junkers",
-  "desc": "1895-1969 series of aerospace and engineering companies",
-  "country": [
-   "German Reich"
-  ],
-  "inception": [
-   "1895-01-01"
-  ],
-  "dissolved": [
-   "1969-01-01"
-  ],
-  "hq": [
-   "Dessau"
-  ],
-  "website": [
-   "https://www.junkers.de/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Junkers"
- },
- "Q165765": {
-  "qid": "Q165765",
-  "label": "Dornier",
-  "desc": "German aircraft manufacturer (1922-2002)",
+ "Q185996": {
+  "qid": "Q185996",
+  "label": "Schempp-Hirth",
+  "desc": "aircraft manufacturer in Germany",
   "country": [
    "Germany"
   ],
   "inception": [
-   "1922-01-01"
-  ],
-  "dissolved": [
-   "2002-01-01"
-  ],
-  "hq": [
-   "Friedrichshafen",
-   "Lindau"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Dornier_Flugzeugwerke"
- },
- "Q165994": {
-  "qid": "Q165994",
-  "label": "Focke-Wulf",
-  "desc": "1923-1964 aircraft manufacturer in Germany",
-  "country": [
-   "Germany"
-  ],
-  "inception": [
-   "1923-10-24"
-  ],
-  "dissolved": [
-   "1964-01-01"
-  ],
-  "hq": [
-   "Bremen"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Focke-Wulf"
- },
- "Q176035": {
-  "qid": "Q176035",
-  "label": "Breguet Aviation",
-  "desc": "defunct aerospace manufacturer",
-  "country": [
-   "France"
-  ],
-  "inception": [
-   "1911-01-01"
-  ],
-  "dissolved": [
-   "1971-01-01"
-  ],
-  "hq": [
-   "Paris",
-   "France"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Breguet_Aviation"
- },
- "Q183275": {
-  "qid": "Q183275",
-  "label": "Mitsubishi",
-  "desc": "group of autonomous, Japanese multinational companies",
-  "country": [
-   "Japan"
-  ],
-  "inception": [
-   "1870-01-01",
-   "1950-01-01"
+   "1935-01-01"
   ],
   "dissolved": [],
   "hq": [
-   "Tokyo"
+   "Kirchheim unter Teck"
   ],
   "website": [
-   "https://www.mitsubishi.com/en/",
-   "https://www.mitsubishi.com/ja/"
+   "http://www.schempp-hirth.com"
   ],
-  "article": "https://en.wikipedia.org/wiki/Mitsubishi"
+  "article": "https://en.wikipedia.org/wiki/Schempp-Hirth"
  },
  "Q188508": {
   "qid": "Q188508",
@@ -139,180 +37,448 @@
   ],
   "article": "https://en.wikipedia.org/wiki/Mikoyan"
  },
- "Q193007": {
-  "qid": "Q193007",
-  "label": "Sukhoi",
-  "desc": "aircraft manufacturer in Russia",
+ "Q726141": {
+  "qid": "Q726141",
+  "label": "Dux Factory",
+  "desc": "Aircraft plant in Moscow, also produced motorcycles, cars, airships",
   "country": [
    "Russia"
   ],
   "inception": [
-   "1939-01-01"
+   "1900-01-01"
   ],
   "dissolved": [],
   "hq": [
    "Moscow"
   ],
   "website": [
-   "http://www.sukhoi.org/"
+   "http://www.duks.su"
   ],
-  "article": "https://en.wikipedia.org/wiki/Sukhoi"
+  "article": "https://en.wikipedia.org/wiki/Dux_Factory"
  },
- "Q194009": {
-  "qid": "Q194009",
-  "label": "Tupolev",
-  "desc": "Russian aerospace and defence company",
+ "Q734775": {
+  "qid": "Q734775",
+  "label": "Smolensk Aviation Plant",
+  "desc": "aircraft manufacturer",
   "country": [
    "Russia"
   ],
   "inception": [
-   "1922-01-01"
+   "1926-01-01"
   ],
   "dissolved": [],
   "hq": [
-   "Russia",
-   "Moscow",
-   "Akademika Tupoleva Embankment"
+   "Smolensk"
   ],
   "website": [
-   "https://uacrussia.ru/ru/corporation/personnel-policy/auc-ao-tupolev/osnovnye-svedeniya/"
+   "http://www.smaz.ru/"
   ],
-  "article": "https://en.wikipedia.org/wiki/Tupolev"
+  "article": "https://en.wikipedia.org/wiki/Smolensk_Aviation_Plant"
  },
- "Q201815": {
-  "qid": "Q201815",
-  "label": "McDonnell Douglas",
-  "desc": "1967-1997 aerospace manufacturer and defense contractor",
+ "Q739416": {
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "desc": "defense, security and aerospace company",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1999-11-30"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Farnborough"
+  ],
+  "website": [
+   "https://www.baesystems.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/BAE_Systems"
+ },
+ "Q748148": {
+  "qid": "Q748148",
+  "label": "Kawasaki Heavy Industries",
+  "desc": "Japanese multinational manufacturing company",
+  "country": [
+   "Japan"
+  ],
+  "inception": [
+   "1878-01-01",
+   "1939-01-01",
+   "1969-01-01",
+   "2000-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Tokyo",
+   "Kobe",
+   "Kobe Crystal Tower"
+  ],
+  "website": [
+   "http://global.kawasaki.com/",
+   "https://www.khi.co.jp/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Kawasaki_Heavy_Industries"
+ },
+ "Q750141": {
+  "qid": "Q750141",
+  "label": "McDonnell Aircraft Corporation",
+  "desc": "aerospace manufacturer and defense contractor",
   "country": [
    "United States"
   ],
   "inception": [
-   "1967-01-01"
+   "1939-07-06"
   ],
   "dissolved": [
-   "1996-01-01"
+   "1967-01-01"
   ],
   "hq": [
    "St. Louis"
   ],
   "website": [],
-  "article": "https://en.wikipedia.org/wiki/McDonnell_Douglas"
+  "article": "https://en.wikipedia.org/wiki/McDonnell_Aircraft_Corporation"
  },
- "Q212268": {
-  "qid": "Q212268",
-  "label": "Antonov",
-  "desc": "Ukrainian aeroplane manufacturer",
-  "country": [
-   "Ukraine"
-  ],
-  "inception": [
-   "1930-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Kyiv"
-  ],
-  "website": [
-   "http://www.antonov.com/",
-   "https://www.antonov.com/en"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Antonov"
- },
- "Q219501": {
-  "qid": "Q219501",
-  "label": "Saab Group",
-  "desc": "Swedish aerospace and defense company",
-  "country": [
-   "Sweden"
-  ],
-  "inception": [
-   "1937-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Stockholm"
-  ],
-  "website": [
-   "https://www.saab.com/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Saab_AB"
- },
- "Q221419": {
-  "qid": "Q221419",
-  "label": "Ilyushin",
-  "desc": "aeroplane design bureau and manufacturer in Moscow, USSR and Russia",
-  "country": [
-   "Soviet Union"
-  ],
-  "inception": [
-   "1933-01-13"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Moscow"
-  ],
-  "website": [
-   "http://www.ilyushin.org"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Ilyushin"
- },
- "Q241828": {
-  "qid": "Q241828",
-  "label": "Kamov",
-  "desc": "helicopter manufacturer",
-  "country": [
-   "Russia"
-  ],
-  "inception": [
-   "1948-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Lyubertsy"
-  ],
-  "website": [
-   "https://www.rhc.aero/structure/nhc"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Kamov"
- },
- "Q249190": {
-  "qid": "Q249190",
-  "label": "Avro",
-  "desc": "former British aircraft manufacturer",
+ "Q750644": {
+  "qid": "Q750644",
+  "label": "Scottish Aviation",
+  "desc": "1935-1977 aircraft manufacturer and aviation services company in Prestwick, Scotland",
   "country": [
    "United Kingdom"
   ],
   "inception": [
-   "1910-01-01"
+   "1935-01-01"
+  ],
+  "dissolved": [
+   "1977-01-01"
+  ],
+  "hq": [
+   "Prestwick"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Scottish_Aviation"
+ },
+ "Q763052": {
+  "qid": "Q763052",
+  "label": "Vickers-Armstrongs",
+  "desc": "British former engineering company",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1927-01-01"
+  ],
+  "dissolved": [
+   "1977-01-01"
+  ],
+  "hq": [
+   "Millbank Tower"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Vickers-Armstrongs"
+ },
+ "Q764588": {
+  "qid": "Q764588",
+  "label": "Tachikawa",
+  "desc": "1924-1945 aircraft manufacturer in Japan",
+  "country": [
+   "Japan"
+  ],
+  "inception": [
+   "1924-01-01"
+  ],
+  "dissolved": [
+   "1945-01-01"
+  ],
+  "hq": [
+   "Tachikawa"
+  ],
+  "website": [
+   "http://www.tachihi.co.jp/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Tachikawa_Aircraft_Company"
+ },
+ "Q767808": {
+  "qid": "Q767808",
+  "label": "Aerostar",
+  "desc": "aircraft manufacturer in Romania",
+  "country": [
+   "Romania"
+  ],
+  "inception": [
+   "1953-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Bacău"
+  ],
+  "website": [
+   "http://www.aerostar.ro/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Aerostar_(Romanian_company)"
+ },
+ "Q773875": {
+  "qid": "Q773875",
+  "label": "Safran Aircraft Engines",
+  "desc": "aircraft and rocket engine manufacturer based in France",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1945-05-29"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Paris",
+   "Évry",
+   "Courcouronnes"
+  ],
+  "website": [
+   "https://www.safran-group.com/companies/safran-aircraft-engines",
+   "https://www.safran-group.com/fr/societes/safran-aircraft-engines"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Safran_Aircraft_Engines"
+ },
+ "Q776146": {
+  "qid": "Q776146",
+  "label": "Kawasaki Aerospace Systems Company",
+  "desc": "Japanese company division",
+  "country": [
+   "Japan"
+  ],
+  "inception": [
+   "1918-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Minato"
+  ],
+  "website": [
+   "http://www.khi.co.jp/aero/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Kawasaki_Aerospace_Systems_Company"
+ },
+ "Q780756": {
+  "qid": "Q780756",
+  "label": "Auster Aircraft Limited",
+  "desc": "1938-1961 aircraft manufacturer",
+  "country": [],
+  "inception": [
+   "1946-01-01"
+  ],
+  "dissolved": [
+   "1960-01-01"
+  ],
+  "hq": [
+   "Rearsby"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Auster_Aircraft"
+ },
+ "Q782912": {
+  "qid": "Q782912",
+  "label": "Aviakor",
+  "desc": "aviation plant located in Samara",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1941-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Samara"
+  ],
+  "website": [
+   "http://www.aviacor.ru"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Aviakor"
+ },
+ "Q783905": {
+  "qid": "Q783905",
+  "label": "Meridionali",
+  "desc": "1923-1955 aircraft manufacturer in Italy",
+  "country": [
+   "Italy"
+  ],
+  "inception": [
+   "1923-01-01"
+  ],
+  "dissolved": [
+   "1950-01-01"
+  ],
+  "hq": [
+   "Naples"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/IMAM"
+ },
+ "Q790802": {
+  "qid": "Q790802",
+  "label": "Aviat Aircraft Inc.",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "United States"
+  ],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Aviat"
+ },
+ "Q791481": {
+  "qid": "Q791481",
+  "label": "Avro Canada",
+  "desc": "Canadian aerospace company (1945–1962)",
+  "country": [
+   "Canada"
+  ],
+  "inception": [
+   "1945-01-01"
+  ],
+  "dissolved": [
+   "1962-01-01"
+  ],
+  "hq": [
+   "Toronto"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Avro_Canada"
+ },
+ "Q795324": {
+  "qid": "Q795324",
+  "label": "Boeing Defense, Space & Security",
+  "desc": "unit of The Boeing Company responsible for defense and aerospace products and services",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "2002-10-06"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Berkeley"
+  ],
+  "website": [
+   "http://www.boeing.com/defense/",
+   "http://www.boeing.com/space/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Boeing_Defense,_Space_%26_Security"
+ },
+ "Q796197": {
+  "qid": "Q796197",
+  "label": "Robinson Helicopter Company",
+  "desc": "helicopter manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1973-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Zamperini Field"
+  ],
+  "website": [
+   "http://www.robinsonheli.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Robinson_Helicopter_Company"
+ },
+ "Q1513679": {
+  "qid": "Q1513679",
+  "label": "Nord Aviation",
+  "desc": "French aircraft manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1954-01-01",
+   "1954-10-01"
+  ],
+  "dissolved": [
+   "1970-01-01"
+  ],
+  "hq": [
+   "Cher",
+   "Somme",
+   "Bourges"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Nord_Aviation"
+ },
+ "Q1516576": {
+  "qid": "Q1516576",
+  "label": "Latécoère",
+  "desc": "French aircraft-building company",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1917-01-01",
+   "1957-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Toulouse"
+  ],
+  "website": [
+   "https://www.latecoere.aero/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Groupe_Lat%C3%A9co%C3%A8re"
+ },
+ "Q1532217": {
+  "qid": "Q1532217",
+  "label": "Gloster Aircraft Company",
+  "desc": "1917-1963 aircraft manufacturer in England",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1917-01-01"
   ],
   "dissolved": [
    "1963-01-01"
   ],
   "hq": [
-   "Manchester"
+   "Hucclecote"
   ],
   "website": [],
-  "article": "https://en.wikipedia.org/wiki/Avro"
+  "article": "https://en.wikipedia.org/wiki/Gloster_Aircraft_Company"
  },
- "Q283666": {
-  "qid": "Q283666",
-  "label": "de Havilland Aircraft Company",
-  "desc": "British aircraft manufacturer (1920–1963)",
+ "Q1554299": {
+  "qid": "Q1554299",
+  "label": "Gulfstream Aerospace",
+  "desc": "American business aviation manufacturer",
   "country": [
-   "United Kingdom"
+   "United States"
   ],
   "inception": [
-   "1920-01-01"
+   "1929-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Savannah"
+  ],
+  "website": [
+   "http://www.gulfstream.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Gulfstream_Aerospace"
+ },
+ "Q1568476": {
+  "qid": "Q1568476",
+  "label": "Imperial Japanese Naval Air Service",
+  "desc": "air arm of the Imperial Japanese Navy during World War II",
+  "country": [
+   "Empire of Japan"
+  ],
+  "inception": [
+   "1912-01-01"
   ],
   "dissolved": [
-   "1964-01-01"
+   "1945-01-01"
   ],
-  "hq": [
-   "Hertfordshire",
-   "Hatfield"
-  ],
+  "hq": [],
   "website": [],
-  "article": "https://en.wikipedia.org/wiki/De_Havilland"
+  "article": "https://en.wikipedia.org/wiki/Imperial_Japanese_Navy_Air_Service"
  },
  "Q1572992": {
   "qid": "Q1572992",
@@ -334,6 +500,63 @@
   ],
   "article": "https://en.wikipedia.org/wiki/Sokol_Aircraft_Plant"
  },
+ "Q1602482": {
+  "qid": "Q1602482",
+  "label": "Helibras",
+  "desc": "helicopter manufacturer in Brazil",
+  "country": [
+   "Brazil"
+  ],
+  "inception": [
+   "1978-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Itajubá"
+  ],
+  "website": [
+   "http://www.helibras.com.br"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Helibras"
+ },
+ "Q1613798": {
+  "qid": "Q1613798",
+  "label": "ShinMaywa",
+  "desc": "company",
+  "country": [
+   "Japan"
+  ],
+  "inception": [
+   "1949-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Takarazuka"
+  ],
+  "website": [
+   "http://www.shinmaywa.co.jp/english/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/ShinMaywa"
+ },
+ "Q1626480": {
+  "qid": "Q1626480",
+  "label": "Honda Aircraft Company",
+  "desc": "aircraft manufacturing subsidiary of Honda Motor Company",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "2006-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Greensboro"
+  ],
+  "website": [
+   "http://www.hondajet.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Honda_Aircraft_Company"
+ },
  "Q1627738": {
   "qid": "Q1627738",
   "label": "Lockheed Martin Aeronautics",
@@ -350,6 +573,44 @@
   ],
   "website": [],
   "article": "https://en.wikipedia.org/wiki/Lockheed_Martin_Aeronautics"
+ },
+ "Q1634317": {
+  "qid": "Q1634317",
+  "label": "Lioré et Olivier",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1912-01-01"
+  ],
+  "dissolved": [
+   "1937-02-01"
+  ],
+  "hq": [
+   "France"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Lior%C3%A9_et_Olivier"
+ },
+ "Q1635773": {
+  "qid": "Q1635773",
+  "label": "Dewoitine",
+  "desc": "company",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1920-01-01"
+  ],
+  "dissolved": [
+   "1937-03-01"
+  ],
+  "hq": [
+   "Toulouse"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Dewoitine"
  },
  "Q1656412": {
   "qid": "Q1656412",
@@ -370,6 +631,46 @@
   ],
   "article": "https://en.wikipedia.org/wiki/Short_Brothers"
  },
+ "Q1658051": {
+  "qid": "Q1658051",
+  "label": "Ikarbus",
+  "desc": "defunct bus and aircraft manufacturer in Serbia",
+  "country": [
+   "Serbia"
+  ],
+  "inception": [
+   "1923-01-01"
+  ],
+  "dissolved": [
+   "2022-11-25"
+  ],
+  "hq": [
+   "Belgrade"
+  ],
+  "website": [
+   "http://www.ikarbus.rs"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Ikarbus"
+ },
+ "Q1662169": {
+  "qid": "Q1662169",
+  "label": "Neiva",
+  "desc": "aircraft manufacturer in Brazil",
+  "country": [
+   "Brazil"
+  ],
+  "inception": [
+   "1954-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Botucatu"
+  ],
+  "website": [
+   "http://www.aeroneiva.com.br/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Ind%C3%BAstria_Aeron%C3%A1utica_Neiva"
+ },
  "Q1671891": {
   "qid": "Q1671891",
   "label": "Stearman Aircraft",
@@ -384,6 +685,26 @@
   ],
   "website": [],
   "article": "https://en.wikipedia.org/wiki/Stearman_Aircraft"
+ },
+ "Q1722848": {
+  "qid": "Q1722848",
+  "label": "Kaman Corporation",
+  "desc": "aerospace manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1945-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Connecticut",
+   "Bloomfield"
+  ],
+  "website": [
+   "http://www.kaman.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Kaman_Corporation"
  },
  "Q1737487": {
   "qid": "Q1737487",
@@ -404,262 +725,80 @@
   ],
   "article": "https://en.wikipedia.org/wiki/Kazan_Helicopters"
  },
- "Q1891895": {
-  "qid": "Q1891895",
-  "label": "Morane-Saulnier",
-  "desc": "1911-1966 aircraft manufacturer in France",
-  "country": [
-   "France"
-  ],
-  "inception": [
-   "1911-01-01"
-  ],
-  "dissolved": [
-   "1966-01-01"
-  ],
-  "hq": [
-   "Paris"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Morane-Saulnier"
- },
- "Q1992531": {
-  "qid": "Q1992531",
-  "label": "Hawker Aircraft",
-  "desc": "1920–1963 aircraft manufacturer in the United Kingdom",
-  "country": [
-   "United Kingdom"
-  ],
-  "inception": [
-   "1920-01-01"
-  ],
-  "dissolved": [
-   "1963-01-01"
-  ],
-  "hq": [
-   "Royal Borough of Kingston upon Thames",
-   "Blackpool",
-   "Dunsfold"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Hawker_Aircraft"
- },
- "Q2061821": {
-  "qid": "Q2061821",
-  "label": "Supermarine",
-  "desc": "1913–1960 aircraft manufacturer",
-  "country": [
-   "United Kingdom"
-  ],
-  "inception": [
-   "1913-01-01"
-  ],
-  "dissolved": [
-   "1960-01-01"
-  ],
-  "hq": [
-   "Woolston"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Supermarine"
- },
- "Q2177339": {
-  "qid": "Q2177339",
-  "label": "Russo-Balt",
-  "desc": "machine-building enterprise of the Russian Empire",
-  "country": [
-   "Russia",
-   "Latvia",
-   "Soviet Union",
-   "Russian Empire"
-  ],
-  "inception": [
-   "1869-01-01",
-   "1909-01-01"
-  ],
-  "dissolved": [
-   "1923-01-01"
-  ],
-  "hq": [
-   "Moscow"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Russo-Balt"
- },
- "Q2411424": {
-  "qid": "Q2411424",
-  "label": "Hughes Helicopters",
-  "desc": "former military vehicle company",
-  "country": [
-   "United States"
-  ],
-  "inception": [
-   "1947-01-01"
-  ],
-  "dissolved": [
-   "1984-01-01"
-  ],
-  "hq": [
-   "Mesa",
-   "Culver City"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Hughes_Helicopters"
- },
- "Q2582531": {
-  "qid": "Q2582531",
-  "label": "PZL-Świdnik",
-  "desc": "aircraft manufacturer in Poland",
-  "country": [
-   "Poland"
-  ],
-  "inception": [
-   "1951-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Świdnik"
-  ],
-  "website": [
-   "https://www.pzlswidnik.pl/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/PZL-%C5%9Awidnik"
- },
- "Q3071233": {
-  "qid": "Q3071233",
-  "label": "Fiat Aviazione",
-  "desc": "former aerospace manufacturer",
+ "Q1747841": {
+  "qid": "Q1747841",
+  "label": "Reggiane",
+  "desc": "Italian manufacturing company",
   "country": [
    "Italy"
   ],
   "inception": [
-   "1908-01-01"
+   "1901-01-01"
   ],
   "dissolved": [
-   "1980-01-01"
+   "1945-01-01"
   ],
   "hq": [
-   "Turin"
+   "Milan",
+   "Reggio Emilia"
   ],
   "website": [
-   "http://www.aviogroup.com/"
+   "http://www.officinemeccanichereggiane.it/",
+   "https://www.archivioreggiane.it/"
   ],
-  "article": "https://en.wikipedia.org/wiki/Fiat_Aviazione"
+  "article": "https://en.wikipedia.org/wiki/Reggiane"
  },
- "Q3543800": {
-  "qid": "Q3543800",
-  "label": "KhAZ",
-  "desc": "Ukrainian aircraft manufacturing company",
+ "Q1771558": {
+  "qid": "Q1771558",
+  "label": "Daher-SOCATA",
+  "desc": "airplane manufacturer in France",
   "country": [
-   "Ukraine"
+   "France"
   ],
   "inception": [
-   "1926-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Kharkiv"
-  ],
-  "website": [
-   "http://www.ksamc.com/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Kharkiv_State_Aircraft_Manufacturing_Company"
- },
- "Q4055810": {
-  "qid": "Q4055810",
-  "label": "Aviastar-SP",
-  "desc": "aircraft plant in Ulyanovsk",
-  "country": [
-   "Russia"
-  ],
-  "inception": [
-   "1992-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Ulyanovsk"
-  ],
-  "website": [
-   "http://www.aviastar-sp.ru/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Aviastar-SP"
- },
- "Q4408460": {
-  "qid": "Q4408460",
-  "label": "Saratov Aviation Plant",
-  "desc": "former Russian/Soviet aircraft production facility, located in Saratov, Russia",
-  "country": [
-   "Russia"
-  ],
-  "inception": [
-   "1937-01-01"
+   "1965-01-01",
+   "2009-01-01"
   ],
   "dissolved": [
-   "2012-10-21"
+   "2015-03-01"
   ],
   "hq": [
-   "Saratov"
+   "Tarbes"
+  ],
+  "website": [
+   "http://www.daher.com/en/constructeur-davions/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/SOCATA"
+ },
+ "Q1780728": {
+  "qid": "Q1780728",
+  "label": "Miles Aircraft",
+  "desc": "aerospace manufacturer",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1930-01-01"
+  ],
+  "dissolved": [
+   "1947-01-01"
+  ],
+  "hq": [
+   "Woodley"
   ],
   "website": [],
-  "article": "https://en.wikipedia.org/wiki/Saratov_Aviation_Plant"
+  "article": "https://en.wikipedia.org/wiki/Miles_Aircraft"
  },
- "Q4500864": {
-  "qid": "Q4500864",
-  "label": "Rolls-Royce North America",
-  "desc": "subsidiary of Rolls-Royce plc.",
-  "country": [
-   "United States"
-  ],
-  "inception": [
-   "1904-01-01",
-   "1995-01-01"
-  ],
+ "Q8768": {
+  "qid": "Q8768",
+  "label": "Henry Ford",
+  "desc": "American business magnate (1863–1947)",
+  "country": [],
+  "inception": [],
   "dissolved": [],
-  "hq": [
-   "Reston"
-  ],
-  "website": [
-   "https://www.rolls-royce.com/country-sites/northamerica.aspx"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Rolls-Royce_North_America"
- },
- "Q4549939": {
-  "qid": "Q4549939",
-  "label": "General Atomics Aeronautical Systems",
-  "desc": "General Atomics company",
-  "country": [
-   "United States"
-  ],
-  "inception": [
-   "1993-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Poway"
-  ],
-  "website": [
-   "https://www.ga-asi.com/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/General_Atomics_Aeronautical_Systems"
- },
- "Q11083177": {
-  "qid": "Q11083177",
-  "label": "Skunk Works",
-  "desc": "aircraft design facility operated by Lockheed Martin",
-  "country": [
-   "United States"
-  ],
-  "inception": [
-   "1943-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Palmdale"
-  ],
-  "website": [
-   "https://lockheedmartin.com/en-us/who-we-are/business-areas/aeronautics/skunkworks.html"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Skunk_Works"
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Henry_Ford"
  },
  "Q8793": {
   "qid": "Q8793",
@@ -699,615 +838,269 @@
   "website": [],
   "article": "https://en.wikipedia.org/wiki/Fieseler"
  },
- "Q7233": {
-  "qid": "Q7233",
-  "label": "Lockheed Corporation",
-  "desc": "1926-1995 aerospace manufacturer in the United States",
+ "Q17911": {
+  "qid": "Q17911",
+  "label": "Piaggio Aerospace",
+  "desc": "multinational aerospace manufacturing company headquartered in Genoa",
   "country": [
-   "United States"
+   "Italy"
   ],
   "inception": [
-   "1970-01-01"
-  ],
-  "dissolved": [
-   "1995-01-01"
-  ],
-  "hq": [
-   "Burbank"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Lockheed_Corporation"
- },
- "Q7240": {
-  "qid": "Q7240",
-  "label": "Lockheed Martin",
-  "desc": "US aerospace and defense manufacturer",
-  "country": [
-   "United States"
-  ],
-  "inception": [
-   "1995-01-01"
+   "1884-01-01"
   ],
   "dissolved": [],
   "hq": [
-   "Bethesda"
+   "Genoa"
   ],
   "website": [
-   "https://lockheedmartin.com"
+   "http://www.piaggioaerospace.it/"
   ],
-  "article": "https://en.wikipedia.org/wiki/Lockheed_Martin"
+  "article": "https://en.wikipedia.org/wiki/Piaggio_Aerospace"
  },
- "Q154470": {
-  "qid": "Q154470",
-  "label": "Messerschmitt",
-  "desc": "1938-1968 aircraft manufacturer",
-  "country": [
-   "Germany"
-  ],
-  "inception": [
-   "1938-01-01"
-  ],
-  "dissolved": [
-   "1968-01-01"
-  ],
-  "hq": [
-   "Augsburg"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Messerschmitt"
- },
- "Q155296": {
-  "qid": "Q155296",
-  "label": "Heinkel",
-  "desc": "aircraft manufacturer",
-  "country": [
-   "Germany"
-  ],
-  "inception": [
-   "1922-01-01"
-  ],
-  "dissolved": [
-   "1965-01-01"
-  ],
-  "hq": [
-   "Warnemünde"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Heinkel"
- },
- "Q155573": {
-  "qid": "Q155573",
-  "label": "Airbus Helicopters",
-  "desc": "European helicopter manufacturing and support company",
-  "country": [
-   "France",
-   "Germany"
-  ],
-  "inception": [
-   "1989-11-15",
-   "1992-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Marignane"
-  ],
-  "website": [
-   "https://www.airbus.com/en/products-services/helicopters"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Airbus_Helicopters"
- },
- "Q67": {
-  "qid": "Q67",
-  "label": "Airbus Commercial Aircraft",
-  "desc": "European aircraft manufacturer, subsidiary of Airbus SE",
-  "country": [
-   "France"
-  ],
-  "inception": [
-   "1969-12-18",
-   "1970-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Blagnac"
-  ],
-  "website": [
-   "https://www.airbus.com/en/products-services/commercial-aircraft"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Airbus_Commercial_Aircraft"
- },
- "Q66": {
-  "qid": "Q66",
-  "label": "Boeing",
-  "desc": "American global aerospace and defense corporation",
-  "country": [
-   "United States"
-  ],
-  "inception": [
-   "1916-07-15"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Chicago"
-  ],
-  "website": [
-   "https://boeing.com/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Boeing"
- },
- "Q94094": {
-  "qid": "Q94094",
-  "label": "Aichi",
-  "desc": "1898-1966 aircraft, engine and automobile manufacturer in Japan",
-  "country": [
-   "Japan"
-  ],
-  "inception": [
-   "1898-01-01"
-  ],
-  "dissolved": [
-   "1966-01-01"
-  ],
-  "hq": [
-   "Nagoya"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Aichi_Kokuki"
- },
- "Q105557": {
-  "qid": "Q105557",
-  "label": "Embraer",
-  "desc": "aircraft manufacturer in Brazil",
-  "country": [
-   "Brazil"
-  ],
-  "inception": [
-   "1969-08-19"
-  ],
-  "dissolved": [],
-  "hq": [
-   "São José dos Campos"
-  ],
-  "website": [
-   "https://www.embraer.com/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Embraer"
- },
- "Q136426": {
-  "qid": "Q136426",
-  "label": "Progress State Research and Production Rocket Space Center",
-  "desc": "Russian aerospace company",
-  "country": [
-   "Russia"
-  ],
-  "inception": [
-   "1996-04-12"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Samara"
-  ],
-  "website": [
-   "http://en.samspace.ru/",
-   "http://samspace.ru/",
-   "http://fr.samspace.ru/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Progress_Rocket_Space_Centre"
- },
- "Q285246": {
-  "qid": "Q285246",
-  "label": "de Havilland Canada",
-  "desc": "former Canadian aerospace manufacturer",
-  "country": [
-   "Canada"
-  ],
-  "inception": [
-   "1928-03-05"
-  ],
-  "dissolved": [
-   "1998-01-01"
-  ],
-  "hq": [
-   "Toronto"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/De_Havilland_Canada_(1928%E2%80%931986)"
- },
- "Q287734": {
-  "qid": "Q287734",
-  "label": "Tbilisi Aircraft Manufacturing",
-  "desc": "aerospace manufacturing",
-  "country": [
-   "Georgia"
-  ],
-  "inception": [
-   "1941-12-12"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Tbilisi"
-  ],
-  "website": [
-   "http://www.tam.ge/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Tbilisi_Aircraft_Manufacturing"
- },
- "Q302544": {
-  "qid": "Q302544",
-  "label": "LET Aircraft Industries",
-  "desc": "Czech civil aircraft manufacturer",
-  "country": [
-   "Czech Republic"
-  ],
-  "inception": [
-   "1935-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Kunovice"
-  ],
-  "website": [
-   "http://www.let.cz"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Aircraft_Industries"
- },
- "Q308889": {
-  "qid": "Q308889",
-  "label": "Cessna",
-  "desc": "aircraft manufacturing subsidiary of Textron",
-  "country": [
-   "United States"
-  ],
-  "inception": [
-   "1927-01-01"
-  ],
-  "dissolved": [
-   "2014-03-14"
-  ],
-  "hq": [
-   "Wichita"
-  ],
-  "website": [
-   "https://cessna.txtav.com/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Cessna"
- },
- "Q11253118": {
-  "qid": "Q11253118",
-  "label": "Petlyakov",
-  "desc": "Russian aircraft design bureau",
-  "country": [
-   "Soviet Union"
-  ],
-  "inception": [],
-  "dissolved": [],
-  "hq": [],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Petlyakov"
- },
- "Q314035": {
-  "qid": "Q314035",
-  "label": "Nikolai Polikarpov",
-  "desc": "Russian and Soviet aerospace engineer (1892-1944)",
+ "Q22401": {
+  "qid": "Q22401",
+  "label": "Henri Farman",
+  "desc": "French pilot, aviator and aircraft designer and manufacturer",
   "country": [],
   "inception": [],
   "dissolved": [],
   "hq": [],
   "website": [],
-  "article": "https://en.wikipedia.org/wiki/Nikolai_Polikarpov"
+  "article": "https://en.wikipedia.org/wiki/Henri_Farman"
  },
- "Q329953": {
-  "qid": "Q329953",
-  "label": "Northrop Grumman Corporation",
-  "desc": "American aerospace and defense technology corporation",
+ "Q27143": {
+  "qid": "Q27143",
+  "label": "Avia",
+  "desc": "aircraft and automotive manufacturer",
+  "country": [
+   "Czech Republic"
+  ],
+  "inception": [
+   "1919-01-01",
+   "2006-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Prague"
+  ],
+  "website": [
+   "http://www.avia.cz/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Avia_Motors"
+ },
+ "Q194009": {
+  "qid": "Q194009",
+  "label": "Tupolev",
+  "desc": "Russian aerospace and defence company",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1922-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Russia",
+   "Moscow",
+   "Akademika Tupoleva Embankment"
+  ],
+  "website": [
+   "https://uacrussia.ru/ru/corporation/personnel-policy/auc-ao-tupolev/osnovnye-svedeniya/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Tupolev"
+ },
+ "Q196253": {
+  "qid": "Q196253",
+  "label": "Hughes Aircraft Company",
+  "desc": "defunct American aerospace and defense contractor",
   "country": [
    "United States"
   ],
   "inception": [
-   "1994-01-01"
+   "1932-01-01"
   ],
-  "dissolved": [],
+  "dissolved": [
+   "1997-01-01"
+  ],
   "hq": [
-   "Falls Church"
+   "Los Angeles",
+   "Culver City"
   ],
-  "website": [
-   "https://www.northropgrumman.com/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Northrop_Grumman"
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Hughes_Aircraft_Company"
  },
- "Q333780": {
-  "qid": "Q333780",
-  "label": "Yakovlev",
-  "desc": "aerospace manufacturer in Russia",
+ "Q201815": {
+  "qid": "Q201815",
+  "label": "McDonnell Douglas",
+  "desc": "1967-1997 aerospace manufacturer and defense contractor",
   "country": [
-   "Russia"
+   "United States"
+  ],
+  "inception": [
+   "1967-01-01"
+  ],
+  "dissolved": [
+   "1996-01-01"
+  ],
+  "hq": [
+   "St. Louis"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/McDonnell_Douglas"
+ },
+ "Q207278": {
+  "qid": "Q207278",
+  "label": "ZLIN AERO",
+  "desc": "Aircraft manufacturer in the Czech Republic",
+  "country": [
+   "Czech Republic"
   ],
   "inception": [
    "1934-01-01"
   ],
   "dissolved": [],
   "hq": [
-   "Moscow"
+   "Otrokovice"
   ],
   "website": [
-   "http://www.yak.ru"
+   "http://zlinaircraft.eu/"
   ],
-  "article": "https://en.wikipedia.org/wiki/Yakovlev"
+  "article": "https://en.wikipedia.org/wiki/Zlin_Aircraft"
  },
- "Q357095": {
-  "qid": "Q357095",
-  "label": "Hindustan Aeronautics Limited",
-  "desc": "Indian public sector aerospace manufacturer",
+ "Q212268": {
+  "qid": "Q212268",
+  "label": "Antonov",
+  "desc": "Ukrainian aeroplane manufacturer",
   "country": [
-   "India"
+   "Ukraine"
   ],
   "inception": [
-   "1940-12-23"
+   "1930-01-01"
   ],
   "dissolved": [],
   "hq": [
-   "Bengaluru"
+   "Kyiv"
   ],
   "website": [
-   "https://hal-india.co.in/",
-   "https://hal-india.co.in/hindi/index.aspx"
+   "http://www.antonov.com/",
+   "https://www.antonov.com/en"
   ],
-  "article": "https://en.wikipedia.org/wiki/Hindustan_Aeronautics_Limited"
+  "article": "https://en.wikipedia.org/wiki/Antonov"
  },
- "Q381202": {
-  "qid": "Q381202",
-  "label": "AERO Vodochody Aerospace",
-  "desc": "company in the Czech Republic",
-  "country": [
-   "Czech Republic"
-  ],
-  "inception": [
-   "2011-12-15"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Odolena Voda"
-  ],
-  "website": [
-   "http://www.aero.cz/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Aero_Vodochody"
- },
- "Q392438": {
-  "qid": "Q392438",
-  "label": "Ulan-Ude Aviation Plant",
-  "desc": "Russian joint-stock company specializing in aircraft manufacturing",
-  "country": [
-   "Russia"
-  ],
-  "inception": [
-   "1939-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Ulan-Ude"
-  ],
-  "website": [
-   "http://www.russianhelicopters.aero/ru/uuaz/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Ulan-Ude_Aviation_Plant"
- },
- "Q392451": {
-  "qid": "Q392451",
-  "label": "Voronezh Aircraft Production Association",
-  "desc": "Aircraft manufacturing company in Voronezh, Russia",
-  "country": [
-   "Russia"
-  ],
-  "inception": [
-   "1932-03-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Voronezh"
-  ],
-  "website": [
-   "http://www.vaso.ru"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Voronezh_Aircraft_Production_Association"
- },
- "Q398878": {
-  "qid": "Q398878",
-  "label": "AgustaWestland",
-  "desc": "2000-2015 helicopter manufacturer in Europe",
-  "country": [
-   "Italy"
-  ],
-  "inception": [
-   "2000-01-01"
-  ],
-  "dissolved": [
-   "2015-12-31"
-  ],
-  "hq": [
-   "Rome",
-   "Samarate"
-  ],
-  "website": [
-   "https://helicopters.leonardo.com"
-  ],
-  "article": "https://en.wikipedia.org/wiki/AgustaWestland"
- },
- "Q420843": {
-  "qid": "Q420843",
-  "label": "Komsomolsk-on-Amur Aircraft Production Association",
-  "desc": "aerospace manufacturer",
-  "country": [
-   "Russia"
-  ],
-  "inception": [
-   "1927-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Komsomolsk-on-Amur"
-  ],
-  "website": [
-   "http://www.knaapo.ru/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Komsomolsk-on-Amur_Aircraft_Plant"
- },
- "Q429877": {
-  "qid": "Q429877",
-  "label": "Canadair",
-  "desc": "aircraft manufacturer",
-  "country": [
-   "Canada"
-  ],
-  "inception": [
-   "1944-01-01"
-  ],
-  "dissolved": [
-   "1986-01-01"
-  ],
-  "hq": [
-   "Montreal"
-  ],
-  "website": [
-   "http://www.bombardier.com"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Canadair"
- },
- "Q459083": {
-  "qid": "Q459083",
-  "label": "ATR",
-  "desc": "aircraft manufacturer",
-  "country": [
-   "France"
-  ],
-  "inception": [
-   "1982-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Blagnac",
-   "Tunis–Carthage International Airport"
-  ],
-  "website": [
-   "https://www.atr-aircraft.com/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/ATR_(aircraft_manufacturer)"
- },
- "Q469704": {
-  "qid": "Q469704",
-  "label": "Siebel",
-  "desc": "German aircraft manufacturer",
+ "Q218715": {
+  "qid": "Q218715",
+  "label": "Blohm+Voss",
+  "desc": "German shipbuilding and engineering company",
   "country": [
    "Germany"
   ],
   "inception": [
+   "1877-04-05"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Hamburg",
+   "Blohm+Voss shipyard"
+  ],
+  "website": [
+   "https://nvl.de/en/shipyards-and-docks/blohmvoss"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Blohm%2BVoss"
+ },
+ "Q219501": {
+  "qid": "Q219501",
+  "label": "Saab Group",
+  "desc": "Swedish aerospace and defense company",
+  "country": [
+   "Sweden"
+  ],
+  "inception": [
    "1937-01-01"
   ],
-  "dissolved": [
-   "1946-01-01"
-  ],
+  "dissolved": [],
   "hq": [
-   "Halle (Saale)"
+   "Stockholm"
   ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Siebel"
+  "website": [
+   "https://www.saab.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Saab_AB"
  },
- "Q488470": {
-  "qid": "Q488470",
-  "label": "Korea Aerospace Industries",
-  "desc": "aerospace manufacturer in south korea",
+ "Q221419": {
+  "qid": "Q221419",
+  "label": "Ilyushin",
+  "desc": "aeroplane design bureau and manufacturer in Moscow, USSR and Russia",
   "country": [
-   "South Korea"
+   "Soviet Union"
   ],
   "inception": [
-   "1999-10-01"
+   "1933-01-13"
   ],
   "dissolved": [],
   "hq": [
-   "Sacheon"
+   "Moscow"
   ],
   "website": [
-   "https://www.koreaaero.com/EN/",
-   "https://www.koreaaero.com/KO/"
+   "http://www.ilyushin.org"
   ],
-  "article": "https://en.wikipedia.org/wiki/Korea_Aerospace_Industries"
+  "article": "https://en.wikipedia.org/wiki/Ilyushin"
  },
- "Q502940": {
-  "qid": "Q502940",
-  "label": "General Dynamics",
-  "desc": "American aerospace and defense manufacturing conglomerate",
+ "Q229512": {
+  "qid": "Q229512",
+  "label": "3Xtrim",
+  "desc": "aircraft manufacturer in Poland",
   "country": [
-   "United States"
+   "Poland"
   ],
   "inception": [
-   "1952-02-21"
+   "1996-01-01"
+  ],
+  "dissolved": [
+   "2014-01-01"
+  ],
+  "hq": [
+   "Bielsko-Biała"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/3Xtrim_Aircraft_Factory"
+ },
+ "Q241828": {
+  "qid": "Q241828",
+  "label": "Kamov",
+  "desc": "helicopter manufacturer",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1948-01-01"
   ],
   "dissolved": [],
   "hq": [
-   "Reston"
+   "Lyubertsy"
   ],
   "website": [
-   "https://www.gd.com/"
+   "https://www.rhc.aero/structure/nhc"
   ],
-  "article": "https://en.wikipedia.org/wiki/General_Dynamics"
+  "article": "https://en.wikipedia.org/wiki/Kamov"
  },
- "Q519560": {
-  "qid": "Q519560",
-  "label": "North American Aviation",
-  "desc": "former aerospace manufacturer in the United States",
+ "Q249033": {
+  "qid": "Q249033",
+  "label": "Kawasaki Motors",
+  "desc": "division of Kawasaki Heavy Industries that produces motorcycles, gasoline engines and so on",
   "country": [
-   "United States"
+   "Japan"
   ],
   "inception": [
-   "1928-12-06"
-  ],
-  "dissolved": [
-   "1967-09-22"
-  ],
-  "hq": [
-   "Los Angeles"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/North_American_Aviation"
- },
- "Q460487": {
-  "qid": "Q460487",
-  "label": "Dassault Aviation",
-  "desc": "aerospace manufacturer in France",
-  "country": [
-   "France"
-  ],
-  "inception": [
-   "1929-01-01",
-   "1971-01-01"
+   "1949-01-01"
   ],
   "dissolved": [],
   "hq": [
-   "Paris"
+   "Akashi"
   ],
   "website": [
-   "https://www.dassault-aviation.com"
+   "https://www.kawasaki.com/"
   ],
-  "article": "https://en.wikipedia.org/wiki/Dassault_Aviation"
- },
- "Q463261": {
-  "qid": "Q463261",
-  "label": "Grumman",
-  "desc": "1929-1994 aerospace manufacturer",
-  "country": [
-   "United States"
-  ],
-  "inception": [
-   "1929-12-06"
-  ],
-  "dissolved": [
-   "1994-01-01"
-  ],
-  "hq": [
-   "Bethpage"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Grumman"
+  "article": "https://en.wikipedia.org/wiki/Kawasaki_Motors"
  },
  "Q876017": {
   "qid": "Q876017",
@@ -1327,6 +1120,25 @@
    "http://www.iai.co.il"
   ],
   "article": "https://en.wikipedia.org/wiki/Israel_Aerospace_Industries"
+ },
+ "Q880195": {
+  "qid": "Q880195",
+  "label": "Entwicklungsring Süd",
+  "desc": "1959-1960s aircraft manufacturing consortium in Germany",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1959-01-01"
+  ],
+  "dissolved": [
+   "1969-01-01"
+  ],
+  "hq": [
+   "Munich"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Entwicklungsring_S%C3%BCd"
  },
  "Q884087": {
   "qid": "Q884087",
@@ -1411,68 +1223,280 @@
   ],
   "article": "https://en.wikipedia.org/wiki/Mil_Moscow_Helicopter_Plant"
  },
- "Q763052": {
-  "qid": "Q763052",
-  "label": "Vickers-Armstrongs",
-  "desc": "British former engineering company",
+ "Q899438": {
+  "qid": "Q899438",
+  "label": "Tashkent Mechanical Plant",
+  "desc": "high-technology company in Uzbekistan",
   "country": [
-   "United Kingdom"
+   "Uzbekistan"
   ],
   "inception": [
-   "1927-01-01"
+   "1932-01-01"
   ],
   "dissolved": [
-   "1977-01-01"
+   "2014-01-01"
   ],
   "hq": [
-   "Millbank Tower"
+   "Tashkent"
   ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/Vickers-Armstrongs"
+  "website": [
+   "http://www.tmz.uz"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Tashkent_Mechanical_Plant"
  },
- "Q776146": {
-  "qid": "Q776146",
-  "label": "Kawasaki Aerospace Systems Company",
-  "desc": "Japanese company division",
+ "Q904589": {
+  "qid": "Q904589",
+  "label": "Breda",
+  "desc": "Italian locomotive, machinery, aircraft, and armaments manufacturer",
   "country": [
-   "Japan"
+   "Italy"
   ],
   "inception": [
-   "1918-01-01"
+   "1886-01-01",
+   "1899-01-01",
+   "1952-01-01"
+  ],
+  "dissolved": [
+   "1994-01-01"
+  ],
+  "hq": [
+   "Milan"
+  ],
+  "website": [
+   "http://www.fondazioneisec.it/breda/index.htm"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Societ%C3%A0_Italiana_Ernesto_Breda"
+ },
+ "Q2264354": {
+  "qid": "Q2264354",
+  "label": "Caproni",
+  "desc": "1908-1950 aircraft manufacturer in Italy",
+  "country": [
+   "Italy"
+  ],
+  "inception": [
+   "1908-01-01"
+  ],
+  "dissolved": [
+   "1950-01-01"
+  ],
+  "hq": [
+   "Milan"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Caproni"
+ },
+ "Q2297050": {
+  "qid": "Q2297050",
+  "label": "SNCAN",
+  "desc": "French aircraft manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1936-01-01"
+  ],
+  "dissolved": [
+   "1954-01-01"
+  ],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/SNCAN"
+ },
+ "Q2301266": {
+  "qid": "Q2301266",
+  "label": "Utva Aviation Industry",
+  "desc": "Serbian aircraft manufacturer",
+  "country": [
+   "Serbia"
+  ],
+  "inception": [
+   "1937-01-01"
   ],
   "dissolved": [],
   "hq": [
-   "Minato"
+   "Pančevo"
   ],
-  "website": [
-   "http://www.khi.co.jp/aero/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Kawasaki_Aerospace_Systems_Company"
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Utva_Aviation_Industry"
  },
- "Q795324": {
-  "qid": "Q795324",
-  "label": "Boeing Defense, Space & Security",
-  "desc": "unit of The Boeing Company responsible for defense and aerospace products and services",
+ "Q2350255": {
+  "qid": "Q2350255",
+  "label": "Stinson",
+  "desc": "aircraft manufacturer",
   "country": [
    "United States"
   ],
   "inception": [
-   "2002-10-06"
+   "1920-01-01",
+   "1926-01-01"
+  ],
+  "dissolved": [
+   "1943-01-01"
+  ],
+  "hq": [
+   "Dayton"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Stinson_Aircraft_Company"
+ },
+ "Q2397925": {
+  "qid": "Q2397925",
+  "label": "Taylorcraft Aircraft",
+  "desc": "aircraft manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1935-01-01"
   ],
   "dissolved": [],
   "hq": [
-   "Berkeley"
+   "Brownsville"
   ],
   "website": [
-   "http://www.boeing.com/defense/",
-   "http://www.boeing.com/space/"
+   "http://www.taylorcraft.com"
   ],
-  "article": "https://en.wikipedia.org/wiki/Boeing_Defense,_Space_%26_Security"
+  "article": "https://en.wikipedia.org/wiki/Taylorcraft_Aircraft"
  },
- "Q796197": {
-  "qid": "Q796197",
-  "label": "Robinson Helicopter Company",
-  "desc": "helicopter manufacturer in the United States",
+ "Q2405234": {
+  "qid": "Q2405234",
+  "label": "Kyushu Hikoki",
+  "desc": "Japanese manufacturer of military aircraft",
+  "country": [
+   "Japan"
+  ],
+  "inception": [
+   "1943-01-01"
+  ],
+  "dissolved": [
+   "2001-01-01"
+  ],
+  "hq": [
+   "Fukuoka Prefecture"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Kyushu_Hikoki"
+ },
+ "Q2411424": {
+  "qid": "Q2411424",
+  "label": "Hughes Helicopters",
+  "desc": "former military vehicle company",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1947-01-01"
+  ],
+  "dissolved": [
+   "1984-01-01"
+  ],
+  "hq": [
+   "Mesa",
+   "Culver City"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Hughes_Helicopters"
+ },
+ "Q2569246": {
+  "qid": "Q2569246",
+  "label": "Arsenal de l'Aéronautique",
+  "desc": "French military aircraft manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1934-01-01"
+  ],
+  "dissolved": [
+   "1955-01-01"
+  ],
+  "hq": [
+   "Vélizy-Villacoublay"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Arsenal_de_l%27A%C3%A9ronautique"
+ },
+ "Q2569618": {
+  "qid": "Q2569618",
+  "label": "Focke-Achgelis",
+  "desc": "defunct German helicopter manufacturer",
+  "country": [
+   "Nazi Germany"
+  ],
+  "inception": [
+   "1937-01-01"
+  ],
+  "dissolved": [
+   "1944-01-01"
+  ],
+  "hq": [
+   "Delmenhorst"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Focke-Achgelis"
+ },
+ "Q2582531": {
+  "qid": "Q2582531",
+  "label": "PZL-Świdnik",
+  "desc": "aircraft manufacturer in Poland",
+  "country": [
+   "Poland"
+  ],
+  "inception": [
+   "1951-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Świdnik"
+  ],
+  "website": [
+   "https://www.pzlswidnik.pl/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/PZL-%C5%9Awidnik"
+ },
+ "Q2657594": {
+  "qid": "Q2657594",
+  "label": "Kawanishi Aircraft Company",
+  "desc": "aircraft manufacturer in Japan",
+  "country": [
+   "Japan"
+  ],
+  "inception": [
+   "1920-01-01"
+  ],
+  "dissolved": [
+   "1949-01-01"
+  ],
+  "hq": [
+   "Hyōgo Prefecture"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Kawanishi_Aircraft_Company"
+ },
+ "Q2761690": {
+  "qid": "Q2761690",
+  "label": "Koolhoven",
+  "desc": "aircraft manufacturer based in Rotterdam, Netherlands (1926-1956)",
+  "country": [
+   "Netherlands"
+  ],
+  "inception": [
+   "1926-01-01"
+  ],
+  "dissolved": [
+   "1956-01-01"
+  ],
+  "hq": [
+   "Rotterdam"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Koolhoven"
+ },
+ "Q2828232": {
+  "qid": "Q2828232",
+  "label": "Air Tractor",
+  "desc": "aircraft manufacturer in the United States",
   "country": [
    "United States"
   ],
@@ -1481,12 +1505,908 @@
   ],
   "dissolved": [],
   "hq": [
-   "Zamperini Field"
+   "Olney"
   ],
   "website": [
-   "http://www.robinsonheli.com"
+   "http://www.airtractor.com"
   ],
-  "article": "https://en.wikipedia.org/wiki/Robinson_Helicopter_Company"
+  "article": "https://en.wikipedia.org/wiki/Air_Tractor"
+ },
+ "Q2845666": {
+  "qid": "Q2845666",
+  "label": "Anatra",
+  "desc": "defunct aircraft manufacturer",
+  "country": [
+   "Russian Empire",
+   "Russian Republic",
+   "Ukrainian People's Republic",
+   "Ukrainian State"
+  ],
+  "inception": [
+   "1913-01-01"
+  ],
+  "dissolved": [
+   "1918-01-01"
+  ],
+  "hq": [
+   "Odesa",
+   "Simferopol"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Anatra"
+ },
+ "Q2868920": {
+  "qid": "Q2868920",
+  "label": "Ateliers et Chantiers de la Loire",
+  "desc": "former shipyard in St. Nazaire, France",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1881-01-01"
+  ],
+  "dissolved": [
+   "1955-01-01"
+  ],
+  "hq": [
+   "Paris",
+   "Nantes",
+   "Saint-Nazaire"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Ateliers_et_Chantiers_de_la_Loire"
+ },
+ "Q2896519": {
+  "qid": "Q2896519",
+  "label": "Elisra",
+  "desc": "Israeli manufacturer of hi-tech electronics",
+  "country": [
+   "Israel"
+  ],
+  "inception": [
+   "1967-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Holon"
+  ],
+  "website": [
+   "http://www.elisra.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Elisra"
+ },
+ "Q3012303": {
+  "qid": "Q3012303",
+  "label": "Waco",
+  "desc": "1919-1947 aircraft manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1919-01-01"
+  ],
+  "dissolved": [
+   "1947-01-01"
+  ],
+  "hq": [
+   "Troy"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Waco_Aircraft_Company"
+ },
+ "Q3041271": {
+  "qid": "Q3041271",
+  "label": "Voisin",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1906-01-01"
+  ],
+  "dissolved": [
+   "1956-01-01"
+  ],
+  "hq": [
+   "Issy-les-Moulineaux"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Voisin_(aircraft)"
+ },
+ "Q3809325": {
+  "qid": "Q3809325",
+  "label": "Kellett Autogiro Corporation",
+  "desc": "US aircraft manufacturer",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1929-01-01"
+  ],
+  "dissolved": [
+   "1987-01-01"
+  ],
+  "hq": [
+   "Philadelphia"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Kellett_Autogiro_Corporation"
+ },
+ "Q3873394": {
+  "qid": "Q3873394",
+  "label": "Naval Aircraft Factory",
+  "desc": "1918-1945 aircraft manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1918-01-01"
+  ],
+  "dissolved": [
+   "1945-01-01"
+  ],
+  "hq": [
+   "Philadelphia Naval Shipyard"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Naval_Aircraft_Factory"
+ },
+ "Q4016610": {
+  "qid": "Q4016610",
+  "label": "Vulcanair",
+  "desc": "Italian-based manufacturer of light twin-engined aircraft",
+  "country": [
+   "Italy"
+  ],
+  "inception": [
+   "1996-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Casoria"
+  ],
+  "website": [
+   "http://www.vulcanair.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Vulcanair"
+ },
+ "Q4055810": {
+  "qid": "Q4055810",
+  "label": "Aviastar-SP",
+  "desc": "aircraft plant in Ulyanovsk",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1992-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Ulyanovsk"
+  ],
+  "website": [
+   "http://www.aviastar-sp.ru/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Aviastar-SP"
+ },
+ "Q4203070": {
+  "qid": "Q4203070",
+  "label": "Iran Aviation Industries Organization",
+  "desc": "defense company of Iran",
+  "country": [
+   "Iran"
+  ],
+  "inception": [
+   "1966-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Tehran"
+  ],
+  "website": [
+   "http://mod.gov.ir/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Iran_Aviation_Industries_Organization"
+ },
+ "Q4408460": {
+  "qid": "Q4408460",
+  "label": "Saratov Aviation Plant",
+  "desc": "former Russian/Soviet aircraft production facility, located in Saratov, Russia",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1937-01-01"
+  ],
+  "dissolved": [
+   "2012-10-21"
+  ],
+  "hq": [
+   "Saratov"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Saratov_Aviation_Plant"
+ },
+ "Q4500864": {
+  "qid": "Q4500864",
+  "label": "Rolls-Royce North America",
+  "desc": "subsidiary of Rolls-Royce plc.",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1904-01-01",
+   "1995-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Reston"
+  ],
+  "website": [
+   "https://www.rolls-royce.com/country-sites/northamerica.aspx"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Rolls-Royce_North_America"
+ },
+ "Q4549939": {
+  "qid": "Q4549939",
+  "label": "General Atomics Aeronautical Systems",
+  "desc": "General Atomics company",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1993-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Poway"
+  ],
+  "website": [
+   "https://www.ga-asi.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/General_Atomics_Aeronautical_Systems"
+ },
+ "Q4577956": {
+  "qid": "Q4577956",
+  "label": "Aermacchi",
+  "desc": "former Italian aircraft manufacturer",
+  "country": [
+   "Italy"
+  ],
+  "inception": [
+   "1913-01-01"
+  ],
+  "dissolved": [
+   "2012-01-01"
+  ],
+  "hq": [
+   "Schiranna"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Aermacchi"
+ },
+ "Q4828918": {
+  "qid": "Q4828918",
+  "label": "Avions Amiot",
+  "desc": "Defunct French aircraft manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1916-01-01"
+  ],
+  "dissolved": [
+   "1945-01-01"
+  ],
+  "hq": [
+   "Cherbourg-Octeville"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Avions_Amiot"
+ },
+ "Q4890201": {
+  "qid": "Q4890201",
+  "label": "Bensen Aircraft",
+  "desc": "",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1952-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Raleigh–Durham International Airport"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Bensen_Aircraft"
+ },
+ "Q5109150": {
+  "qid": "Q5109150",
+  "label": "Christen Industries",
+  "desc": "US aircraft manufacturer",
+  "country": [
+   "United States"
+  ],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Christen_Industries"
+ },
+ "Q5193714": {
+  "qid": "Q5193714",
+  "label": "Culver Aircraft Company",
+  "desc": "",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1939-01-01"
+  ],
+  "dissolved": [
+   "1946-01-01"
+  ],
+  "hq": [
+   "Columbus"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Culver_Aircraft_Company"
+ },
+ "Q5195090": {
+  "qid": "Q5195090",
+  "label": "Vickers Limited",
+  "desc": "British engineering conglomerate",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1828-01-01"
+  ],
+  "dissolved": [
+   "1927-01-01"
+  ],
+  "hq": [
+   "London"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Vickers_Limited"
+ },
+ "Q5265845": {
+  "qid": "Q5265845",
+  "label": "Detroit Aircraft",
+  "desc": "1922-1931 aircraft manufacturing conglomerate",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1922-07-10"
+  ],
+  "dissolved": [
+   "1931-10-27"
+  ],
+  "hq": [
+   "Detroit"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Detroit_Aircraft_Corporation"
+ },
+ "Q5303931": {
+  "qid": "Q5303931",
+  "label": "Doświadczalne Warsztaty Lotnicze",
+  "desc": "Polish aircraft manufacturer",
+  "country": [
+   "Second Polish Republic"
+  ],
+  "inception": [
+   "1933-01-01"
+  ],
+  "dissolved": [
+   "1939-01-01"
+  ],
+  "hq": [
+   "Warsaw"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Do%C5%9Bwiadczalne_Warsztaty_Lotnicze"
+ },
+ "Q5322495": {
+  "qid": "Q5322495",
+  "label": "Airbus Group, Inc.",
+  "desc": "aerospace and defense company of America; holding company",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "2003-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "McNair"
+  ],
+  "website": [
+   "http://www.eadsnorthamerica.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Airbus_Group"
+ },
+ "Q5430051": {
+  "qid": "Q5430051",
+  "label": "Fairchild-Hiller Corporation",
+  "desc": "U.S. aviation company",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1964-01-01"
+  ],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Fairchild-Hiller_Corporation"
+ },
+ "Q5458853": {
+  "qid": "Q5458853",
+  "label": "Flettner",
+  "desc": "German helicopter and autogyro manufacturer",
+  "country": [
+   "Germany"
+  ],
+  "inception": [],
+  "dissolved": [
+   "1945-01-01"
+  ],
+  "hq": [
+   "Berlin"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Flettner"
+ },
+ "Q5556825": {
+  "qid": "Q5556825",
+  "label": "Ghods Aviation Industries",
+  "desc": "Iranian UAV manufacturer",
+  "country": [],
+  "inception": [
+   "1985-01-01"
+  ],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Qods_Aviation_Industry_Company"
+ },
+ "Q5625470": {
+  "qid": "Q5625470",
+  "label": "Gyrodyne Company of America",
+  "desc": "real estate investment trust",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1946-01-01"
+  ],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Gyrodyne_Company_of_America"
+ },
+ "Q5969683": {
+  "qid": "Q5969683",
+  "label": "Icon Aircraft",
+  "desc": "American aircraft manufacturer",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "2005-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Vacaville"
+  ],
+  "website": [
+   "http://www.iconaircraft.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Icon_Aircraft"
+ },
+ "Q6038180": {
+  "qid": "Q6038180",
+  "label": "Insitu",
+  "desc": "American company",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1994-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Bingen"
+  ],
+  "website": [
+   "http://www.insitu.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Insitu"
+ },
+ "Q6066718": {
+  "qid": "Q6066718",
+  "label": "Iran Aircraft Manufacturing Industrial Company",
+  "desc": "Iranian aircraft manufacturing company",
+  "country": [
+   "Iran"
+  ],
+  "inception": [
+   "1976-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Isfahan"
+  ],
+  "website": [
+   "http://www.hesa.ir/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Iran_Aircraft_Manufacturing_Industries_Corporation"
+ },
+ "Q49252": {
+  "qid": "Q49252",
+  "label": "Indonesian Aerospace",
+  "desc": "aerospace manufacturer in Indonesia",
+  "country": [
+   "Indonesia"
+  ],
+  "inception": [
+   "1976-08-23"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Bandung"
+  ],
+  "website": [
+   "http://www.indonesian-aerospace.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Indonesian_Aerospace"
+ },
+ "Q63390": {
+  "qid": "Q63390",
+  "label": "Alexander Lippisch",
+  "desc": "German pioneer of aerodynamics (1894-1976)",
+  "country": [],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Alexander_Lippisch"
+ },
+ "Q30": {
+  "qid": "Q30",
+  "label": "United States",
+  "desc": "country located primarily in North America",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1784-05-12"
+  ],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/United_States"
+ },
+ "Q87527": {
+  "qid": "Q87527",
+  "label": "Erich Bachem",
+  "desc": "German engineer (1906–1960)",
+  "country": [],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Erich_Bachem"
+ },
+ "Q94094": {
+  "qid": "Q94094",
+  "label": "Aichi",
+  "desc": "1898-1966 aircraft, engine and automobile manufacturer in Japan",
+  "country": [
+   "Japan"
+  ],
+  "inception": [
+   "1898-01-01"
+  ],
+  "dissolved": [
+   "1966-01-01"
+  ],
+  "hq": [
+   "Nagoya"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Aichi_Kokuki"
+ },
+ "Q105557": {
+  "qid": "Q105557",
+  "label": "Embraer",
+  "desc": "aircraft manufacturer in Brazil",
+  "country": [
+   "Brazil"
+  ],
+  "inception": [
+   "1969-08-19"
+  ],
+  "dissolved": [],
+  "hq": [
+   "São José dos Campos"
+  ],
+  "website": [
+   "https://www.embraer.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Embraer"
+ },
+ "Q136426": {
+  "qid": "Q136426",
+  "label": "Progress State Research and Production Rocket Space Center",
+  "desc": "Russian aerospace company",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1996-04-12"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Samara"
+  ],
+  "website": [
+   "http://en.samspace.ru/",
+   "http://samspace.ru/",
+   "http://fr.samspace.ru/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Progress_Rocket_Space_Centre"
+ },
+ "Q613254": {
+  "qid": "Q613254",
+  "label": "Pilatus Aircraft",
+  "desc": "aircraft manufacturer located in Switzerland",
+  "country": [
+   "Switzerland"
+  ],
+  "inception": [
+   "1939-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Stans"
+  ],
+  "website": [
+   "http://www.pilatus-aircraft.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Pilatus_Aircraft"
+ },
+ "Q613362": {
+  "qid": "Q613362",
+  "label": "Hiller Aircraft Company",
+  "desc": "aerospace manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1942-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Firebaugh"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Hiller_Aircraft"
+ },
+ "Q624899": {
+  "qid": "Q624899",
+  "label": "Arado Flugzeugwerke",
+  "desc": "German aircraft manufacturer of military aircraft and seaplanes during the First World War",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1925-01-01"
+  ],
+  "dissolved": [
+   "1945-01-01"
+  ],
+  "hq": [
+   "Berlin",
+   "Rostock"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Arado_Flugzeugwerke"
+ },
+ "Q633316": {
+  "qid": "Q633316",
+  "label": "Blackburn Aircraft",
+  "desc": "1914-1960 aircraft manufacturer in the United Kingdom",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1914-01-01"
+  ],
+  "dissolved": [
+   "1960-01-01"
+  ],
+  "hq": [
+   "Brough"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Blackburn_Aircraft"
+ },
+ "Q634227": {
+  "qid": "Q634227",
+  "label": "Beechcraft",
+  "desc": "aircraft manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1932-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Beech Factory Airport"
+  ],
+  "website": [
+   "http://beechcraft.txtav.com/en"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Beechcraft"
+ },
+ "Q136478": {
+  "qid": "Q136478",
+  "label": "Shenyang Aircraft Corporation",
+  "desc": "aerospace manufacturer",
+  "country": [
+   "People's Republic of China"
+  ],
+  "inception": [
+   "1951-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Shenyang"
+  ],
+  "website": [
+   "https://www.sac.avic.com//"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Shenyang_Aircraft_Corporation"
+ },
+ "Q146435": {
+  "qid": "Q146435",
+  "label": "Kimry",
+  "desc": "human settlement in Kimrsky District, Tver Oblast, Russia",
+  "country": [
+   "Russia"
+  ],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [
+   "https://adm-kimry.ru/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Kimry"
+ },
+ "Q154470": {
+  "qid": "Q154470",
+  "label": "Messerschmitt",
+  "desc": "1938-1968 aircraft manufacturer",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1938-01-01"
+  ],
+  "dissolved": [
+   "1968-01-01"
+  ],
+  "hq": [
+   "Augsburg"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Messerschmitt"
+ },
+ "Q1336983": {
+  "qid": "Q1336983",
+  "label": "Learjet",
+  "desc": "American aerospace company specialising in luxury business jets",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1962-01-01"
+  ],
+  "dissolved": [
+   "1990-06-29"
+  ],
+  "hq": [
+   "Wichita"
+  ],
+  "website": [
+   "https://businessaircraft.bombardier.com/en/aircraft"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Learjet"
+ },
+ "Q1342845": {
+  "qid": "Q1342845",
+  "label": "English Electric",
+  "desc": "former aerospace and defence company",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1918-01-01"
+  ],
+  "dissolved": [
+   "1968-01-01"
+  ],
+  "hq": [
+   "London",
+   "Lancashire",
+   "Strand"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/English_Electric"
+ },
+ "Q1347160": {
+  "qid": "Q1347160",
+  "label": "SAGEM",
+  "desc": "electronics, defense, aerospace, and telecommunications company",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1925-01-01"
+  ],
+  "dissolved": [
+   "2005-01-01"
+  ],
+  "hq": [
+   "Paris"
+  ],
+  "website": [
+   "http://www.sagem.com/",
+   "https://sagemcom.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/SAGEM"
+ },
+ "Q1348664": {
+  "qid": "Q1348664",
+  "label": "Rockwell International",
+  "desc": "1973-2001 aerospace manufacturer",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1973-02-01"
+  ],
+  "dissolved": [
+   "2001-01-01"
+  ],
+  "hq": [
+   "United States"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Rockwell_International"
+ },
+ "Q812907": {
+  "qid": "Q812907",
+  "label": "Beagle Aircraft",
+  "desc": "British light aircraft manufacturer",
+  "country": [],
+  "inception": [
+   "1960-01-01"
+  ],
+  "dissolved": [
+   "1970-01-01"
+  ],
+  "hq": [
+   "Shoreham-by-Sea"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Beagle_Aircraft"
  },
  "Q815695": {
   "qid": "Q815695",
@@ -1526,6 +2446,218 @@
   ],
   "article": "https://en.wikipedia.org/wiki/Bell_Textron"
  },
+ "Q817135": {
+  "qid": "Q817135",
+  "label": "Beneš-Mráz",
+  "desc": "aircraft manufacturer in Czechoslovakia",
+  "country": [
+   "Czechoslovakia"
+  ],
+  "inception": [
+   "1935-04-01"
+  ],
+  "dissolved": [
+   "2010-01-01"
+  ],
+  "hq": [
+   "Choceň"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Bene%C5%A1-Mr%C3%A1z"
+ },
+ "Q823360": {
+  "qid": "Q823360",
+  "label": "Boulton Paul Aircraft",
+  "desc": "company",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1934-01-01"
+  ],
+  "dissolved": [
+   "1961-01-01"
+  ],
+  "hq": [
+   "Norwich"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Boulton_Paul_Aircraft"
+ },
+ "Q1781354": {
+  "qid": "Q1781354",
+  "label": "Sud-Ouest",
+  "desc": "1936-1957 aerospace manufacturer in France",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1936-01-01",
+   "1936-11-16"
+  ],
+  "dissolved": [
+   "1957-03-01"
+  ],
+  "hq": [
+   "Courbevoie"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/SNCASO"
+ },
+ "Q1781702": {
+  "qid": "Q1781702",
+  "label": "Sistema",
+  "desc": "large Russian conglomerate company",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1993-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Moscow"
+  ],
+  "website": [
+   "https://www.sistema.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Sistema"
+ },
+ "Q1811708": {
+  "qid": "Q1811708",
+  "label": "Bloch",
+  "desc": "1929-1935 aircraft manufacturer in France",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1929-01-01"
+  ],
+  "dissolved": [
+   "1947-01-01"
+  ],
+  "hq": [
+   "Boulogne-Billancourt",
+   "Courbevoie"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_des_Avions_Marcel_Bloch"
+ },
+ "Q1881344": {
+  "qid": "Q1881344",
+  "label": "MD Helicopters",
+  "desc": "aerospace manufacturer",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1984-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Mesa"
+  ],
+  "website": [
+   "http://www.mdhelicopters.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/MD_Helicopters"
+ },
+ "Q1891895": {
+  "qid": "Q1891895",
+  "label": "Morane-Saulnier",
+  "desc": "1911-1966 aircraft manufacturer in France",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1911-01-01"
+  ],
+  "dissolved": [
+   "1966-01-01"
+  ],
+  "hq": [
+   "Paris"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Morane-Saulnier"
+ },
+ "Q1903235": {
+  "qid": "Q1903235",
+  "label": "Martin-Baker",
+  "desc": "Aircraft ejector seat manufacturer",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1934-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Denham"
+  ],
+  "website": [
+   "https://martin-baker.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Martin-Baker"
+ },
+ "Q190414": {
+  "qid": "Q190414",
+  "label": "Central Aerohydrodynamic Institute",
+  "desc": "Russian aerospace research centre",
+  "country": [
+   "Russia",
+   "Soviet Union"
+  ],
+  "inception": [
+   "1918-12-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Zhukovsky"
+  ],
+  "website": [
+   "http://www.tsagi.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Central_Aerohydrodynamic_Institute"
+ },
+ "Q193007": {
+  "qid": "Q193007",
+  "label": "Sukhoi",
+  "desc": "aircraft manufacturer in Russia",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1939-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Moscow"
+  ],
+  "website": [
+   "http://www.sukhoi.org/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Sukhoi"
+ },
+ "Q836064": {
+  "qid": "Q836064",
+  "label": "Flugzeugbau Friedrichshafen",
+  "desc": "Defunct German aircraft manufacturer",
+  "country": [
+   "German Reich"
+  ],
+  "inception": [
+   "1912-01-01"
+  ],
+  "dissolved": [
+   "1923-01-01"
+  ],
+  "hq": [
+   "Friedrichshafen"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Flugzeugbau_Friedrichshafen"
+ },
  "Q836947": {
   "qid": "Q836947",
   "label": "Convair",
@@ -1544,6 +2676,25 @@
   ],
   "website": [],
   "article": "https://en.wikipedia.org/wiki/Convair"
+ },
+ "Q841263": {
+  "qid": "Q841263",
+  "label": "Piaggio",
+  "desc": "Italian motor vehicle manufacturer",
+  "country": [
+   "Italy"
+  ],
+  "inception": [
+   "1884-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Pontedera"
+  ],
+  "website": [
+   "https://www.piaggiogroup.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Piaggio"
  },
  "Q856331": {
   "qid": "Q856331",
@@ -1564,29 +2715,29 @@
   "website": [],
   "article": "https://en.wikipedia.org/wiki/Polikarpov"
  },
- "Q1136226": {
-  "qid": "Q1136226",
-  "label": "United Aircraft Corporation",
-  "desc": "public joint-stock company uniting the largest aircraft building enterprises of Russia",
+ "Q1939817": {
+  "qid": "Q1939817",
+  "label": "MSJ Asset Management Company",
+  "desc": "Aerospace subsidiary of Mitsubishi Heavy Industries",
   "country": [
-   "Russia"
+   "Japan"
   ],
   "inception": [
-   "2006-02-01"
+   "2008-03-03"
   ],
   "dissolved": [],
   "hq": [
-   "Moscow"
+   "Nagoya Airfield"
   ],
   "website": [
-   "http://www.uacrussia.ru"
+   "https://www.mitsubishiaircraft.com/"
   ],
-  "article": "https://en.wikipedia.org/wiki/United_Aircraft_Corporation"
+  "article": "https://en.wikipedia.org/wiki/Mitsubishi_Aircraft_Corporation"
  },
- "Q1138291": {
-  "qid": "Q1138291",
-  "label": "Curtiss-Wright",
-  "desc": "aircraft manufacturer in the United States",
+ "Q1946745": {
+  "qid": "Q1946745",
+  "label": "Mooney International Corporation",
+  "desc": "aircraft manufacturer",
   "country": [
    "United States"
   ],
@@ -1595,90 +2746,653 @@
   ],
   "dissolved": [],
   "hq": [
-   "Charlotte"
+   "Kerrville"
   ],
   "website": [
-   "https://www.curtisswright.com/"
+   "http://www.mooney.com/"
   ],
-  "article": "https://en.wikipedia.org/wiki/Curtiss-Wright"
+  "article": "https://en.wikipedia.org/wiki/Mooney_International_Corporation"
  },
- "Q1197016": {
-  "qid": "Q1197016",
-  "label": "Khrunichev State Research and Production Space Center",
-  "desc": "Moscow-based producer of spacecraft and space-launch systems",
+ "Q1992531": {
+  "qid": "Q1992531",
+  "label": "Hawker Aircraft",
+  "desc": "1920–1963 aircraft manufacturer in the United Kingdom",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1920-01-01"
+  ],
+  "dissolved": [
+   "1963-01-01"
+  ],
+  "hq": [
+   "Royal Borough of Kingston upon Thames",
+   "Blackpool",
+   "Dunsfold"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Hawker_Aircraft"
+ },
+ "Q2002470": {
+  "qid": "Q2002470",
+  "label": "Turkish Aerospace Industries",
+  "desc": "aerospace manufacturer, largest aerospace company in Turkey",
+  "country": [
+   "Turkey"
+  ],
+  "inception": [
+   "1973-06-28"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Ankara"
+  ],
+  "website": [
+   "https://www.tusas.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Turkish_Aerospace_Industries"
+ },
+ "Q2031924": {
+  "qid": "Q2031924",
+  "label": "Aeronca",
+  "desc": "aerospace manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1928-01-01"
+  ],
+  "dissolved": [
+   "1996-01-01"
+  ],
+  "hq": [
+   "Cincinnati",
+   "Middletown"
+  ],
+  "website": [
+   "http://aeroncainc.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Aeronca_Aircraft"
+ },
+ "Q2037004": {
+  "qid": "Q2037004",
+  "label": "Salmson",
+  "desc": "aerospace and automotive manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1890-01-01"
+  ],
+  "dissolved": [
+   "1962-01-01"
+  ],
+  "hq": [
+   "Boulogne-Billancourt"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Salmson"
+ },
+ "Q2045505": {
+  "qid": "Q2045505",
+  "label": "Pacific Aerospace",
+  "desc": "aircraft manufacturing company based in New Zealand",
+  "country": [],
+  "inception": [
+   "1982-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Hamilton"
+  ],
+  "website": [
+   "http://www.aerospace.co.nz/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/NZAero"
+ },
+ "Q2061821": {
+  "qid": "Q2061821",
+  "label": "Supermarine",
+  "desc": "1913–1960 aircraft manufacturer",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1913-01-01"
+  ],
+  "dissolved": [
+   "1960-01-01"
+  ],
+  "hq": [
+   "Woolston"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Supermarine"
+ },
+ "Q2127190": {
+  "qid": "Q2127190",
+  "label": "Martinsyde",
+  "desc": "aircraft and motorcycle manufacturer",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1908-01-01"
+  ],
+  "dissolved": [
+   "1922-01-01"
+  ],
+  "hq": [
+   "Woking"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Martinsyde"
+ },
+ "Q2140315": {
+  "qid": "Q2140315",
+  "label": "Textron",
+  "desc": "American industrial conglomerate",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1923-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Rhode Island",
+   "Providence"
+  ],
+  "website": [
+   "https://www.textron.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Textron"
+ },
+ "Q2164315": {
+  "qid": "Q2164315",
+  "label": "Société Pour L'Aviation et ses Dérivés",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1910-04-01"
+  ],
+  "dissolved": [
+   "1914-01-01"
+  ],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_pour_l%27aviation_et_ses_d%C3%A9riv%C3%A9s"
+ },
+ "Q2177339": {
+  "qid": "Q2177339",
+  "label": "Russo-Balt",
+  "desc": "machine-building enterprise of the Russian Empire",
+  "country": [
+   "Russia",
+   "Latvia",
+   "Soviet Union",
+   "Russian Empire"
+  ],
+  "inception": [
+   "1869-01-01",
+   "1909-01-01"
+  ],
+  "dissolved": [
+   "1923-01-01"
+  ],
+  "hq": [
+   "Moscow"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Russo-Balt"
+ },
+ "Q2219348": {
+  "qid": "Q2219348",
+  "label": "Myasishchev Design Bureau",
+  "desc": "Russian aerospace manufacturer",
   "country": [
    "Russia"
   ],
   "inception": [
-   "1916-04-01"
+   "1951-01-01"
   ],
   "dissolved": [],
   "hq": [
    "Moscow"
   ],
   "website": [
-   "http://www.khrunichev.ru/"
+   "http://www.emz-m.ru/"
   ],
-  "article": "https://en.wikipedia.org/wiki/Khrunichev_State_Research_and_Production_Space_Center"
+  "article": "https://en.wikipedia.org/wiki/Myasishchev"
  },
- "Q1342845": {
-  "qid": "Q1342845",
-  "label": "English Electric",
-  "desc": "former aerospace and defence company",
+ "Q27597": {
+  "qid": "Q27597",
+  "label": "Fiat",
+  "desc": "Italian automotive company",
   "country": [
-   "United Kingdom"
+   "Italy"
   ],
   "inception": [
-   "1918-01-01"
+   "1899-07-11"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Turin"
+  ],
+  "website": [
+   "https://www.fiat.com/",
+   "https://www.fiat.com.ar"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Fiat"
+ },
+ "Q161168": {
+  "qid": "Q161168",
+  "label": "Junkers",
+  "desc": "1895-1969 series of aerospace and engineering companies",
+  "country": [
+   "German Reich"
+  ],
+  "inception": [
+   "1895-01-01"
+  ],
+  "dissolved": [
+   "1969-01-01"
+  ],
+  "hq": [
+   "Dessau"
+  ],
+  "website": [
+   "https://www.junkers.de/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Junkers"
+ },
+ "Q163580": {
+  "qid": "Q163580",
+  "label": "Henschel & Sohn",
+  "desc": "German transportation equipment company",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1810-01-01"
+  ],
+  "dissolved": [
+   "1957-01-01"
+  ],
+  "hq": [
+   "Kassel"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Henschel_%26_Son"
+ },
+ "Q165765": {
+  "qid": "Q165765",
+  "label": "Dornier",
+  "desc": "German aircraft manufacturer (1922-2002)",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1922-01-01"
+  ],
+  "dissolved": [
+   "2002-01-01"
+  ],
+  "hq": [
+   "Friedrichshafen",
+   "Lindau"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Dornier_Flugzeugwerke"
+ },
+ "Q165994": {
+  "qid": "Q165994",
+  "label": "Focke-Wulf",
+  "desc": "1923-1964 aircraft manufacturer in Germany",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1923-10-24"
+  ],
+  "dissolved": [
+   "1964-01-01"
+  ],
+  "hq": [
+   "Bremen"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Focke-Wulf"
+ },
+ "Q169052": {
+  "qid": "Q169052",
+  "label": "Airco",
+  "desc": "defunct aircraft manufacturer",
+  "country": [
+   "United Kingdom of Great Britain and Ireland"
+  ],
+  "inception": [
+   "1912-01-01"
+  ],
+  "dissolved": [
+   "1920-01-01"
+  ],
+  "hq": [
+   "The Hyde"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Airco"
+ },
+ "Q173778": {
+  "qid": "Q173778",
+  "label": "Bölkow",
+  "desc": "1955-1968 aircraft manufacturer in Germany",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1955-01-01"
   ],
   "dissolved": [
    "1968-01-01"
   ],
   "hq": [
-   "London",
-   "Lancashire",
-   "Strand"
+   "Stuttgart"
   ],
   "website": [],
-  "article": "https://en.wikipedia.org/wiki/English_Electric"
+  "article": "https://en.wikipedia.org/wiki/B%C3%B6lkow"
  },
- "Q1348664": {
-  "qid": "Q1348664",
-  "label": "Rockwell International",
-  "desc": "1973-2001 aerospace manufacturer",
+ "Q176035": {
+  "qid": "Q176035",
+  "label": "Breguet Aviation",
+  "desc": "defunct aerospace manufacturer",
   "country": [
-   "United States"
+   "France"
   ],
   "inception": [
-   "1973-02-01"
+   "1911-01-01"
   ],
   "dissolved": [
-   "2001-01-01"
+   "1971-01-01"
   ],
   "hq": [
-   "United States"
+   "Paris",
+   "France"
   ],
   "website": [],
-  "article": "https://en.wikipedia.org/wiki/Rockwell_International"
+  "article": "https://en.wikipedia.org/wiki/Breguet_Aviation"
  },
- "Q1393142": {
-  "qid": "Q1393142",
-  "label": "Fairey Aviation Company",
-  "desc": "1915-1977 aerospace and engineering company",
+ "Q183275": {
+  "qid": "Q183275",
+  "label": "Mitsubishi",
+  "desc": "group of autonomous, Japanese multinational companies",
+  "country": [
+   "Japan"
+  ],
+  "inception": [
+   "1870-01-01",
+   "1950-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Tokyo"
+  ],
+  "website": [
+   "https://www.mitsubishi.com/en/",
+   "https://www.mitsubishi.com/ja/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Mitsubishi"
+ },
+ "Q652457": {
+  "qid": "Q652457",
+  "label": "Extra Aircraft",
+  "desc": "German aircraft manufacturer",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1980-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Hünxe"
+  ],
+  "website": [
+   "https://extraaircraft.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Extra_Aircraft"
+ },
+ "Q654907": {
+  "qid": "Q654907",
+  "label": "Bristol Aeroplane Company",
+  "desc": "1910-1959 aerospace manufacturer in the United Kingdom",
   "country": [
    "United Kingdom"
   ],
   "inception": [
-   "1915-01-01"
+   "1910-01-01"
   ],
   "dissolved": [
-   "1977-01-01"
+   "1959-01-01"
   ],
   "hq": [
-   "Hayes"
+   "Filton"
   ],
   "website": [],
-  "article": "https://en.wikipedia.org/wiki/Fairey_Aviation_Company"
+  "article": "https://en.wikipedia.org/wiki/Bristol_Aeroplane_Company"
+ },
+ "Q655224": {
+  "qid": "Q655224",
+  "label": "British Aircraft Corporation",
+  "desc": "1960-1977 aerospace manufacturer in the United Kingdom",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1960-01-01"
+  ],
+  "dissolved": [
+   "1977-04-29"
+  ],
+  "hq": [
+   "London"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/British_Aircraft_Corporation"
+ },
+ "Q688600": {
+  "qid": "Q688600",
+  "label": "Schiebel",
+  "desc": "Austrian manufacturer of mine detectors and UAVs",
+  "country": [
+   "Austria"
+  ],
+  "inception": [
+   "1985-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Vienna"
+  ],
+  "website": [
+   "https://schiebel.net/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Schiebel"
+ },
+ "Q689159": {
+  "qid": "Q689159",
+  "label": "Armstrong Whitworth",
+  "desc": "British manufacturing company of 1847-1927",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1847-01-01"
+  ],
+  "dissolved": [
+   "1927-01-01"
+  ],
+  "hq": [
+   "England",
+   "Manchester",
+   "Newcastle upon Tyne"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Armstrong_Whitworth"
+ },
+ "Q696016": {
+  "qid": "Q696016",
+  "label": "Gotha",
+  "desc": "aircraft and rolling stock manufacturer",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1883-01-01"
+  ],
+  "dissolved": [
+   "1990-01-01"
+  ],
+  "hq": [
+   "Gotha"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Gothaer_Waggonfabrik"
+ },
+ "Q699710": {
+  "qid": "Q699710",
+  "label": "Diamond Aircraft Industries",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "Austria"
+  ],
+  "inception": [
+   "1981-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Wiener Neustadt"
+  ],
+  "website": [
+   "https://www.diamondaircraft.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Diamond_Aircraft_Industries"
+ },
+ "Q700147": {
+  "qid": "Q700147",
+  "label": "Albatros",
+  "desc": "defunct aircraft manufacturer",
+  "country": [
+   "German Empire"
+  ],
+  "inception": [
+   "1909-12-20"
+  ],
+  "dissolved": [
+   "1931-01-01"
+  ],
+  "hq": [
+   "Berlin"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Albatros_Flugzeugwerke"
+ },
+ "Q700849": {
+  "qid": "Q700849",
+  "label": "Eurofighter Jagdflugzeug GmbH",
+  "desc": "aerospace manufacturer in Europe",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1986-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Hallbergmoos"
+  ],
+  "website": [
+   "http://www.eurofighter.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Eurofighter_GmbH"
+ },
+ "Q711850": {
+  "qid": "Q711850",
+  "label": "Evergreen Group",
+  "desc": "Taiwanese company",
+  "country": [
+   "Taiwan"
+  ],
+  "inception": [
+   "1968-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Taipei"
+  ],
+  "website": [
+   "https://www.evergreen-group.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Evergreen_Group"
+ },
+ "Q722976": {
+  "qid": "Q722976",
+  "label": "Antonov Serial Production Plant",
+  "desc": "aircraft manufacturing company",
+  "country": [
+   "Soviet Union"
+  ],
+  "inception": [
+   "1920-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Kyiv"
+  ],
+  "website": [
+   "http://www.antonov.com/services/antonov-serial-plant?lang=ru"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Antonov_Serial_Production_Plant"
+ },
+ "Q1414290": {
+  "qid": "Q1414290",
+  "label": "Schweizer Aircraft Corporation",
+  "desc": "1939-2012 aircraft manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1939-01-01"
+  ],
+  "dissolved": [
+   "2012-01-01"
+  ],
+  "hq": [
+   "New York City",
+   "Horseheads"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Schweizer_Aircraft"
+ },
+ "Q1419175": {
+  "qid": "Q1419175",
+  "label": "Royal Aircraft Establishment",
+  "desc": "defunct aircraft manufacturer and aerospace research organisation at Farnborough in England, United Kingdom",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1892-01-01"
+  ],
+  "dissolved": [
+   "1991-01-01"
+  ],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Royal_Aircraft_Establishment"
  },
  "Q1426219": {
   "qid": "Q1426219",
@@ -1699,6 +3413,25 @@
   "website": [],
   "article": "https://en.wikipedia.org/wiki/Sopwith_Aviation_Company"
  },
+ "Q1426388": {
+  "qid": "Q1426388",
+  "label": "Glenn L. Martin Company",
+  "desc": "defunct aerospace manufacturer",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1912-01-01"
+  ],
+  "dissolved": [
+   "1961-01-01"
+  ],
+  "hq": [
+   "Baltimore"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Glenn_L._Martin_Company"
+ },
  "Q1428793": {
   "qid": "Q1428793",
   "label": "Sud-Aviation",
@@ -1718,6 +3451,44 @@
   "website": [],
   "article": "https://en.wikipedia.org/wiki/Sud_Aviation"
  },
+ "Q1456679": {
+  "qid": "Q1456679",
+  "label": "Svenska Aero",
+  "desc": "company",
+  "country": [
+   "Sweden"
+  ],
+  "inception": [
+   "1921-09-10"
+  ],
+  "dissolved": [
+   "1932-01-01"
+  ],
+  "hq": [
+   "Lidingö"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Svenska_Aero"
+ },
+ "Q1471748": {
+  "qid": "Q1471748",
+  "label": "SNCAO",
+  "desc": "organization",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1936-01-01"
+  ],
+  "dissolved": [
+   "1941-01-01"
+  ],
+  "hq": [
+   "Saint-Nazaire"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/SNCAO"
+ },
  "Q1476227": {
   "qid": "Q1476227",
   "label": "Nakajima",
@@ -1734,6 +3505,25 @@
   "hq": [],
   "website": [],
   "article": "https://en.wikipedia.org/wiki/Nakajima_Aircraft_Company"
+ },
+ "Q1478657": {
+  "qid": "Q1478657",
+  "label": "Fábrica Argentina de Aviones",
+  "desc": "aircraft manufacturer in Argentina",
+  "country": [
+   "Argentina"
+  ],
+  "inception": [
+   "1927-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Córdoba"
+  ],
+  "website": [
+   "https://www.fadeasa.com.ar/es/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/F%C3%A1brica_Argentina_de_Aviones"
  },
  "Q1501547": {
   "qid": "Q1501547",
@@ -1754,162 +3544,210 @@
   ],
   "article": "https://en.wikipedia.org/wiki/General_Atomics"
  },
- "Q1532217": {
-  "qid": "Q1532217",
-  "label": "Gloster Aircraft Company",
-  "desc": "1917-1963 aircraft manufacturer in England",
-  "country": [
-   "United Kingdom"
-  ],
+ "Q1510005": {
+  "qid": "Q1510005",
+  "label": "Hawker Beechcraft",
+  "desc": "2006-2013 aircraft manufacturer in the United States",
+  "country": [],
   "inception": [
-   "1917-01-01"
+   "2006-01-01"
   ],
   "dissolved": [
-   "1963-01-01"
+   "2013-02-19"
   ],
   "hq": [
-   "Hucclecote"
+   "Kansas",
+   "Wichita"
+  ],
+  "website": [
+   "http://www.hawkerbeechcraft.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Hawker_Beechcraft"
+ },
+ "Q1512172": {
+  "qid": "Q1512172",
+  "label": "Valtion lentokonetehdas",
+  "desc": "former Finnish  aerospace manufacturer",
+  "country": [
+   "Finland"
+  ],
+  "inception": [
+   "1921-01-01"
+  ],
+  "dissolved": [
+   "1951-01-01"
+  ],
+  "hq": [
+   "Tampere"
   ],
   "website": [],
-  "article": "https://en.wikipedia.org/wiki/Gloster_Aircraft_Company"
+  "article": "https://en.wikipedia.org/wiki/Valtion_lentokonetehdas"
  },
- "Q1554299": {
-  "qid": "Q1554299",
-  "label": "Gulfstream Aerospace",
-  "desc": "American business aviation manufacturer",
+ "Q5396": {
+  "qid": "Q5396",
+  "label": "Louis Blériot",
+  "desc": "French aviator, inventor and engineer (1872–1936)",
+  "country": [],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Louis_Bl%C3%A9riot"
+ },
+ "Q7233": {
+  "qid": "Q7233",
+  "label": "Lockheed Corporation",
+  "desc": "1926-1995 aerospace manufacturer in the United States",
   "country": [
    "United States"
   ],
   "inception": [
-   "1929-01-01"
+   "1970-01-01"
   ],
-  "dissolved": [],
+  "dissolved": [
+   "1995-01-01"
+  ],
   "hq": [
-   "Savannah"
+   "Burbank"
   ],
-  "website": [
-   "http://www.gulfstream.com"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Gulfstream_Aerospace"
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Lockheed_Corporation"
  },
- "Q549189": {
-  "qid": "Q549189",
-  "label": "Sikorsky Aircraft Corporation",
-  "desc": "aerospace manufacturer in the United States",
+ "Q7240": {
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "desc": "US aerospace and defense manufacturer",
   "country": [
    "United States"
   ],
   "inception": [
-   "1923-01-01"
+   "1995-01-01"
   ],
   "dissolved": [],
   "hq": [
-   "Connecticut",
-   "Stratford"
+   "Bethesda"
   ],
   "website": [
-   "http://www.sikorsky.com"
+   "https://lockheedmartin.com"
   ],
-  "article": "https://en.wikipedia.org/wiki/Sikorsky_Aircraft"
+  "article": "https://en.wikipedia.org/wiki/Lockheed_Martin"
  },
- "Q560441": {
-  "qid": "Q560441",
-  "label": "Chengdu Aircraft Industry Group",
-  "desc": "company",
-  "country": [
-   "People's Republic of China"
-  ],
-  "inception": [
-   "1958-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Chengdu"
-  ],
-  "website": [
-   "http://cac.avic.com"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Chengdu_Aircraft_Corporation"
- },
- "Q571429": {
-  "qid": "Q571429",
-  "label": "Panavia Aircraft GmbH",
-  "desc": "parent company of the tri-natational consortium building the Panavia Tornado multi-role combat aircraft",
+ "Q155296": {
+  "qid": "Q155296",
+  "label": "Heinkel",
+  "desc": "aircraft manufacturer",
   "country": [
    "Germany"
   ],
   "inception": [
-   "1969-03-26"
+   "1922-01-01"
+  ],
+  "dissolved": [
+   "1965-01-01"
+  ],
+  "hq": [
+   "Warnemünde"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Heinkel"
+ },
+ "Q155573": {
+  "qid": "Q155573",
+  "label": "Airbus Helicopters",
+  "desc": "European helicopter manufacturing and support company",
+  "country": [
+   "France",
+   "Germany"
+  ],
+  "inception": [
+   "1989-11-15",
+   "1992-01-01"
   ],
   "dissolved": [],
   "hq": [
-   "Germany",
-   "Bavaria",
-   "Munich",
-   "Hallbergmoos"
+   "Marignane"
   ],
   "website": [
-   "https://www.panavia.de"
+   "https://www.airbus.com/en/products-services/helicopters"
   ],
-  "article": "https://en.wikipedia.org/wiki/Panavia_Aircraft"
+  "article": "https://en.wikipedia.org/wiki/Airbus_Helicopters"
  },
- "Q613254": {
-  "qid": "Q613254",
-  "label": "Pilatus Aircraft",
-  "desc": "aircraft manufacturer located in Switzerland",
+ "Q155896": {
+  "qid": "Q155896",
+  "label": "Fokker",
+  "desc": "1912-1996 Dutch aircraft manufacturer",
   "country": [
-   "Switzerland"
+   "Netherlands"
+  ],
+  "inception": [
+   "1912-02-22"
+  ],
+  "dissolved": [
+   "1996-03-15"
+  ],
+  "hq": [
+   "Berlin",
+   "Amsterdam"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Fokker"
+ },
+ "Q156644": {
+  "qid": "Q156644",
+  "label": "Raytheon",
+  "desc": "defunct American industrial corporation (1922–2020)",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1922-07-07"
+  ],
+  "dissolved": [
+   "2020-04-03"
+  ],
+  "hq": [
+   "Waltham"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Raytheon"
+ },
+ "Q158276": {
+  "qid": "Q158276",
+  "label": "AEG",
+  "desc": "former German electrical engineering and manufacturing company (1883–1996)",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1883-04-19"
+  ],
+  "dissolved": [
+   "1996-10-02"
+  ],
+  "hq": [
+   "Frankfurt"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/AEG_(German_company)"
+ },
+ "Q639966": {
+  "qid": "Q639966",
+  "label": "Vultee Aircraft",
+  "desc": "1932-1943 aerospace manufacturer in the United States",
+  "country": [
+   "United States"
   ],
   "inception": [
    "1939-01-01"
   ],
-  "dissolved": [],
-  "hq": [
-   "Stans"
-  ],
-  "website": [
-   "http://www.pilatus-aircraft.com/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Pilatus_Aircraft"
- },
- "Q624899": {
-  "qid": "Q624899",
-  "label": "Arado Flugzeugwerke",
-  "desc": "German aircraft manufacturer of military aircraft and seaplanes during the First World War",
-  "country": [
-   "Germany"
-  ],
-  "inception": [
-   "1925-01-01"
-  ],
   "dissolved": [
-   "1945-01-01"
+   "1943-01-01"
   ],
   "hq": [
-   "Berlin",
-   "Rostock"
+   "Downey"
   ],
   "website": [],
-  "article": "https://en.wikipedia.org/wiki/Arado_Flugzeugwerke"
- },
- "Q634227": {
-  "qid": "Q634227",
-  "label": "Beechcraft",
-  "desc": "aircraft manufacturer in the United States",
-  "country": [
-   "United States"
-  ],
-  "inception": [
-   "1932-01-01"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Beech Factory Airport"
-  ],
-  "website": [
-   "http://beechcraft.txtav.com/en"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Beechcraft"
+  "article": "https://en.wikipedia.org/wiki/Vultee_Aircraft"
  },
  "Q641230": {
   "qid": "Q641230",
@@ -1985,6 +3823,42 @@
   ],
   "article": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries"
  },
+ "Q648292": {
+  "qid": "Q648292",
+  "label": "Armstrong Whitworth Aircraft",
+  "desc": "1912-1961 aircraft manufacturer in the United Kingdom",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1912-01-01"
+  ],
+  "dissolved": [
+   "1961-01-01"
+  ],
+  "hq": [
+   "Gosforth"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Armstrong_Whitworth_Aircraft"
+ },
+ "Q649833": {
+  "qid": "Q649833",
+  "label": "Yokosuka Naval Air Technical Arsenal",
+  "desc": "aircraft design, testing & production unit of the Imperial Japanese Navy",
+  "country": [
+   "Japan"
+  ],
+  "inception": [
+   "1932-04-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Yokosuka"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Yokosuka_Naval_Air_Technical_Arsenal"
+ },
  "Q650639": {
   "qid": "Q650639",
   "label": "Aérospatiale",
@@ -2025,10 +3899,146 @@
   "website": [],
   "article": "https://en.wikipedia.org/wiki/Douglas_Aircraft_Company"
  },
- "Q654907": {
-  "qid": "Q654907",
-  "label": "Bristol Aeroplane Company",
-  "desc": "1910-1959 aerospace manufacturer in the United Kingdom",
+ "Q1359377": {
+  "qid": "Q1359377",
+  "label": "Alenia Aeronautica",
+  "desc": "Italian aerospace company (1990–2012)",
+  "country": [
+   "Italy"
+  ],
+  "inception": [
+   "1990-01-01"
+  ],
+  "dissolved": [
+   "2012-01-01"
+  ],
+  "hq": [
+   "Naples"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Alenia_Aeronautica"
+ },
+ "Q1374128": {
+  "qid": "Q1374128",
+  "label": "Xi'an Aircraft Industrial Corporation",
+  "desc": "aerospace manufacturer in China",
+  "country": [
+   "People's Republic of China"
+  ],
+  "inception": [
+   "1958-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Xi'an"
+  ],
+  "website": [
+   "http://www.xac.com.cn/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Xi%27an_Aircraft_Industrial_Corporation"
+ },
+ "Q1393142": {
+  "qid": "Q1393142",
+  "label": "Fairey Aviation Company",
+  "desc": "1915-1977 aerospace and engineering company",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1915-01-01"
+  ],
+  "dissolved": [
+   "1977-01-01"
+  ],
+  "hq": [
+   "Hayes"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Fairey_Aviation_Company"
+ },
+ "Q1411762": {
+  "qid": "Q1411762",
+  "label": "Scaled Composites",
+  "desc": "American aerospace company",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1982-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Mojave"
+  ],
+  "website": [
+   "https://www.scaled.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Scaled_Composites"
+ },
+ "Q1412290": {
+  "qid": "Q1412290",
+  "label": "Ryan Aeronautical",
+  "desc": "American aeronautics company",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1934-01-01"
+  ],
+  "dissolved": [
+   "1969-01-01"
+  ],
+  "hq": [
+   "San Diego"
+  ],
+  "website": [
+   "http://www.ryanaero.org/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Ryan_Aeronautical"
+ },
+ "Q66": {
+  "qid": "Q66",
+  "label": "Boeing",
+  "desc": "American global aerospace and defense corporation",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1916-07-15"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Chicago"
+  ],
+  "website": [
+   "https://boeing.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Boeing"
+ },
+ "Q67": {
+  "qid": "Q67",
+  "label": "Airbus Commercial Aircraft",
+  "desc": "European aircraft manufacturer, subsidiary of Airbus SE",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1969-12-18",
+   "1970-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Blagnac"
+  ],
+  "website": [
+   "https://www.airbus.com/en/products-services/commercial-aircraft"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Airbus_Commercial_Aircraft"
+ },
+ "Q249190": {
+  "qid": "Q249190",
+  "label": "Avro",
+  "desc": "former British aircraft manufacturer",
   "country": [
    "United Kingdom"
   ],
@@ -2036,148 +4046,291 @@
    "1910-01-01"
   ],
   "dissolved": [
-   "1959-01-01"
+   "1963-01-01"
   ],
   "hq": [
-   "Filton"
+   "Manchester"
   ],
   "website": [],
-  "article": "https://en.wikipedia.org/wiki/Bristol_Aeroplane_Company"
+  "article": "https://en.wikipedia.org/wiki/Avro"
  },
- "Q655224": {
-  "qid": "Q655224",
-  "label": "British Aircraft Corporation",
-  "desc": "1960-1977 aerospace manufacturer in the United Kingdom",
+ "Q264346": {
+  "qid": "Q264346",
+  "label": "Aero Boero",
+  "desc": "aircraft manufacturer in Argentina",
   "country": [
-   "United Kingdom"
+   "Argentina"
   ],
   "inception": [
-   "1960-01-01"
-  ],
-  "dissolved": [
-   "1977-04-29"
-  ],
-  "hq": [
-   "London"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/British_Aircraft_Corporation"
- },
- "Q700849": {
-  "qid": "Q700849",
-  "label": "Eurofighter Jagdflugzeug GmbH",
-  "desc": "aerospace manufacturer in Europe",
-  "country": [
-   "Germany"
-  ],
-  "inception": [
-   "1986-01-01"
+   "1956-01-01"
   ],
   "dissolved": [],
   "hq": [
-   "Hallbergmoos"
+   "Morteros"
   ],
-  "website": [
-   "http://www.eurofighter.com"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Eurofighter_GmbH"
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Aero_Boero"
  },
- "Q722976": {
-  "qid": "Q722976",
-  "label": "Antonov Serial Production Plant",
-  "desc": "aircraft manufacturing company",
+ "Q283666": {
+  "qid": "Q283666",
+  "label": "de Havilland Aircraft Company",
+  "desc": "British aircraft manufacturer (1920–1963)",
   "country": [
-   "Soviet Union"
+   "United Kingdom"
   ],
   "inception": [
    "1920-01-01"
   ],
-  "dissolved": [],
+  "dissolved": [
+   "1964-01-01"
+  ],
   "hq": [
-   "Kyiv"
+   "Hertfordshire",
+   "Hatfield"
   ],
-  "website": [
-   "http://www.antonov.com/services/antonov-serial-plant?lang=ru"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Antonov_Serial_Production_Plant"
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/De_Havilland"
  },
- "Q734775": {
-  "qid": "Q734775",
-  "label": "Smolensk Aviation Plant",
-  "desc": "aircraft manufacturer",
+ "Q285246": {
+  "qid": "Q285246",
+  "label": "de Havilland Canada",
+  "desc": "former Canadian aerospace manufacturer",
   "country": [
-   "Russia"
+   "Canada"
   ],
   "inception": [
-   "1926-01-01"
+   "1928-03-05"
   ],
-  "dissolved": [],
+  "dissolved": [
+   "1998-01-01"
+  ],
   "hq": [
-   "Smolensk"
+   "Toronto"
   ],
-  "website": [
-   "http://www.smaz.ru/"
-  ],
-  "article": "https://en.wikipedia.org/wiki/Smolensk_Aviation_Plant"
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/De_Havilland_Canada_(1928%E2%80%931986)"
  },
- "Q739416": {
-  "qid": "Q739416",
-  "label": "BAE Systems",
-  "desc": "defense, security and aerospace company",
-  "country": [
-   "United Kingdom"
-  ],
-  "inception": [
-   "1999-11-30"
-  ],
-  "dissolved": [],
-  "hq": [
-   "Farnborough"
-  ],
-  "website": [
-   "https://www.baesystems.com"
-  ],
-  "article": "https://en.wikipedia.org/wiki/BAE_Systems"
- },
- "Q750141": {
-  "qid": "Q750141",
-  "label": "McDonnell Aircraft Corporation",
-  "desc": "aerospace manufacturer and defense contractor",
+ "Q286133": {
+  "qid": "Q286133",
+  "label": "AAI Corporation",
+  "desc": "aerospace and defense development and manufacturing firm",
   "country": [
    "United States"
   ],
   "inception": [
-   "1939-07-06"
+   "1950-01-01"
   ],
-  "dissolved": [
-   "1967-01-01"
-  ],
+  "dissolved": [],
   "hq": [
-   "St. Louis"
-  ],
-  "website": [],
-  "article": "https://en.wikipedia.org/wiki/McDonnell_Aircraft_Corporation"
- },
- "Q899438": {
-  "qid": "Q899438",
-  "label": "Tashkent Mechanical Plant",
-  "desc": "high-technology company in Uzbekistan",
-  "country": [
-   "Uzbekistan"
-  ],
-  "inception": [
-   "1932-01-01"
-  ],
-  "dissolved": [
-   "2014-01-01"
-  ],
-  "hq": [
-   "Tashkent"
+   "Hunt Valley"
   ],
   "website": [
-   "http://www.tmz.uz"
+   "http://www.textronsystems.com/"
   ],
-  "article": "https://en.wikipedia.org/wiki/Tashkent_Mechanical_Plant"
+  "article": "https://en.wikipedia.org/wiki/AAI_Corporation"
+ },
+ "Q287734": {
+  "qid": "Q287734",
+  "label": "Tbilisi Aircraft Manufacturing",
+  "desc": "aerospace manufacturing",
+  "country": [
+   "Georgia"
+  ],
+  "inception": [
+   "1941-12-12"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Tbilisi"
+  ],
+  "website": [
+   "http://www.tam.ge/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Tbilisi_Aircraft_Manufacturing"
+ },
+ "Q290188": {
+  "qid": "Q290188",
+  "label": "Ansaldo",
+  "desc": "1853-1993 engineering company in Italy",
+  "country": [
+   "Italy"
+  ],
+  "inception": [
+   "1853-01-01"
+  ],
+  "dissolved": [
+   "1993-01-01"
+  ],
+  "hq": [
+   "Genoa"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Ansaldo_(1853%E2%80%931993)"
+ },
+ "Q292622": {
+  "qid": "Q292622",
+  "label": "AGO Flugzeugwerke",
+  "desc": "German aircraft manufacturer",
+  "country": [
+   "German Reich"
+  ],
+  "inception": [
+   "1915-01-01"
+  ],
+  "dissolved": [
+   "1945-01-01"
+  ],
+  "hq": [
+   "Munich"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/AGO_Flugzeugwerke"
+ },
+ "Q292773": {
+  "qid": "Q292773",
+  "label": "Industria Aeronautică Română",
+  "desc": "aircraft manufacturer in Romania",
+  "country": [
+   "Romania"
+  ],
+  "inception": [
+   "1925-11-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Ghimbav"
+  ],
+  "website": [
+   "https://www.iar.ro/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Industria_Aeronautic%C4%83_Rom%C3%A2n%C4%83"
+ },
+ "Q293494": {
+  "qid": "Q293494",
+  "label": "Aerospace Industrial Development Corporation",
+  "desc": "company in Taiwan",
+  "country": [
+   "Taiwan"
+  ],
+  "inception": [
+   "1969-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Taichung"
+  ],
+  "website": [
+   "http://www.aidc.com.tw/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation"
+ },
+ "Q302544": {
+  "qid": "Q302544",
+  "label": "LET Aircraft Industries",
+  "desc": "Czech civil aircraft manufacturer",
+  "country": [
+   "Czech Republic"
+  ],
+  "inception": [
+   "1935-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Kunovice"
+  ],
+  "website": [
+   "http://www.let.cz"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Aircraft_Industries"
+ },
+ "Q308889": {
+  "qid": "Q308889",
+  "label": "Cessna",
+  "desc": "aircraft manufacturing subsidiary of Textron",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1927-01-01"
+  ],
+  "dissolved": [
+   "2014-03-14"
+  ],
+  "hq": [
+   "Wichita"
+  ],
+  "website": [
+   "https://cessna.txtav.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Cessna"
+ },
+ "Q314035": {
+  "qid": "Q314035",
+  "label": "Nikolai Polikarpov",
+  "desc": "Russian and Soviet aerospace engineer (1892-1944)",
+  "country": [],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Nikolai_Polikarpov"
+ },
+ "Q324497": {
+  "qid": "Q324497",
+  "label": "Pfalz-Flugzeugwerke",
+  "desc": "1913-1919 aircraft manufacturer in Germany",
+  "country": [
+   "German Reich"
+  ],
+  "inception": [
+   "1913-06-03"
+  ],
+  "dissolved": [
+   "1919-01-01"
+  ],
+  "hq": [
+   "Speyer"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Pfalz_Flugzeugwerke"
+ },
+ "Q324533": {
+  "qid": "Q324533",
+  "label": "Halberstadt",
+  "desc": "1910s aircraft manufacturer in Germany",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1912-04-01"
+  ],
+  "dissolved": [
+   "1919-01-01"
+  ],
+  "hq": [
+   "Halberstadt"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Halberst%C3%A4dter_Flugzeugwerke"
+ },
+ "Q329953": {
+  "qid": "Q329953",
+  "label": "Northrop Grumman Corporation",
+  "desc": "American aerospace and defense technology corporation",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1994-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Falls Church"
+  ],
+  "website": [
+   "https://www.northropgrumman.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Northrop_Grumman"
  },
  "Q910379": {
   "qid": "Q910379",
@@ -2255,6 +4408,63 @@
   ],
   "article": "https://en.wikipedia.org/wiki/British_Aerospace"
  },
+ "Q919300": {
+  "qid": "Q919300",
+  "label": "AeroVironment",
+  "desc": "Company that designs and manufactures UAVs for U.S. Department of Defense and allied military services",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1971-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Simi Valley"
+  ],
+  "website": [
+   "http://www.avinc.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/AeroVironment"
+ },
+ "Q920568": {
+  "qid": "Q920568",
+  "label": "SOKO",
+  "desc": "Yugoslav aircraft manufacturer",
+  "country": [
+   "Bosnia and Herzegovina"
+  ],
+  "inception": [
+   "1950-01-01"
+  ],
+  "dissolved": [
+   "1990-01-01"
+  ],
+  "hq": [
+   "Mostar"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/SOKO"
+ },
+ "Q920995": {
+  "qid": "Q920995",
+  "label": "Britten-Norman",
+  "desc": "aircraft manufacturer in the United Kingdom",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1954-07-29"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Bembridge"
+  ],
+  "website": [
+   "https://britten-norman.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Britten-Norman"
+ },
  "Q934012": {
   "qid": "Q934012",
   "label": "Piper Aircraft",
@@ -2276,6 +4486,26 @@
   ],
   "article": "https://en.wikipedia.org/wiki/Piper_Aircraft"
  },
+ "Q949211": {
+  "qid": "Q949211",
+  "label": "NPO Lavochkin",
+  "desc": "aircraft design bureau in the Soviet Union and Russia",
+  "country": [
+   "Soviet Union"
+  ],
+  "inception": [
+   "1937-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Khimki"
+  ],
+  "website": [
+   "https://www.laspace.ru/en/",
+   "https://www.laspace.ru/ru/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Lavochkin"
+ },
  "Q950095": {
   "qid": "Q950095",
   "label": "Republic Aviation Corporation",
@@ -2294,6 +4524,29 @@
   ],
   "website": [],
   "article": "https://en.wikipedia.org/wiki/Republic_Aviation"
+ },
+ "Q950693": {
+  "qid": "Q950693",
+  "label": "Potez",
+  "desc": "former French aircraft manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1919-01-01"
+  ],
+  "dissolved": [
+   "1967-01-01"
+  ],
+  "hq": [
+   "Levallois-Perret",
+   "Aubervilliers",
+   "Aire-sur-l'Adour"
+  ],
+  "website": [
+   "http://www.potez.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Potez"
  },
  "Q952062": {
   "qid": "Q952062",
@@ -2314,6 +4567,26 @@
   "website": [],
   "article": "https://en.wikipedia.org/wiki/Hawker_Siddeley"
  },
+ "Q956756": {
+  "qid": "Q956756",
+  "label": "Alenia Aermacchi",
+  "desc": "Italian company active in the aeronautics sector",
+  "country": [
+   "Italy"
+  ],
+  "inception": [
+   "2012-01-01"
+  ],
+  "dissolved": [
+   "2015-12-31"
+  ],
+  "hq": [
+   "Varese",
+   "Venegono Superiore"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Alenia_Aermacchi"
+ },
  "Q965204": {
   "qid": "Q965204",
   "label": "Handley Page",
@@ -2333,6 +4606,1019 @@
   "website": [],
   "article": "https://en.wikipedia.org/wiki/Handley_Page_Limited"
  },
+ "Q965259": {
+  "qid": "Q965259",
+  "label": "PZL",
+  "desc": "defunct Polish aircraft manufacturer",
+  "country": [
+   "Poland"
+  ],
+  "inception": [
+   "1928-01-01"
+  ],
+  "dissolved": [
+   "1939-01-01"
+  ],
+  "hq": [
+   "Warsaw"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Pa%C5%84stwowe_Zak%C5%82ady_Lotnicze"
+ },
+ "Q3052536": {
+  "qid": "Q3052536",
+  "label": "Harbin Aircraft Manufacturing Corporation",
+  "desc": "aerospace manufacturer",
+  "country": [
+   "People's Republic of China"
+  ],
+  "inception": [
+   "1952-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Harbin"
+  ],
+  "website": [
+   "http://www.hafei.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Harbin_Aircraft_Industry_Group"
+ },
+ "Q3071233": {
+  "qid": "Q3071233",
+  "label": "Fiat Aviazione",
+  "desc": "former aerospace manufacturer",
+  "country": [
+   "Italy"
+  ],
+  "inception": [
+   "1908-01-01"
+  ],
+  "dissolved": [
+   "1980-01-01"
+  ],
+  "hq": [
+   "Turin"
+  ],
+  "website": [
+   "http://www.aviogroup.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Fiat_Aviazione"
+ },
+ "Q3085781": {
+  "qid": "Q3085781",
+  "label": "Aeronautics Defense Systems",
+  "desc": "Israeli company specializing in comprehensive defence solutions",
+  "country": [
+   "Israel"
+  ],
+  "inception": [
+   "1997-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Modi'in-Maccabim-Re'ut",
+   "Yavne"
+  ],
+  "website": [
+   "http://www.aeronautics-sys.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Systems"
+ },
+ "Q3100482": {
+  "qid": "Q3100482",
+  "label": "General Aircraft Limited",
+  "desc": "British aircraft manufacturer",
+  "country": [],
+  "inception": [
+   "1931-01-01"
+  ],
+  "dissolved": [
+   "1949-01-01"
+  ],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/General_Aircraft_Limited"
+ },
+ "Q3112810": {
+  "qid": "Q3112810",
+  "label": "Government Aircraft Factories",
+  "desc": "defunct Australien aerospace manufacturer",
+  "country": [
+   "Australia"
+  ],
+  "inception": [
+   "1939-01-01"
+  ],
+  "dissolved": [
+   "1987-01-01"
+  ],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Government_Aircraft_Factories"
+ },
+ "Q3125008": {
+  "qid": "Q3125008",
+  "label": "Westland Helicopters",
+  "desc": "1961-2000 aerospace company in the United Kingdom",
+  "country": [],
+  "inception": [
+   "1961-01-01"
+  ],
+  "dissolved": [
+   "2000-01-01"
+  ],
+  "hq": [
+   "Yeovil"
+  ],
+  "website": [
+   "http://www.agustawestland.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Westland_Helicopters"
+ },
+ "Q3153611": {
+  "qid": "Q3153611",
+  "label": "Interstate Aircraft and Engineering Corporation",
+  "desc": "1937-1945 aircraft manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Interstate_Aircraft"
+ },
+ "Q3193532": {
+  "qid": "Q3193532",
+  "label": "Karo Aviacijos Tiekimo Skyrius",
+  "desc": "Lithuanian aircraft manufacturer",
+  "country": [
+   "Lithuania"
+  ],
+  "inception": [
+   "1988-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Kaunas"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Karo_aviacijos_tiekimo_skyrius"
+ },
+ "Q3309310": {
+  "qid": "Q3309310",
+  "label": "Michel Colomban",
+  "desc": "French aerospace engineer",
+  "country": [],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Michel_Colomban"
+ },
+ "Q3339626": {
+  "qid": "Q3339626",
+  "label": "China National Aero-Technology Import & Export Corporation",
+  "desc": "military equipment and construction company",
+  "country": [
+   "People's Republic of China"
+  ],
+  "inception": [
+   "1979-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Yizhuang"
+  ],
+  "website": [
+   "https://www.catic.cn"
+  ],
+  "article": "https://en.wikipedia.org/wiki/China_National_Aero-Technology_Import_%26_Export_Corporation"
+ },
+ "Q3382220": {
+  "qid": "Q3382220",
+  "label": "Piasecki Aircraft Corporation",
+  "desc": "helicopter manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1940-01-01"
+  ],
+  "dissolved": [],
+  "hq": [],
+  "website": [
+   "http://www.piasecki.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Piasecki_Aircraft"
+ },
+ "Q3459037": {
+  "qid": "Q3459037",
+  "label": "Fratelli Nardi",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "Italy",
+   "Kingdom of Italy"
+  ],
+  "inception": [
+   "1935-01-01"
+  ],
+  "dissolved": [
+   "1971-01-01"
+  ],
+  "hq": [
+   "Milan"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Fratelli_Nardi"
+ },
+ "Q3459511": {
+  "qid": "Q3459511",
+  "label": "Société d'Etudes Aéronautiques",
+  "desc": "early French military aircraft manufacturer",
+  "country": [],
+  "inception": [
+   "1916-01-01"
+  ],
+  "dissolved": [
+   "1919-01-01"
+  ],
+  "hq": [
+   "Suresnes"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_d%27%C3%89tudes_A%C3%A9ronautiques"
+ },
+ "Q3488532": {
+  "qid": "Q3488532",
+  "label": "SNCAM",
+  "desc": "French aircraft manufacturer",
+  "country": [],
+  "inception": [
+   "1937-01-01"
+  ],
+  "dissolved": [
+   "1941-01-01"
+  ],
+  "hq": [
+   "Toulouse"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/SNCAM"
+ },
+ "Q3543800": {
+  "qid": "Q3543800",
+  "label": "KhAZ",
+  "desc": "Ukrainian aircraft manufacturing company",
+  "country": [
+   "Ukraine"
+  ],
+  "inception": [
+   "1926-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Kharkiv"
+  ],
+  "website": [
+   "http://www.ksamc.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Kharkiv_State_Aircraft_Manufacturing_Company"
+ },
+ "Q3655754": {
+  "qid": "Q3655754",
+  "label": "Cantieri Aeronautici e Navali Triestini",
+  "desc": "aircraft manufacturer and naval yard",
+  "country": [
+   "Kingdom of Italy"
+  ],
+  "inception": [
+   "1907-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Monfalcone"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Cantieri_Aeronautici_e_Navali_Triestini"
+ },
+ "Q7034277": {
+  "qid": "Q7034277",
+  "label": "Nihon Aircraft Manufacturing Corporation",
+  "desc": "manufacturer of Japan's civilian airliner YS-11",
+  "country": [
+   "Japan"
+  ],
+  "inception": [
+   "1957-01-01"
+  ],
+  "dissolved": [
+   "1983-03-23"
+  ],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Nihon_Aircraft_Manufacturing_Corporation"
+ },
+ "Q7217236": {
+  "qid": "Q7217236",
+  "label": "Hansa-Brandenburg",
+  "desc": "1914-1919 aircraft manufacturer",
+  "country": [
+   "German Reich"
+  ],
+  "inception": [
+   "1914-01-01"
+  ],
+  "dissolved": [
+   "1919-01-01"
+  ],
+  "hq": [
+   "Hamburg",
+   "Brandenburg an der Havel",
+   "German Empire"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Hansa-Brandenburg"
+ },
+ "Q7459931": {
+  "qid": "Q7459931",
+  "label": "Shaanxi Aircraft Corporation",
+  "desc": "Chinese aircraft manufacturer",
+  "country": [
+   "People's Republic of China"
+  ],
+  "inception": [
+   "1969-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Hanzhong"
+  ],
+  "website": [
+   "http://www.shanfei.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Shaanxi_Aircraft_Corporation"
+ },
+ "Q8072872": {
+  "qid": "Q8072872",
+  "label": "Zivko Aeronautics",
+  "desc": "American aeronautics manufacturer",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1987-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Guthrie"
+  ],
+  "website": [
+   "http://www.zivko.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Zivko_Aeronautics"
+ },
+ "Q11083177": {
+  "qid": "Q11083177",
+  "label": "Skunk Works",
+  "desc": "aircraft design facility operated by Lockheed Martin",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1943-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Palmdale"
+  ],
+  "website": [
+   "https://lockheedmartin.com/en-us/who-we-are/business-areas/aeronautics/skunkworks.html"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Skunk_Works"
+ },
+ "Q11253118": {
+  "qid": "Q11253118",
+  "label": "Petlyakov",
+  "desc": "Russian aircraft design bureau",
+  "country": [
+   "Soviet Union"
+  ],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Petlyakov"
+ },
+ "Q11294875": {
+  "qid": "Q11294875",
+  "label": "Kayaba",
+  "desc": "Japanese automotive company",
+  "country": [
+   "Japan"
+  ],
+  "inception": [
+   "1919-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Tokyo"
+  ],
+  "website": [
+   "http://www.kyb.co.jp/english"
+  ],
+  "article": "https://en.wikipedia.org/wiki/KYB_Corporation"
+ },
+ "Q13220673": {
+  "qid": "Q13220673",
+  "label": "Vickers",
+  "desc": "famous name in British engineering that existed through many companies",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1828-01-01"
+  ],
+  "dissolved": [
+   "1999-01-01"
+  ],
+  "hq": [
+   "Barrow-in-Furness"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Vickers"
+ },
+ "Q16912022": {
+  "qid": "Q16912022",
+  "label": "Hanriot",
+  "desc": "French aircraft manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1907-01-01"
+  ],
+  "dissolved": [
+   "1936-01-01"
+  ],
+  "hq": [
+   "Bétheny"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Hanriot"
+ },
+ "Q19909340": {
+  "qid": "Q19909340",
+  "label": "ZALA Aero",
+  "desc": "Russian company specialising in UAV development",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "2003-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Izhevsk"
+  ],
+  "website": [
+   "http://zala.aero/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/ZALA_Aero_Group"
+ },
+ "Q24039775": {
+  "qid": "Q24039775",
+  "label": "Boom Technology",
+  "desc": "American startup supersonic aircraft company",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "2014-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Centennial"
+  ],
+  "website": [
+   "https://boomsupersonic.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Boom_Technology"
+ },
+ "Q135991328": {
+  "qid": "Q135991328",
+  "label": "Fire Point",
+  "desc": "Ukrainian defence technology company",
+  "country": [
+   "Ukraine"
+  ],
+  "inception": [
+   "2022-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Kyiv"
+  ],
+  "website": [
+   "https://firepoint.technology/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Fire_Point_(Ukrainian_firm)"
+ },
+ "Q333498": {
+  "qid": "Q333498",
+  "label": "Bombardier",
+  "desc": "aerospace and transportation manufacturer in Canada",
+  "country": [
+   "Canada"
+  ],
+  "inception": [
+   "1942-01-29"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Dorval"
+  ],
+  "website": [
+   "https://www.bombardier.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Bombardier_Inc."
+ },
+ "Q333780": {
+  "qid": "Q333780",
+  "label": "Yakovlev",
+  "desc": "aerospace manufacturer in Russia",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1934-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Moscow"
+  ],
+  "website": [
+   "http://www.yak.ru"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Yakovlev"
+ },
+ "Q348607": {
+  "qid": "Q348607",
+  "label": "Adam Aircraft Industries",
+  "desc": "1998-2009 aircraft manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1998-01-01"
+  ],
+  "dissolved": [
+   "2009-01-01"
+  ],
+  "hq": [
+   "Centennial"
+  ],
+  "website": [
+   "http://www.adamaircraft.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Adam_Aircraft_Industries"
+ },
+ "Q355427": {
+  "qid": "Q355427",
+  "label": "Darzhavna Aeroplanna Rabotilnitsa",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "Bulgaria"
+  ],
+  "inception": [
+   "1924-01-01"
+  ],
+  "dissolved": [
+   "1954-01-01"
+  ],
+  "hq": [
+   "Bozhurishte"
+  ],
+  "website": [
+   "http://www.aeroplanesdar.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Darzhavna_Aeroplanna_Rabotilnitsa"
+ },
+ "Q357095": {
+  "qid": "Q357095",
+  "label": "Hindustan Aeronautics Limited",
+  "desc": "Indian public sector aerospace manufacturer",
+  "country": [
+   "India"
+  ],
+  "inception": [
+   "1940-12-23"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Bengaluru"
+  ],
+  "website": [
+   "https://hal-india.co.in/",
+   "https://hal-india.co.in/hindi/index.aspx"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Hindustan_Aeronautics_Limited"
+ },
+ "Q374451": {
+  "qid": "Q374451",
+  "label": "Boeing Rotorcraft Systems",
+  "desc": "1960-2008 helicopter manufacturing subsidiary of The Boeing Company",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1960-01-01"
+  ],
+  "dissolved": [
+   "2008-01-01"
+  ],
+  "hq": [
+   "United States"
+  ],
+  "website": [
+   "https://www.boeing.com/defense/rotorcraft"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Boeing_Rotorcraft_Systems"
+ },
+ "Q381202": {
+  "qid": "Q381202",
+  "label": "AERO Vodochody Aerospace",
+  "desc": "company in the Czech Republic",
+  "country": [
+   "Czech Republic"
+  ],
+  "inception": [
+   "2011-12-15"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Odolena Voda"
+  ],
+  "website": [
+   "http://www.aero.cz/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Aero_Vodochody"
+ },
+ "Q381279": {
+  "qid": "Q381279",
+  "label": "Aero Commander",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1944-01-01"
+  ],
+  "dissolved": [
+   "1986-01-01"
+  ],
+  "hq": [
+   "Culver City"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Aero_Commander"
+ },
+ "Q392438": {
+  "qid": "Q392438",
+  "label": "Ulan-Ude Aviation Plant",
+  "desc": "Russian joint-stock company specializing in aircraft manufacturing",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1939-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Ulan-Ude"
+  ],
+  "website": [
+   "http://www.russianhelicopters.aero/ru/uuaz/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Ulan-Ude_Aviation_Plant"
+ },
+ "Q392451": {
+  "qid": "Q392451",
+  "label": "Voronezh Aircraft Production Association",
+  "desc": "Aircraft manufacturing company in Voronezh, Russia",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1932-03-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Voronezh"
+  ],
+  "website": [
+   "http://www.vaso.ru"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Voronezh_Aircraft_Production_Association"
+ },
+ "Q398845": {
+  "qid": "Q398845",
+  "label": "Agusta",
+  "desc": "1908-2000 aerospace manufacturer in Italy",
+  "country": [
+   "Italy"
+  ],
+  "inception": [
+   "1908-01-01"
+  ],
+  "dissolved": [
+   "2000-01-01"
+  ],
+  "hq": [
+   "Samarate"
+  ],
+  "website": [
+   "https://www.leonardo.com/it/home"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Agusta"
+ },
+ "Q398878": {
+  "qid": "Q398878",
+  "label": "AgustaWestland",
+  "desc": "2000-2015 helicopter manufacturer in Europe",
+  "country": [
+   "Italy"
+  ],
+  "inception": [
+   "2000-01-01"
+  ],
+  "dissolved": [
+   "2015-12-31"
+  ],
+  "hq": [
+   "Rome",
+   "Samarate"
+  ],
+  "website": [
+   "https://helicopters.leonardo.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/AgustaWestland"
+ },
+ "Q400153": {
+  "qid": "Q400153",
+  "label": "PZL Mielec",
+  "desc": "aerospace manufacturer",
+  "country": [
+   "Poland"
+  ],
+  "inception": [
+   "1939-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Mielec"
+  ],
+  "website": [
+   "http://www.pzlmielec.com.pl/",
+   "http://www.pzlmielec.com.pl/en/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/PZL_Mielec"
+ },
+ "Q409101": {
+  "qid": "Q409101",
+  "label": "Airspeed Ltd.",
+  "desc": "defunct British aircraft manufacturer",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1931-01-01"
+  ],
+  "dissolved": [
+   "1951-01-01"
+  ],
+  "hq": [
+   "Portsmouth"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Airspeed_Ltd."
+ },
+ "Q420842": {
+  "qid": "Q420842",
+  "label": "Yakovlev Corporation",
+  "desc": "Russian aircraft manufacturer",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1932-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Irkutsk"
+  ],
+  "website": [
+   "http://www.irkut.com/en/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Yakovlev_Corporation"
+ },
+ "Q420843": {
+  "qid": "Q420843",
+  "label": "Komsomolsk-on-Amur Aircraft Production Association",
+  "desc": "aerospace manufacturer",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1927-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Komsomolsk-on-Amur"
+  ],
+  "website": [
+   "http://www.knaapo.ru/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Komsomolsk-on-Amur_Aircraft_Plant"
+ },
+ "Q421005": {
+  "qid": "Q421005",
+  "label": "Novosibirsk Aircraft Production Association",
+  "desc": "company",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1931-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Novosibirsk"
+  ],
+  "website": [
+   "http://www.napo.ru/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Novosibirsk_Aircraft_Production_Association_Plant"
+ },
+ "Q429877": {
+  "qid": "Q429877",
+  "label": "Canadair",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "Canada"
+  ],
+  "inception": [
+   "1944-01-01"
+  ],
+  "dissolved": [
+   "1986-01-01"
+  ],
+  "hq": [
+   "Montreal"
+  ],
+  "website": [
+   "http://www.bombardier.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Canadair"
+ },
+ "Q450785": {
+  "qid": "Q450785",
+  "label": "Folland Aircraft",
+  "desc": "British aircraft manufacturing company",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1936-01-01"
+  ],
+  "dissolved": [
+   "1963-01-01"
+  ],
+  "hq": [
+   "Hamble-le-Rice"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Folland_Aircraft"
+ },
+ "Q459083": {
+  "qid": "Q459083",
+  "label": "ATR",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1982-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Blagnac",
+   "Tunis–Carthage International Airport"
+  ],
+  "website": [
+   "https://www.atr-aircraft.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/ATR_(aircraft_manufacturer)"
+ },
+ "Q460487": {
+  "qid": "Q460487",
+  "label": "Dassault Aviation",
+  "desc": "aerospace manufacturer in France",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1929-01-01",
+   "1971-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Paris"
+  ],
+  "website": [
+   "https://www.dassault-aviation.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Dassault_Aviation"
+ },
+ "Q463261": {
+  "qid": "Q463261",
+  "label": "Grumman",
+  "desc": "1929-1994 aerospace manufacturer",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1929-12-06"
+  ],
+  "dissolved": [
+   "1994-01-01"
+  ],
+  "hq": [
+   "Bethpage"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Grumman"
+ },
+ "Q966562": {
+  "qid": "Q966562",
+  "label": "Cirrus Aircraft Corporation",
+  "desc": "aircraft manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1984-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Duluth"
+  ],
+  "website": [
+   "http://www.cirrusaircraft.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Cirrus_Aircraft"
+ },
+ "Q967620": {
+  "qid": "Q967620",
+  "label": "TRW Inc.",
+  "desc": "American corporation involved in mainly aerospace, electronics, automotive, and credit reporting, etc.",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1901-01-01"
+  ],
+  "dissolved": [
+   "2002-01-01"
+  ],
+  "hq": [
+   "Euclid"
+  ],
+  "website": [
+   "http://www.trw.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/TRW_Inc."
+ },
+ "Q994221": {
+  "qid": "Q994221",
+  "label": "Hongdu",
+  "desc": "aerospace manufacturer (permanently closed. Entire area, including runway, turned into HongDu Park)",
+  "country": [
+   "People's Republic of China"
+  ],
+  "inception": [
+   "1951-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Nanchang"
+  ],
+  "website": [
+   "https://www.hongdu.com.cn/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Hongdu"
+ },
  "Q1032384": {
   "qid": "Q1032384",
   "label": "Canadian Vickers",
@@ -2351,6 +5637,63 @@
   ],
   "website": [],
   "article": "https://en.wikipedia.org/wiki/Canadian_Vickers"
+ },
+ "Q1051297": {
+  "qid": "Q1051297",
+  "label": "Subaru Corporation",
+  "desc": "Japanese multinational automotive company",
+  "country": [
+   "Japan"
+  ],
+  "inception": [
+   "1953-07-15"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Shibuya"
+  ],
+  "website": [
+   "http://www.subaru.co.jp"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Subaru_Corporation"
+ },
+ "Q1051494": {
+  "qid": "Q1051494",
+  "label": "Caudron",
+  "desc": "French plane construction company",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1909-01-01"
+  ],
+  "dissolved": [
+   "1933-01-01"
+  ],
+  "hq": [
+   "Issy-les-Moulineaux"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Caudron"
+ },
+ "Q1062038": {
+  "qid": "Q1062038",
+  "label": "Changhe Aircraft Industries Corporation",
+  "desc": "company",
+  "country": [
+   "People's Republic of China"
+  ],
+  "inception": [
+   "1969-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Jingdezhen"
+  ],
+  "website": [
+   "http://www.changhe.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Changhe_Aircraft_Industries_Corporation"
  },
  "Q1105851": {
   "qid": "Q1105851",
@@ -2391,6 +5734,42 @@
   ],
   "article": "https://en.wikipedia.org/wiki/Comac"
  },
+ "Q1116315": {
+  "qid": "Q1116315",
+  "label": "Commonwealth Aircraft Corporation",
+  "desc": "defunct aerospace manufacturer in Australia",
+  "country": [],
+  "inception": [
+   "1936-10-17"
+  ],
+  "dissolved": [
+   "2000-01-01"
+  ],
+  "hq": [
+   "Port Melbourne"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Commonwealth_Aircraft_Corporation"
+ },
+ "Q1127527": {
+  "qid": "Q1127527",
+  "label": "Consolidated Aircraft",
+  "desc": "1923-1943 aircraft manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1923-01-01"
+  ],
+  "dissolved": [
+   "1943-01-01"
+  ],
+  "hq": [
+   "San Diego"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Consolidated_Aircraft"
+ },
  "Q1128353": {
   "qid": "Q1128353",
   "label": "Airbus Defence and Space S.A.",
@@ -2408,6 +5787,801 @@
   "website": [],
   "article": "https://en.wikipedia.org/wiki/CASA_(aircraft_manufacturer)"
  },
+ "Q1136226": {
+  "qid": "Q1136226",
+  "label": "United Aircraft Corporation",
+  "desc": "public joint-stock company uniting the largest aircraft building enterprises of Russia",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "2006-02-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Moscow"
+  ],
+  "website": [
+   "http://www.uacrussia.ru"
+  ],
+  "article": "https://en.wikipedia.org/wiki/United_Aircraft_Corporation"
+ },
+ "Q1136766": {
+  "qid": "Q1136766",
+  "label": "Fairchild",
+  "desc": "1925-2003 aerospace manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1925-01-01"
+  ],
+  "dissolved": [
+   "2003-01-01"
+  ],
+  "hq": [
+   "San Antonio"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Fairchild_Aircraft"
+ },
+ "Q1138291": {
+  "qid": "Q1138291",
+  "label": "Curtiss-Wright",
+  "desc": "aircraft manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1929-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Charlotte"
+  ],
+  "website": [
+   "https://www.curtisswright.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Curtiss-Wright"
+ },
+ "Q1145694": {
+  "qid": "Q1145694",
+  "label": "Curtiss",
+  "desc": "1916–1929 aircraft manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1916-01-01"
+  ],
+  "dissolved": [
+   "1929-01-01"
+  ],
+  "hq": [
+   "Buffalo"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Curtiss_Aeroplane_and_Motor_Company"
+ },
+ "Q1187008": {
+  "qid": "Q1187008",
+  "label": "Denel",
+  "desc": "armaments manufacturer from South Africa",
+  "country": [
+   "South Africa"
+  ],
+  "inception": [
+   "1991-01-01",
+   "1992-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Centurion",
+   "Irene"
+  ],
+  "website": [
+   "https://www.denel.co.za/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Denel"
+ },
+ "Q1197016": {
+  "qid": "Q1197016",
+  "label": "Khrunichev State Research and Production Space Center",
+  "desc": "Moscow-based producer of spacecraft and space-launch systems",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1916-04-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Moscow"
+  ],
+  "website": [
+   "http://www.khrunichev.ru/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Khrunichev_State_Research_and_Production_Space_Center"
+ },
+ "Q1197161": {
+  "qid": "Q1197161",
+  "label": "Valmet",
+  "desc": "Finnish company",
+  "country": [
+   "Finland"
+  ],
+  "inception": [
+   "1951-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Espoo"
+  ],
+  "website": [
+   "https://www.valmet.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Valmet"
+ },
+ "Q1231877": {
+  "qid": "Q1231877",
+  "label": "Nieuport",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1908-01-01"
+  ],
+  "dissolved": [
+   "1937-01-01"
+  ],
+  "hq": [
+   "Suresnes"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Nieuport"
+ },
+ "Q1238270": {
+  "qid": "Q1238270",
+  "label": "Letov",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "Czech Republic"
+  ],
+  "inception": [
+   "1918-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Prague"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Letov_Kbely"
+ },
+ "Q1251550": {
+  "qid": "Q1251550",
+  "label": "Rogožarski",
+  "desc": "aviation plant of the Kingdom of Yugoslavia",
+  "country": [],
+  "inception": [
+   "1923-01-01"
+  ],
+  "dissolved": [
+   "1945-01-01"
+  ],
+  "hq": [
+   "Belgrade"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Rogo%C5%BEarski"
+ },
+ "Q1275307": {
+  "qid": "Q1275307",
+  "label": "ENAER",
+  "desc": "aerospace manufacturer in Chile",
+  "country": [
+   "Chile"
+  ],
+  "inception": [
+   "1930-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "El Bosque Airport"
+  ],
+  "website": [
+   "http://www.enaer.cl"
+  ],
+  "article": "https://en.wikipedia.org/wiki/ENAER"
+ },
+ "Q1316794": {
+  "qid": "Q1316794",
+  "label": "SNCASE",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1941-01-01"
+  ],
+  "dissolved": [
+   "1957-03-01"
+  ],
+  "hq": [
+   "Toulouse"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/SNCASE"
+ },
+ "Q1325369": {
+  "qid": "Q1325369",
+  "label": "Elbit Systems Ltd.",
+  "desc": "Israel-based defense electronics company",
+  "country": [
+   "Israel"
+  ],
+  "inception": [
+   "1966-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Haifa"
+  ],
+  "website": [
+   "https://www.elbitsystems.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Elbit_Systems"
+ },
+ "Q466871": {
+  "qid": "Q466871",
+  "label": "Siemens-Schuckert",
+  "desc": "business",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1903-04-01"
+  ],
+  "dissolved": [
+   "1966-10-01"
+  ],
+  "hq": [
+   "Berlin",
+   "Erlangen",
+   "Himbeerpalast"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Siemens-Schuckert"
+ },
+ "Q469704": {
+  "qid": "Q469704",
+  "label": "Siebel",
+  "desc": "German aircraft manufacturer",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1937-01-01"
+  ],
+  "dissolved": [
+   "1946-01-01"
+  ],
+  "hq": [
+   "Halle (Saale)"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Siebel"
+ },
+ "Q471915": {
+  "qid": "Q471915",
+  "label": "LWS",
+  "desc": "Polish aircraft manufacturer, 1936-1939",
+  "country": [
+   "Poland"
+  ],
+  "inception": [
+   "1936-01-01"
+  ],
+  "dissolved": [
+   "1939-01-01"
+  ],
+  "hq": [
+   "Lublin"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Lubelska_Wytw%C3%B3rnia_Samolot%C3%B3w"
+ },
+ "Q476992": {
+  "qid": "Q476992",
+  "label": "Aviatik",
+  "desc": "defunct aircraft manufacturer",
+  "country": [
+   "German Empire"
+  ],
+  "inception": [
+   "1910-01-01"
+  ],
+  "dissolved": [
+   "1920-01-01"
+  ],
+  "hq": [
+   "Leipzig",
+   "Freiburg im Breisgau",
+   "Mulhouse"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Aviatik"
+ },
+ "Q477532": {
+  "qid": "Q477532",
+  "label": "Hunting Aircraft",
+  "desc": "British aircraft manufacturer",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1933-01-01"
+  ],
+  "dissolved": [
+   "1959-01-01"
+  ],
+  "hq": [
+   "Luton"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Hunting_Aircraft"
+ },
+ "Q488470": {
+  "qid": "Q488470",
+  "label": "Korea Aerospace Industries",
+  "desc": "aerospace manufacturer in south korea",
+  "country": [
+   "South Korea"
+  ],
+  "inception": [
+   "1999-10-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Sacheon"
+  ],
+  "website": [
+   "https://www.koreaaero.com/EN/",
+   "https://www.koreaaero.com/KO/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Korea_Aerospace_Industries"
+ },
+ "Q502940": {
+  "qid": "Q502940",
+  "label": "General Dynamics",
+  "desc": "American aerospace and defense manufacturing conglomerate",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1952-02-21"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Reston"
+  ],
+  "website": [
+   "https://www.gd.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/General_Dynamics"
+ },
+ "Q507437": {
+  "qid": "Q507437",
+  "label": "OKB",
+  "desc": "type of closed research institutions in the Soviet Union",
+  "country": [
+   "Soviet Union"
+  ],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/OKB"
+ },
+ "Q508423": {
+  "qid": "Q508423",
+  "label": "Aeroprakt",
+  "desc": "aircraft manufacturer in Ukraine",
+  "country": [
+   "Ukraine"
+  ],
+  "inception": [
+   "1991-01-01",
+   "1991-12-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Kyiv"
+  ],
+  "website": [
+   "http://aeroprakt.kiev.ua/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Aeroprakt"
+ },
+ "Q513834": {
+  "qid": "Q513834",
+  "label": "Deutsche Forschungsanstalt für Segelflug",
+  "desc": "1933-1945 glider manufacturer",
+  "country": [],
+  "inception": [
+   "1933-01-01"
+  ],
+  "dissolved": [
+   "1945-01-01"
+  ],
+  "hq": [
+   "Darmstadt"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Deutsche_Forschungsanstalt_f%C3%BCr_Segelflug"
+ },
+ "Q517841": {
+  "qid": "Q517841",
+  "label": "Vereinigte Flugtechnische Werke",
+  "desc": "1961-1981 aerospace manufacturer in West Germany",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1961-01-01",
+   "1964-01-01"
+  ],
+  "dissolved": [
+   "1981-01-01"
+  ],
+  "hq": [
+   "Bremen"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Vereinigte_Flugtechnische_Werke"
+ },
+ "Q519560": {
+  "qid": "Q519560",
+  "label": "North American Aviation",
+  "desc": "former aerospace manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1928-12-06"
+  ],
+  "dissolved": [
+   "1967-09-22"
+  ],
+  "hq": [
+   "Los Angeles"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/North_American_Aviation"
+ },
+ "Q520263": {
+  "qid": "Q520263",
+  "label": "Farman Aviation Works",
+  "desc": "French manufacturer of aircraft and cars",
+  "country": [
+   "France"
+  ],
+  "inception": [
+   "1908-01-01"
+  ],
+  "dissolved": [
+   "1936-01-01"
+  ],
+  "hq": [
+   "Châteaufort"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Farman_Aviation_Works"
+ },
+ "Q530465": {
+  "qid": "Q530465",
+  "label": "Luft-Fahrzeug-Gesellschaft",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1908-01-01"
+  ],
+  "dissolved": [
+   "1925-01-01"
+  ],
+  "hq": [
+   "Charlottenburg",
+   "Bitterfeld"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Luft-Fahrzeug-Gesellschaft"
+ },
+ "Q547503": {
+  "qid": "Q547503",
+  "label": "SIAI-Marchetti",
+  "desc": "1915-1983 aircraft manufacturer in Italy",
+  "country": [
+   "Italy"
+  ],
+  "inception": [
+   "1915-01-01"
+  ],
+  "dissolved": [
+   "1983-01-01"
+  ],
+  "hq": [
+   "Sesto Calende"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/SIAI-Marchetti"
+ },
+ "Q548341": {
+  "qid": "Q548341",
+  "label": "Piasecki Helicopter Corporation",
+  "desc": "1940-1960 helicopter manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1940-01-01"
+  ],
+  "dissolved": [
+   "1960-01-01"
+  ],
+  "hq": [
+   "Philadelphia"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Piasecki_Helicopter"
+ },
+ "Q549189": {
+  "qid": "Q549189",
+  "label": "Sikorsky Aircraft Corporation",
+  "desc": "aerospace manufacturer in the United States",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1923-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Connecticut",
+   "Stratford"
+  ],
+  "website": [
+   "http://www.sikorsky.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Sikorsky_Aircraft"
+ },
+ "Q549204": {
+  "qid": "Q549204",
+  "label": "Podlaska Wytwórnia Samolotów",
+  "desc": "Polish aviation factory from 1923-1939",
+  "country": [
+   "Poland"
+  ],
+  "inception": [
+   "1923-11-09"
+  ],
+  "dissolved": [
+   "1939-01-01"
+  ],
+  "hq": [
+   "Biała Podlaska"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Podlaska_Wytw%C3%B3rnia_Samolot%C3%B3w"
+ },
+ "Q560441": {
+  "qid": "Q560441",
+  "label": "Chengdu Aircraft Industry Group",
+  "desc": "company",
+  "country": [
+   "People's Republic of China"
+  ],
+  "inception": [
+   "1958-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Chengdu"
+  ],
+  "website": [
+   "http://cac.avic.com"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Chengdu_Aircraft_Corporation"
+ },
+ "Q561036": {
+  "qid": "Q561036",
+  "label": "Grob Aircraft",
+  "desc": "German aircraft manufacturer",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1971-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Tussenhausen"
+  ],
+  "website": [
+   "http://www.grob-aircraft.com/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Grob_Aircraft"
+ },
+ "Q565047": {
+  "qid": "Q565047",
+  "label": "Hamburger Flugzeugbau",
+  "desc": "former company specialising in aerospace manufacture",
+  "country": [
+   "Germany",
+   "German Reich"
+  ],
+  "inception": [
+   "1933-01-01",
+   "1945-01-01",
+   "1956-10-10"
+  ],
+  "dissolved": [
+   "1969-01-01"
+  ],
+  "hq": [
+   "Finkenwerder"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Hamburger_Flugzeugbau"
+ },
+ "Q565053": {
+  "qid": "Q565053",
+  "label": "Bücker Flugzeugbau",
+  "desc": "Defunct German aircraft manufacturing company",
+  "country": [
+   "Nazi Germany"
+  ],
+  "inception": [
+   "1933-01-01"
+  ],
+  "dissolved": [
+   "1945-01-01"
+  ],
+  "hq": [
+   "Rangsdorf"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/B%C3%BCcker_Flugzeugbau"
+ },
+ "Q565371": {
+  "qid": "Q565371",
+  "label": "Alexander Schleicher GmbH & Co",
+  "desc": "sailplane manufacturer in Germany",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1927-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Poppenhausen (Wasserkuppe)"
+  ],
+  "website": [
+   "http://www.alexander-schleicher.de/"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Alexander_Schleicher_GmbH_%26_Co"
+ },
+ "Q571429": {
+  "qid": "Q571429",
+  "label": "Panavia Aircraft GmbH",
+  "desc": "parent company of the tri-natational consortium building the Panavia Tornado multi-role combat aircraft",
+  "country": [
+   "Germany"
+  ],
+  "inception": [
+   "1969-03-26"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Germany",
+   "Bavaria",
+   "Munich",
+   "Hallbergmoos"
+  ],
+  "website": [
+   "https://www.panavia.de"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Panavia_Aircraft"
+ },
+ "Q577703": {
+  "qid": "Q577703",
+  "label": "Atlas",
+  "desc": "1965-1992 aerospace manufacturer in South Africa",
+  "country": [
+   "South Africa"
+  ],
+  "inception": [
+   "1965-01-01"
+  ],
+  "dissolved": [
+   "1992-01-01"
+  ],
+  "hq": [],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Atlas_Aircraft_Corporation"
+ },
+ "Q586346": {
+  "qid": "Q586346",
+  "label": "Westland Aircraft",
+  "desc": "British aircraft manufacturer",
+  "country": [
+   "United Kingdom"
+  ],
+  "inception": [
+   "1935-01-01"
+  ],
+  "dissolved": [
+   "2000-01-01"
+  ],
+  "hq": [
+   "Yeovil"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Westland_Aircraft"
+ },
+ "Q597271": {
+  "qid": "Q597271",
+  "label": "Stampe et Vertongen",
+  "desc": "aerospace manufacturer",
+  "country": [],
+  "inception": [
+   "1922-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Antwerp"
+  ],
+  "website": [],
+  "article": "https://en.wikipedia.org/wiki/Stampe_et_Vertongen"
+ },
+ "Q1633689": {
+  "qid": "Q1633689",
+  "label": "Rutan Aircraft Factory",
+  "desc": "American aircraft developer and manufacturer",
+  "country": [
+   "United States"
+  ],
+  "inception": [
+   "1974-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Mojave"
+  ],
+  "website": [],
+  "article": ""
+ },
+ "Q1703413": {
+  "qid": "Q1703413",
+  "label": "Progress (aviation plant, Arseniev)",
+  "desc": "aviation plant in Arsenyev (Russia)",
+  "country": [
+   "Russia"
+  ],
+  "inception": [
+   "1936-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Arsenyev"
+  ],
+  "website": [
+   "http://www.russianhelicopters.aero/ru/"
+  ],
+  "article": ""
+ },
  "Q1713670": {
   "qid": "Q1713670",
   "label": "Junkers Motorenbau und Junkers Flugzeugwerk",
@@ -2423,6 +6597,38 @@
   ],
   "hq": [
    "Dessau"
+  ],
+  "website": [],
+  "article": ""
+ },
+ "Q2089637": {
+  "qid": "Q2089637",
+  "label": "Phönix",
+  "desc": "Defunct Austro-Hungarian aircraft manufacturer",
+  "country": [
+   "Austria"
+  ],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": ""
+ },
+ "Q3600915": {
+  "qid": "Q3600915",
+  "label": "AER",
+  "desc": "1915-1919 aircraft manufacturer in Italy",
+  "country": [
+   "Italy"
+  ],
+  "inception": [
+   "1915-02-01"
+  ],
+  "dissolved": [
+   "1919-02-01"
+  ],
+  "hq": [
+   "Orbassano"
   ],
   "website": [],
   "article": ""
@@ -2466,6 +6672,99 @@
   ],
   "article": ""
  },
+ "Q4528804": {
+  "qid": "Q4528804",
+  "label": "Aleksei Shcherbakov",
+  "desc": "",
+  "country": [],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": ""
+ },
+ "Q5960340": {
+  "qid": "Q5960340",
+  "label": "Nippon Kokusai Koku Kogyo",
+  "desc": "former Japanese airplane manufacturer",
+  "country": [],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": ""
+ },
+ "Q18199169": {
+  "qid": "Q18199169",
+  "label": "Noorduyn Norseman Aircraft",
+  "desc": "1953-1959 aircraft manufacturer in Canada",
+  "country": [
+   "Canada"
+  ],
+  "inception": [
+   "1953-01-01"
+  ],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": ""
+ },
+ "Q21014437": {
+  "qid": "Q21014437",
+  "label": "Flugzeug-Union Süd",
+  "desc": "aircraft manufacturer",
+  "country": [
+   "West Germany"
+  ],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": ""
+ },
+ "Q30259937": {
+  "qid": "Q30259937",
+  "label": "Prox Dynamics (Norway)",
+  "desc": "company in Asker, Norway",
+  "country": [
+   "Norway"
+  ],
+  "inception": [
+   "2007-01-01"
+  ],
+  "dissolved": [],
+  "hq": [
+   "Asker"
+  ],
+  "website": [
+   "http://www.proxdynamics.com/"
+  ],
+  "article": ""
+ },
+ "Q38075627": {
+  "qid": "Q38075627",
+  "label": "Klemming",
+  "desc": "family name",
+  "country": [],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": ""
+ },
+ "Q47490908": {
+  "qid": "Q47490908",
+  "label": "Avions Fournier",
+  "desc": "former aircraft manufacturer",
+  "country": [
+   "France"
+  ],
+  "inception": [],
+  "dissolved": [],
+  "hq": [],
+  "website": [],
+  "article": ""
+ },
  "Q55525588": {
   "qid": "Q55525588",
   "label": "Airbus Canada",
@@ -2481,6 +6780,23 @@
    "Mirabel"
   ],
   "website": [],
+  "article": ""
+ },
+ "Q111265299": {
+  "qid": "Q111265299",
+  "label": "DeViRo",
+  "desc": "Ukrainian UAV manufacturer",
+  "country": [
+   "Ukraine"
+  ],
+  "inception": [
+   "2014-01-01"
+  ],
+  "dissolved": [],
+  "hq": [],
+  "website": [
+   "https://deviro.ua"
+  ],
   "article": ""
  },
  "Q134432346": {
