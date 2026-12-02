@@ -251,17 +251,43 @@
     inp.value = st.q;
     function keep() { var p = new URLSearchParams(); p.set("country", st.cc); if (st.kind !== "LM") p.set("kind", st.kind); if (st.q) p.set("q", st.q); history.replaceState(null, "", location.pathname + "?" + p); }
     function fmt(n) { return n === "" || n == null ? "" : Number(n).toLocaleString("en-US"); }
+    // The picture on top of each card: the airport's own photograph from Wikimedia Commons (rows [14] path, [15] credit,
+    // [16] file, from tools/airport_photos.py), or else a satellite view of the field: USGS imagery in the United States
+    // (public domain), Sentinel-2 cloudless 2016 by EOX elsewhere (CC BY 4.0), a 3 x 3 block of tiles centred on the airport.
+    var US_IMG = { US: 1, PR: 1, VI: 1 };
+    function aerial(a) {
+      var us = US_IMG[st.cc], z = us ? ({ L: 14, M: 15 }[a[1]] || 16) : ({ L: 13 }[a[1]] || 14);
+      var n = Math.pow(2, z), x = (a[4] + 180) / 360 * n, lat = a[3] * Math.PI / 180, y = (1 - Math.log(Math.tan(lat) + 1 / Math.cos(lat)) / Math.PI) / 2 * n;
+      var tx = Math.floor(x), ty = Math.floor(y), ox = (x - tx) * 256, oy = (y - ty) * 256, t = "";
+      for (var dy = -1; dy <= 1; dy++) for (var dx = -1; dx <= 1; dx++) {
+        var X = ((tx + dx) % n + n) % n, Y = ty + dy; if (Y < 0 || Y >= n) continue;
+        var src = us ? "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/" + z + "/" + Y + "/" + X
+                     : "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/" + z + "/" + Y + "/" + X + ".jpg";
+        t += '<img src="' + src + '" alt="" loading="lazy" decoding="async" width="256" height="256" style="left:' + (dx * 256 - ox).toFixed(0) + "px;top:" + (dy * 256 - oy).toFixed(0) + 'px">';
+      }
+      return '<figure class="oh-ap-pic oh-ap-sat"><div class="oh-ap-tiles" aria-hidden="true">' + t + '</div><span class="oh-ap-pin" aria-hidden="true"></span>' +
+        '<figcaption>Satellite view · ' + (us ? '<a href="https://www.usgs.gov/programs/national-geospatial-program/national-map" target="_blank" rel="noopener">USGS</a>'
+          : '<a href="https://s2maps.eu" target="_blank" rel="noopener">Sentinel-2 cloudless 2016 by EOX</a>, CC BY 4.0') + "</figcaption></figure>";
+    }
+    function pic(a) {
+      if (!a[14]) return aerial(a);
+      return '<figure class="oh-ap-pic"><img src="https://upload.wikimedia.org/wikipedia/commons/' + esc(a[14]) + '" alt="' + esc(a[2]) + '" loading="lazy" decoding="async">' +
+        '<figcaption><a href="https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(String(a[16]).replace(/ /g, "_")) + '" target="_blank" rel="noopener">' + esc(a[15]) + "</a></figcaption></figure>";
+    }
     function card(a) {
+      return '<article class="oh-ap-item">' + pic(a) + '<div class="oh-ap-body">' + text(a) + "</div></article>";
+    }
+    function text(a) {
       var codes = [a[0], a[8]].filter(Boolean).join(" · ");
       var rw = a[10] ? fmt(a[10]) + " ft (" + Math.round(a[10] * 0.3048).toLocaleString("en-US") + " m)" + (a[11] ? ", " + a[11] : "") : "";
-      return '<article class="oh-ap-item"><p class="oh-ap-kind">' + esc(KIND[a[1]]) + (a[9] ? " · scheduled flights" : "") + "</p><h3>" + esc(a[2]) + "</h3>" +
+      return '<p class="oh-ap-kind">' + esc(KIND[a[1]]) + (a[9] ? " · scheduled flights" : "") + "</p><h3>" + esc(a[2]) + "</h3>" +
         '<p class="oh-ap-where">' + esc([a[6], a[7]].filter(Boolean).join(", ")) + (codes ? ' <span class="oh-ap-codes">' + esc(codes) + "</span>" : "") + "</p><dl>" +
         (rw ? "<div><dt>Longest runway</dt><dd>" + esc(rw) + "</dd></div>" : "") + (a[12] ? "<div><dt>Runways</dt><dd>" + esc(a[12]) + "</dd></div>" : "") +
         (a[5] !== "" ? "<div><dt>Elevation</dt><dd>" + fmt(a[5]) + " ft (" + Math.round(a[5] * 0.3048).toLocaleString("en-US") + " m)</dd></div>" : "") + "</dl>" +
         '<p class="oh-ap-links"><a href="' + esc(link("air-traffic")) + "?at=" + a[3] + "," + a[4] + ',10">Watch the traffic here</a> · ' +
         '<a href="https://www.openstreetmap.org/?mlat=' + a[3] + "&mlon=" + a[4] + "#map=13/" + a[3] + "/" + a[4] + '" target="_blank" rel="noopener">Map</a>' +
         (a[13] ? ' · <a href="' + esc(a[13]) + '" target="_blank" rel="noopener">Wikipedia</a>' : "") +
-        ' · <a href="https://ourairports.com/airports/' + encodeURIComponent(a[0]) + '/" target="_blank" rel="noopener">OurAirports</a></p></article>';
+        ' · <a href="https://ourairports.com/airports/' + encodeURIComponent(a[0]) + '/" target="_blank" rel="noopener">OurAirports</a></p>';
     }
     function draw(reset) {
       if (reset) shown = 40;
