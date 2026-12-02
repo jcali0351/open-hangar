@@ -283,7 +283,7 @@ body .bottom .made { color: #93A1B0; }
 
 /* ===================== THE FLIGHT DECK MENU (one-word links; header menu "Only the links below" in the CMS) =====================
    Wide screens: tracked capitals in the heading face, a gold underline that slides in on hover and stays under the current
-   page, a gold "Live" pill with a pulsing green dot. Below 1240px: a Menu button opening a panel of tiles. */
+   page, a gold "Live" pill with a pulsing green dot. Below 1400px: a Menu button opening a panel of tiles. */
 body .top.tc-header { background: linear-gradient(180deg, #23436B 0%, var(--oh-navy) 100%); box-shadow: inset 0 -1px 0 rgba(196,163,90,.55), 0 10px 26px -18px rgba(0,0,0,.7); }
 .top-in { min-height: 80px; }
 .top .menu { gap: 2px; }
@@ -301,12 +301,12 @@ body .top .menu a.tc-cta::after, body .top .menu a.btn::after { display: none; }
 body .top .menu a.tc-cta::before, body .top .menu a.btn::before { width: 8px; height: 8px; background: #23B26D; box-shadow: 0 0 0 0 rgba(35,178,109,.6); animation: oh-live 1.8s ease-out infinite; }
 body .top .menu a.tc-cta:hover, body .top .menu a.btn:hover { transform: translateY(-1px); background: linear-gradient(180deg, #E2C67F, #CFAE62); box-shadow: 0 10px 20px -8px rgba(196,163,90,.95), inset 0 1px 0 rgba(255,255,255,.4); }
 @keyframes oh-live { 0% { box-shadow: 0 0 0 0 rgba(35,178,109,.65); } 70% { box-shadow: 0 0 0 8px rgba(35,178,109,0); } 100% { box-shadow: 0 0 0 0 rgba(35,178,109,0); } }
-@media (min-width: 1101px) and (max-width: 1240px) {   /* the Menu button takes over a little earlier, so the links never wrap */
+@media (min-width: 1101px) and (max-width: 1400px) {   /* the Menu button takes over a little earlier, so the links never wrap */
   .menu-btn { display: block; }
   .top .menu { display: none; }
   .top .menu.open, .menu-btn[aria-expanded="true"] + .menu { display: grid; }
 }
-@media (max-width: 1240px) {
+@media (max-width: 1400px) {
   .menu-btn { display: inline-flex !important; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35); color: #fff;
     font-family: var(--font-head, Oswald, sans-serif); text-transform: uppercase; letter-spacing: .14em; font-size: .8rem; background: rgba(255,255,255,.06); }
   .menu-btn::before { content: ""; width: 16px; height: 10px; background: linear-gradient(#fff, #fff) top / 100% 2px no-repeat, linear-gradient(#fff, #fff) center / 100% 2px no-repeat, linear-gradient(#fff, #fff) bottom / 100% 2px no-repeat; }
