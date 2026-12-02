@@ -20,7 +20,8 @@
     throw new Error(method + " " + url + " failed");
   }
   const pool = async (items, n, fn) => { let i = 0; await Promise.all(Array.from({ length: n }, async () => { while (i < items.length) { const k = i++; try { await fn(items[k]); } catch (e) { say("error: " + e.message); } } })); };
-  const raw = async (p) => { const r = await fetch(O.raw + p, { cache: "no-store" }); if (!r.ok) throw new Error(p + " " + r.status); return r; };
+  // files come from O.raw (a raw.githubusercontent.com commit), or through O.get(path) -> Response (the local bridge)
+  const raw = async (p) => { const r = O.get ? await O.get(p) : await fetch(O.raw + p, { cache: "no-store" }); if (!r.ok) throw new Error(p + " " + r.status); return r; };
   const nb = (type, data) => ({ id: Math.random().toString(16).slice(2, 10), type, data });
   const fmt = (n) => Number(n).toLocaleString("en-US");
 
