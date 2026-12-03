@@ -150,7 +150,7 @@ body .tw-entry-grid > .oh-car { min-width: 0; }
 .oh-cmp-pick select { font: inherit; padding: 9px 10px; border: 2px solid var(--oh-line); border-radius: 3px; background: #fff; min-width: min(320px, 100%); flex: 1; }
 .oh-swap { font-size: 1.3rem; width: 42px; height: 42px; border: 1px solid var(--oh-line); border-radius: 50%; background: var(--oh-cream); cursor: pointer; }
 .oh-cmp-heads { display: grid; grid-template-columns: 20% 40% 40%; margin-bottom: 8px; }
-.oh-cmp-heads > .oh-cmp-head { padding: 0 8px 0 14px; }
+.oh-cmp-heads > .oh-cmp-head { padding: 0 8px 0 4px; }   /* the photos sit 4px inside their column (were 14px) */
 .oh-cmp-head img, .oh-cmp-nopic { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 3px; display: block; background: #E7E3DA; }
 .oh-cmp-nopic { display: grid; place-items: center; color: var(--oh-al); font-size: .9rem; }
 .oh-cmp-head h3 { margin: 10px 0 2px; font-size: 1.25rem; }
