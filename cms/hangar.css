@@ -21,7 +21,7 @@ body .tw-flight-map .fm-full { --fm-h: calc(100vh - 150px); }
 
 /* header: insignia navy, white logo, quiet menu with a gold underline */
 body .style-bold .top, body .top.tc-header { background: var(--oh-navy); border-bottom: 0; box-shadow: 0 1px 0 rgba(255,255,255,.06), 0 6px 18px -12px rgba(0,0,0,.5); }
-.top .brand img { height: 48px; width: auto; max-width: none; display: block; padding: 20px; box-sizing: content-box; }   /* the wide light Open Hangar logo (20% smaller than 60px, 20px all around) */
+.top .brand img { height: 48px; width: auto; max-width: none; display: block; padding: 26px 20px 26px 0; box-sizing: content-box; }   /* the wide light Open Hangar logo (20% smaller than 60px; flush left, roomy above and below) */
 @media (max-width: 700px) { .top .brand img { height: 37px; } }
 .top-in { min-height: 72px; }
 .menu a { color: #E8EDF2; font-weight: 600; letter-spacing: .02em; padding: 26px 11px; border-bottom: 3px solid transparent; font-size: .93rem; }
