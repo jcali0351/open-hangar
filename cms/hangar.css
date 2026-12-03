@@ -156,7 +156,7 @@ body .tw-entry-grid > .oh-car { min-width: 0; }
 .oh-cmp-head h3 { margin: 10px 0 2px; font-size: 1.25rem; }
 .oh-cmp-head h3 a { text-decoration: none; color: var(--oh-ink); }
 .oh-cmp-credit { margin: 0; font-size: .76rem; color: #61676D; }
-.oh-cmp-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--oh-line); table-layout: fixed; }
+.oh-cmp-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--oh-line); table-layout: auto; }   /* auto: with the header row hidden, a fixed layout ignored the 20/40/40 widths and split the columns evenly, out of line with the photos above */
 .oh-cmp-table thead { display: none; }
 .oh-cmp-table th, .oh-cmp-table td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #EEE9DF; vertical-align: top; font-variant-numeric: tabular-nums; }
 .oh-cmp-table th[scope="row"] { width: 20%; background: var(--oh-cream); font-size: .85rem; letter-spacing: .03em; color: var(--oh-navy); }
