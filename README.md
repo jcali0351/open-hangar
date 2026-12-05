@@ -16,6 +16,15 @@ the data, the photos and the scripts that build the site.
 - The live air traffic map is the CMS's "Live air traffic map" block (platform/cms/widgets/flight_map.py in the
   tenshisystemsengineering repository), fed by adsb.lol (ODbL) and the OpenSky Network.
 
+## Discovery features
+
+`python tools/features.py` builds `data/features/`: aircraft of the day, the size-to-scale outlines, the quiz, the records wall,
+family trees (Wikidata P279, P144, P155, P156), manufacturer timelines and company history, where a preserved example is
+recorded, and the airport list for spotter mode. `cms/hangar.js` (sections 7-13) draws them; `tools/cms_features.js` installs
+them in the CMS (template files, pages, the homepage block, the footer link). The Wikidata pulls behind them are in
+`data/wd/lineage_raw.txt`, `data/wd/airframes.json` and `data/wd/maker_links.json`. Cockpit and engine photos are read live
+from Wikimedia Commons on each type page; the live counts use the site's own flight map service.
+
 ## Rebuild
 
     python tools/photos.py "<Aircraft Photos folder>"    # web copies + data/photos.json
