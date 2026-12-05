@@ -1,0 +1,15 @@
+# Open Hangar: the aircraft shop's server. Deploy: npx.cmd wrangler deploy (from this folder). Secrets: docs/SHOP_SETUP.md.
+name = "openhangar-shop"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "openhangar-shop"
+database_id = "40cb09c4-f9eb-409e-8259-f9a4211b2f11"
+
+# [vars]
+# STORE_CONFIRM = "auto"   # send paid orders straight to production at Printful (default: drafts you confirm)
+# STRIPE_TAX = "0"         # turn Stripe Tax off
+# MAIL_FROM = "Open Hangar <shop@openhangar.tenshisystems.com>"   # a sender on a domain verified in Resend
