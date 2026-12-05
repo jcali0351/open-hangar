@@ -751,8 +751,8 @@
       var subs = ((j.query && j.query.categorymembers) || []).map(function (c) { return c.title; });
       return Promise.all(PARTS.map(function (pt) {
         var sub = subs.filter(function (s) { return pt[1].test(s) && !/model|replica|simulator|mock/i.test(s); })[0];
-        var q = sub ? filesFrom({ generator: "categorymembers", gcmtitle: sub, gcmtype: "file", gcmlimit: 8 })
-                    : filesFrom({ generator: "search", gsrnamespace: 6, gsrlimit: 8, gsrsearch: 'intitle:"' + title.replace(/"/g, "") + '" intitle:' + pt[2] });
+        var search = function () { return filesFrom({ generator: "search", gsrnamespace: 6, gsrlimit: 8, gsrsearch: 'intitle:"' + title.replace(/"/g, "") + '" intitle:' + pt[2] }); };
+        var q = sub ? filesFrom({ generator: "categorymembers", gcmtitle: sub, gcmtype: "file", gcmlimit: 8 }).then(function (fs) { return fs.length ? fs : search(); }) : search();
         return q.then(function (fs) { return { h: pt[0], files: fs.slice(0, 6), more: sub ? "https://commons.wikimedia.org/wiki/" + encodeURIComponent(sub.replace(/ /g, "_")) : "" }; }).catch(function () { return { h: pt[0], files: [] }; });
       }));
     }).then(function (sets) {
