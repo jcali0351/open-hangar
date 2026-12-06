@@ -28,7 +28,7 @@ const WALL = "https://openhangar-shop.jcali0351.workers.dev";
 const KINDS = { shirt: 1, mug: 1, mugdark: 1, magnet: 1, poster: 1, wide: 1, cover: 1 };
 const H = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const rand = (n) => [...crypto.getRandomValues(new Uint8Array(n))].map((b) => b.toString(16).padStart(2, "0")).join("");
-const ART_V = "3";   // bump when the artwork changes, so the year-long cache of print files starts afresh
+const ART_V = "4";   // bump when the artwork changes, so the year-long cache of print files starts afresh
 
 // the photo line art (tools/store/photo_trace.py): one JSON per design in the repository, read once and kept in memory.
 // Only designs with a trace are sold: every product is drawn from a real photograph of that very thing.

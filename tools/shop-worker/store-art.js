@@ -636,7 +636,7 @@ function makeArt(FONT) {
   }
   // the spec table stacked in a column (blueprint style): label above a big value
   function specColumn(pen, b, x, y0, step, size, L, A, maxW) {
-    cells(b).forEach(function (cell, i) {
+    cells(b).filter(function (c) { return c[1] && c[1] !== "-"; }).forEach(function (cell, i) {
       pen.text(cell[0], x, y0 + i * step, size * 0.36, { track: 0.3, c: L });
       pen.text(cell[1], x, y0 + i * step + size * 1.4, size, { track: 0.06, c: A, max: maxW, w: size * 0.095 });
     });
@@ -722,7 +722,7 @@ function makeArt(FONT) {
           pen.text(drawingNo(b), W - 220, 290, 56, { anchor: "end", track: 0.2, c: C.paleBlue });
           frontView(pen, b, { x: 240, y: 380, w: 760, h: 800 }, { c: C.paleBlue, w: 7, fill: C.navy });
           pen.text(CUR ? "" : "FRONT VIEW", 620, 1250, 42, { anchor: "middle", track: 0.3, c: C.paleBlue });
-          cells(b).forEach(function (cell, i) { var cx = 1140 + i * 640; pen.text(cell[0], cx, 640, 46, { track: 0.3, c: C.paleBlue }); pen.text(cell[1], cx, 820, 110, { track: 0.06, c: "#FFFFFF", max: 590, w: 12 }); });
+          cells(b).filter(function (c) { return c[1] && c[1] !== "-"; }).forEach(function (cell, i) { var cx = 1140 + i * 640; pen.text(cell[0], cx, 640, 46, { track: 0.3, c: C.paleBlue }); pen.text(cell[1], cx, 820, 110, { track: 0.06, c: "#FFFFFF", max: 590, w: 12 }); });
           pen.line(1140, 960, 3000, 960, 4, C.paleBlue);
           var gw = T({ x: 240, y: 1320, w: 2760, h: 560 }, C.paleBlue, 8, 3, C.navy);
           corners(pen, 200, 1290, 2840, gw.bottom - 1290 + 40, 70, C.paleBlue, 4);
