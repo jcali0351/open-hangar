@@ -4,7 +4,7 @@
      window.SHOPUP = { raw: "https://raw.githubusercontent.com/jcali0351/<repo>/<commit>/", site: 60, tpl: "open-hangar",
                        tag: "OH-SHOP", js: "cms/shop.js", css: "cms/shop.css", art: "cms/shop-art.js", dir: "shop" };
      eval(await (await fetch(SHOPUP.raw + "tools/cms_shop_update.js")).text())
-   tag is the block's marker: "XX-SHOP" for /* XX-SHOP START */ … /* XX-SHOP END */, or "OBSTO" for /* OBSTO-START */ ….
+   tag is the block's marker: "XX-SHOP" for the XX-SHOP START / END comments, or "OBSTO" for OBSTO-START / OBSTO-END.
    Progress: window.SHOPUP_LOG; window.SHOPUP_DONE turns true at the end. */
 (async () => {
   const O = Object.assign({ deploy: true }, window.SHOPUP || {});
