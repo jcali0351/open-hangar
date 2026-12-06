@@ -42,7 +42,7 @@
 
   var KIND_LABEL = { tee: "T-shirts", hoodie: "Hoodies", mug: "Mugs", "mug-black": "Black mugs", ornament: "Ornaments", sticker: "Stickers", magnet: "Magnets", poster: "Posters", framed: "Framed posters", canvas: "Canvas prints", puzzle: "Puzzles", calendar: "2027 calendar" };
   var STYLE_LABEL = { blueprint: "Blueprint", line: "Line drawing", badge: "Badge" };
-  var FORM_GROUPS = [["", "Every kind"], ["airliner", "Airliners"], ["military", "Military jets"], ["historic", "Historic and warbirds"], ["heli", "Helicopters"], ["ga", "General aviation"], ["business", "Business and utility"], ["transport", "Military transport"], ["experimental", "Experimental and unmanned"]];
+  var FORM_GROUPS = [["", "Every kind"], ["airliner", "Airliners"], ["military", "Military jets"], ["historic", "Historic and warbirds"], ["transport", "Military transport"]];
   function inGroup(c, g) { return !g || c[10] === g; }
   // a catalogue row: [key, name, form, year, flags, top speed, maker, country, page, role, category, length, wingspan]
   function planeOf(c) { return { key: c[0], name: c[1], form: c[2], year: c[3], flags: c[4], speed: c[5], maker: c[6], country: c[7], page: c[8], role: c[9], cat: c[10], len: c[11], span: c[12] }; }
@@ -147,11 +147,11 @@
   function shop(box) {
     var q = new URLSearchParams(location.search);
     var st = { p: q.get("p") || "tee", s: q.get("s") || "", g: q.get("type") || "", q: q.get("q") || "", n: 24 };
-    box.innerHTML = '<div class="ohs-sh-hero"><div><p class="ohs-lf-k">The hangar shop</p><h2>Wear the aircraft you love.</h2><p>T-shirts, hoodies, mugs, magnets, stickers, ornaments, posters, canvas prints and jigsaw puzzles of 582 aircraft, from the F-117 and the SR-71 to the 707, the F-14 and the Ju 87, each traced in clean ink lines from a real photograph of that very aircraft, with the photographer credited on every piece. Printed to order and shipped to your door.</p>' +
+    box.innerHTML = '<div class="ohs-sh-hero"><div><p class="ohs-lf-k">The hangar shop</p><h2>Wear the aircraft you love.</h2><p>T-shirts, hoodies, mugs, magnets, stickers, ornaments, posters, canvas prints and jigsaw puzzles of 18 hand-picked aircraft, from the 727 and the TriStar to the F-14, the Phantom and the Mosquito, each traced in clean ink lines from a real photograph of that very aircraft and checked by hand, with the photographer credited on every piece. More are added as each one passes. Printed to order and shipped to your door.</p>' +
       '<ul class="ohs-sh-usp"><li>🖨 Printed when you order, nothing sits in a warehouse</li><li>🚚 Ships worldwide in about a week</li><li>📷 Traced from real photographs, in three styles</li></ul></div><div class="ohs-sh-hero-pic"></div></div>' +
       '<p class="ohs-sh-closed" hidden>🚧 The shop opens very soon. Browse and fill your cart; checkout switches on shortly.</p>' +
       '<div class="ohs-sh-bar"><div class="ohs-sh-tabs" role="tablist">' + Object.keys(KIND_LABEL).map(function (k) { return '<button type="button" role="tab" data-p="' + k + '" aria-selected="' + (k === st.p) + '">' + KIND_LABEL[k] + "</button>"; }).join("") + "</div>" +
-      '<div class="ohs-sh-f"><input type="search" class="ohs-cw-q ohs-sh-q" placeholder="Search 582 aircraft" value="' + esc(st.q) + '" aria-label="Search aircraft">' +
+      '<div class="ohs-sh-f"><input type="search" class="ohs-cw-q ohs-sh-q" placeholder="Search the aircraft" value="' + esc(st.q) + '" aria-label="Search aircraft">' +
       '<select class="ohs-sh-s" aria-label="Style"><option value="">Every style</option>' + Object.keys(STYLE_LABEL).map(function (s) { return '<option value="' + s + '"' + (s === st.s ? " selected" : "") + ">" + STYLE_LABEL[s] + "</option>"; }).join("") + "</select>" +
       '<select class="ohs-sh-g" aria-label="Kind of aircraft">' + FORM_GROUPS.map(function (g) { return '<option value="' + g[0] + '"' + (g[0] === st.g ? " selected" : "") + ">" + g[1] + "</option>"; }).join("") + "</select></div></div>" +
       '<p class="ohs-small ohs-sh-n"></p><div class="ohs-sh-grid"><p class="ohs-small">Loading the shop…</p></div><p class="ohs-sh-more-p"><button type="button" class="ohs-fan-cancel ohs-sh-more" hidden>Show more</button></p>' +
@@ -220,7 +220,7 @@
         '<p class="ohs-pd-msg" role="status"></p><div class="ohs-pd-blurb"></div>' +
         '<ul class="ohs-pd-facts"></ul><p class="ohs-small"><a class="ohs-pd-file" target="_blank" rel="noopener">See the print file</a> · Traced from a real photograph by Open Hangar. Printed and shipped to order by Printful, usually within 2 to 7 working days.</p></div></div>' +
         '<section><h2>More for the ' + esc(b.name) + '</h2><div class="ohs-sh-grid ohs-pd-more"></div></section>' +
-        '<section class="ohs-pd-other"><h2>Another aircraft?</h2><input type="search" class="ohs-cw-q ohs-pd-q" placeholder="Search 582 aircraft" aria-label="Search aircraft"><div class="ohs-pd-res"></div></section>';
+        '<section class="ohs-pd-other"><h2>Another aircraft?</h2><input type="search" class="ohs-cw-q ohs-pd-q" placeholder="Search the aircraft" aria-label="Search aircraft"><div class="ohs-pd-res"></div></section>';
       var A = D.art;
       function P() { return prod(D, st.p); }
       function variants() { var p = P(); if (p.colors) { var col = p.colors.filter(function (x) { return x.name === st.c; })[0] || p.colors[0]; st.c = col.name; return col.sizes; } return p.variants; }

@@ -324,6 +324,10 @@ def traced(key):
 
 def only_traced(cat):
     out = [c for c in cat if traced(c[0])]
+    cf = os.path.join(ROOT, "data", "site", "store", "curated.json")   # the designs checked one by one at full size
+    if os.path.exists(cf):
+        cur = json.load(open(cf, encoding="utf-8"))
+        out = [c for c in out if c[0] == "logo" or c[0] in cur]
     print("photo line art:", len(out), "of", len(cat))
     return out
 
@@ -355,7 +359,7 @@ if __name__ == "__main__":
     from collections import Counter
     print("catalog:", len(cat), Counter(c[2] for c in cat).most_common())
     if "--no-printful" not in sys.argv:
-        pr = products()
+        pr = [p for p in products() if p["id"] != "calendar" or len(CALENDAR) >= 12]
         json.dump(pr, open(os.path.join(OUT, "products.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         print("products:", [(p["id"], len(p.get("variants") or p.get("colors"))) for p in pr])
     modules(font)
