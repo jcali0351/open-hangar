@@ -608,15 +608,15 @@ function makeArt(FONT) {
   function placeText(b) { return [b.maker, b.country].filter(Boolean).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(", ").toUpperCase(); }
   function kmh(b) { return b.speed ? b.speed + " KM/H" : ""; }
   function meters(v) { return (Math.round(v * 10) / 10) + " M"; }
-  function hero(b) { return kmh(b) || (b.span ? "SPAN " + meters(b.span) : "") || (b.year ? String(b.year) : ""); }
-  function builtBy(b) { return b.maker ? "BUILT BY " + b.maker.toUpperCase() : ""; }
+  function hero(b) { return kmh(b) || (b.span ? "SPAN " + meters(b.span) : ""); }
+  function builtBy(b) { return b.maker && placeText(b).indexOf(b.maker.toUpperCase()) < 0 ? "BUILT BY " + b.maker.toUpperCase() : ""; }
   function drawingNo(b) { return "OH-" + (hash(b.key || b.name) % 1679616).toString(36).toUpperCase().padStart(4, "0"); }
   function dimLabel(b) {
-    if (b.len) { var ft = b.len * 3.2808; return "LENGTH " + meters(b.len) + "  ·  " + Math.floor(ft) + " FT " + Math.round((ft % 1) * 12) + " IN"; }
-    return b.speed ? "TOP SPEED " + b.speed + " KM/H  ·  " + Math.round(b.speed / 1.852) + " KNOTS" : "GENERAL ARRANGEMENT, NOT TO SCALE";
+    if (b.len) { var ft = b.len * 3.2808; return "LENGTH " + meters(b.len) + "  /  " + Math.floor(ft) + " FT " + Math.round((ft % 1) * 12) + " IN"; }
+    return b.speed ? "TOP SPEED " + b.speed + " KM/H  /  " + Math.round(b.speed / 1.852) + " KNOTS" : "GENERAL ARRANGEMENT, NOT TO SCALE";
   }
   function cells(b) {
-    var c = [["TYPE", (LABEL[b.form] || "Aircraft").toUpperCase()], ["FIRST FLIGHT", b.year ? String(b.year) : "-"]];
+    var c = [["TYPE", kind(b).toUpperCase()], ["FIRST FLIGHT", b.year ? String(b.year) : "-"]];
     c.push(b.speed ? ["TOP SPEED", kmh(b)] : b.span ? ["WINGSPAN", meters(b.span)] : ["COUNTRY", (b.country || "-").toUpperCase()]);
     return c;
   }
@@ -653,12 +653,12 @@ function makeArt(FONT) {
     pen.arcText(b.year ? "FIRST FLIGHT " + b.year : "OPEN HANGAR", cx, cy, R * 0.846, R * 0.07, { bottom: true, track: 0.22, c: knock, maxAngle: PI * 0.55, w: R * 0.01 });
     pen.star(cx - R * 0.89, cy + R * 0.01, R * 0.05, knock); pen.star(cx + R * 0.89, cy + R * 0.01, R * 0.05, knock);
     var hn = hero(b);
-    if (hn) pen.text(hn, cx, cy - inner * 0.34, inner * 0.17, { anchor: "middle", track: 0.08, c: accent, max: inner * 1.15, w: R * 0.014 });
-    pen.line(cx - inner * 0.3, cy - inner * 0.24, cx + inner * 0.3, cy - inner * 0.24, R * 0.006, accent);
+    if (hn) { pen.text(hn, cx, cy - inner * 0.34, inner * 0.17, { anchor: "middle", track: 0.08, c: accent, max: inner * 1.15, w: R * 0.014 });
+      pen.line(cx - inner * 0.3, cy - inner * 0.24, cx + inner * 0.3, cy - inner * 0.24, R * 0.006, accent); }
     drawPlane(pen, b, { x: cx - inner * 0.84, y: cy - inner * 0.17, w: inner * 1.68, h: inner * 0.7 }, { c: ink, w: R * 0.0075, detail: 1, fill: o.disc || knock });
-    var pt = placeText(b);
-    if (pt) pen.text(pt, cx, cy + inner * 0.68, R * 0.05, { anchor: "middle", track: 0.18, c: ink, max: inner * 1.0, w: R * 0.0045 });
-    pen.line(cx - inner * 0.35, cy + inner * 0.77, cx + inner * 0.35, cy + inner * 0.77, R * 0.006, accent);
+    var pt = placeText(b); if (pt.length > 28) pt = [b.country, b.maker].map(function (v) { return (v || "").toUpperCase(); }).filter(function (v) { return v && v.length <= 28; })[0] || "";   // long names would shrink too small to read
+    if (pt) { pen.text(pt, cx, cy + inner * 0.68, R * 0.05, { anchor: "middle", track: 0.18, c: ink, max: inner * 1.0, w: R * 0.0045 });
+      pen.line(cx - inner * 0.35, cy + inner * 0.77, cx + inner * 0.35, cy + inner * 0.77, R * 0.006, accent); }
   }
 
 
@@ -677,7 +677,7 @@ function makeArt(FONT) {
   // the photo's credit, printed small along the bottom of every design drawn from it
   function credit(pen, kind_, W, H, darkBg) {
     if (!CUR) return;
-    var t = "LINE ART FROM A PHOTO BY " + clean(CUR.by, 60).toUpperCase() + "  ·  " + clean(CUR.lic, 30).toUpperCase() + "  ·  WIKIMEDIA COMMONS";
+    var t = "LINE ART FROM A PHOTO BY " + clean(CUR.by, 60).toUpperCase() + "  /  " + clean(CUR.lic, 30).toUpperCase() + "  /  WIKIMEDIA COMMONS";
     var y = { poster: H - 135, shirt: H - 30, mug: H - 22, magnet: H - 28, wide: H - 40, cover: H - 40 }[kind_] || H - 30, size = { poster: 34, shirt: 22, mug: 18, magnet: 20 }[kind_] || 26;
     pen.text(t, kind_ === "mug" ? W * 0.78 : W / 2, y, size, { anchor: "middle", track: 0.12, c: darkBg ? "#D8D2C4" : "#5E574C", max: kind_ === "mug" ? W * 0.4 : W * 0.86 });
   }
@@ -702,7 +702,7 @@ function makeArt(FONT) {
     var dark = kind_ === "shirt" ? lum(spec.bg) < 0.5 : !!spec.dark;
     var shirtBg = /^#[0-9a-f]{6}$/i.test(spec.bg || "") ? spec.bg : (dark ? "#0c0c0c" : "#ffffff"), surface = kind_ === "shirt" ? shirtBg : dark ? "#141414" : "#FFFFFF";
     var ink = dark ? C.cream : C.ink, accent = dark ? C.amber : C.rust, name = b.name.toUpperCase(), label = kind(b).toUpperCase();
-    var specs = [b.year ? "FIRST FLIGHT " + b.year : "", label, kmh(b) || (b.span ? "SPAN " + meters(b.span) : "")].filter(Boolean).join("  ·  ");
+    var specs = [b.year ? "FIRST FLIGHT " + b.year : "", label, kmh(b) || (b.span ? "SPAN " + meters(b.span) : "")].filter(Boolean).join("  /  ");
     var T = function (box, c, w, detail, fill) { return drawPlane(pen, b, box, { c: c, w: w, detail: detail, fill: fill }); };
 
     // landscape (puzzles, calendar months) and the calendar cover: 10.8 x 8.4 in
@@ -717,7 +717,7 @@ function makeArt(FONT) {
           pen.text("AIRCRAFT OF THE WORLD", W / 2, 820, 100, { anchor: "middle", track: 0.3, c: C.paleBlue, max: 2700 });
           T({ x: 300, y: 960, w: 2640, h: 1000 }, C.paleBlue, 8, 2, C.navy);
           pen.text(name, W / 2, 2200, 90, { anchor: "middle", track: 0.15, c: "#FFFFFF", max: 2600, w: 9 });
-          pen.text("OPEN HANGAR  ·  TWELVE AIRCRAFT, TWELVE MONTHS", W / 2, 2330, 46, { anchor: "middle", track: 0.25, c: C.paleBlue, max: 2600 });
+          pen.text("OPEN HANGAR  /  TWELVE AIRCRAFT, TWELVE MONTHS", W / 2, 2330, 46, { anchor: "middle", track: 0.25, c: C.paleBlue, max: 2600 });
         } else {
           pen.text("GENERAL ARRANGEMENT", 220, 290, 56, { track: 0.3, c: C.paleBlue });
           pen.text(drawingNo(b), W - 220, 290, 56, { anchor: "end", track: 0.2, c: C.paleBlue });
@@ -742,7 +742,6 @@ function makeArt(FONT) {
           pen.text(name, W / 2, 2230, 80, { anchor: "middle", track: 0.2, c: C.ink, font: "serif", max: 2600 });
           pen.text("OPEN HANGAR", W / 2, 2370, 40, { anchor: "middle", track: 0.5, c: "#9AA5B1" });
         } else {
-          pen.circle(2700, 420, 110, 5, C.rust);
           T({ x: 220, y: 520, w: 2800, h: 1220 }, C.ink, 6, 2, C.cream);
           pen.text(name, W / 2, 2000, 140, { anchor: "middle", track: 0.18, c: C.ink, font: "serif", max: 2800, w: 10 });
           pen.line(W / 2 - 180, 2090, W / 2 + 180, 2090, 7, C.rust);
@@ -791,7 +790,7 @@ function makeArt(FONT) {
         pen.text(specs, W / 2, 4030, 60, { anchor: "middle", track: 0.2, c: L, max: 2900 });
         pen.line(300, 4180, 3300, 4180, 5, L);
         pen.text("WIKIDATA " + b.key, 300, 4430, 54, { track: 0.15, c: L });
-        pen.text("OPEN HANGAR  ·  DRAWN FROM PUBLIC DATA  ·  SHEET 1 OF 1", W - 300, 4430, 44, { anchor: "end", track: 0.2, c: L, max: 1900 });
+        pen.text("OPEN HANGAR  /  DRAWN FROM PUBLIC DATA  /  SHEET 1 OF 1", W - 300, 4430, 44, { anchor: "end", track: 0.2, c: L, max: 1900 });
       } else if (kind_ === "shirt") {
         pen.text("GENERAL ARRANGEMENT", 100, 440, 42, { track: 0.3, c: L, max: 1000 });
         pen.text(drawingNo(b), 1700, 440, 46, { anchor: "end", track: 0.25, c: L });
@@ -814,7 +813,7 @@ function makeArt(FONT) {
         lines.forEach(function (ln, i) { pen.text(ln, 2100, ly + i * 150, 110, { anchor: "middle", track: 0.08, c: A, max: 920, w: 11 }); });
         pen.text(placeText(b), 2100, ly + lines.length * 150 + 10, 46, { anchor: "middle", track: 0.25, c: L, max: 900 });
         pen.text(specs, 2100, ly + lines.length * 150 + 100, 40, { anchor: "middle", track: 0.18, c: L, max: 900 });
-        pen.text(drawingNo(b) + "  ·  OPEN HANGAR", 2100, 990, 32, { anchor: "middle", track: 0.25, c: L, max: 900 });
+        pen.text(drawingNo(b) + "  /  OPEN HANGAR", 2100, 990, 32, { anchor: "middle", track: 0.25, c: L, max: 900 });
       } else {   // magnet: a rounded blueprint card
         pen.rect(30, 30, W - 60, H - 60, 0, "none", C.navy, 150);
         var mg2 = ""; for (var m2 = 120; m2 < W - 60; m2 += 100) mg2 += "M" + m2 + " 80V" + (H - 80) + "M80 " + m2 + "H" + (W - 80); pen.path(mg2, 2, C.navyGrid);
@@ -829,7 +828,6 @@ function makeArt(FONT) {
     } else if (style === "line") {
       if (kind_ === "poster") {
         bg = C.cream;
-        pen.circle(2850, 1050, 120, 6, C.rust);
         T({ x: 300, y: 1200, w: 3000, h: 1450 }, C.ink, 7, 2, C.cream);
         pen.text(name, W / 2, 3250, 200, { anchor: "middle", track: 0.18, c: C.ink, font: "serif", max: 3000, w: 14 });
         pen.line(W / 2 - 220, 3380, W / 2 + 220, 3380, 8, C.rust);
@@ -838,7 +836,6 @@ function makeArt(FONT) {
         if (b.maker) pen.text(builtBy(b), W / 2, 3880, 50, { anchor: "middle", track: 0.3, c: "#52514e", max: 2800 });
         pen.text("OPEN HANGAR", W / 2, 4500, 40, { anchor: "middle", track: 0.5, c: "#9AA5B1" });
       } else if (kind_ === "shirt") {
-        pen.circle(1430, 700, 60, 5, accent);
         T({ x: 120, y: 820, w: 1560, h: 720 }, ink, 6, 2, shirtBg);
         pen.text(name, 900, 1760, 120, { anchor: "middle", track: 0.18, c: ink, font: "serif", max: 1600, w: 9 });
         pen.line(800, 1840, 1000, 1840, 6, accent);
