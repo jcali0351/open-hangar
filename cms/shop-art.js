@@ -796,9 +796,9 @@ function makeArt(FONT) {
         pen.text("GENERAL ARRANGEMENT", 100, 440, 42, { track: 0.3, c: L, max: 1000 });
         pen.text(drawingNo(b), 1700, 440, 46, { anchor: "end", track: 0.25, c: L });
         frontView(pen, b, { x: 90, y: 500, w: 640, h: 640 }, { c: L, w: 6, fill: PF });
-        specColumn(pen, b, 800, 600, 205, 88, L, A, 900);
-        var gs = T({ x: 110, y: 1220, w: 1580, h: 400 }, L, 6, 2, PF);
-        corners(pen, 80, 1190, 1640, gs.bottom - 1190 + 30, 55, L, 4);
+        specColumn(pen, b, 800, 585, 190, 74, L, A, 860);
+        var gs = T({ x: 110, y: 1170, w: 1580, h: 520 }, L, 6, 2, PF);
+        corners(pen, 80, 1140, 1640, gs.bottom - 1140 + 30, 55, L, 4);
         dimension(pen, gs.from, gs.to, gs.bottom + 110, 42, L, 6, dimLabel(b));
         pen.text(name, 900, 1900, 150, { anchor: "middle", track: 0.1, c: A, max: 1640, w: 15 });
         pen.text(placeText(b), 900, 2020, 56, { anchor: "middle", track: 0.25, c: L, max: 1600 });

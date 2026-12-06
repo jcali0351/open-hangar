@@ -60,10 +60,10 @@
     say(slug + ".html: " + id);
   }
   await page("shop", "Shop", '<h1>The hangar shop</h1><div class="ohs-shop"></div>',
-    "The Hangar Shop: T-shirts, Hoodies, Mugs, Posters and More of 1,980 Aircraft | Open Hangar",
-    "Aircraft T-shirts, hoodies, mugs, magnets, stickers, ornaments, posters, canvas prints, jigsaw puzzles and a 2027 calendar, drawn from each aircraft's real record, printed to order and shipped worldwide.");
+    "The Hangar Shop: Aircraft T-shirts, Hoodies, Mugs and Posters Traced from Real Photos | Open Hangar",
+    "Aircraft T-shirts, hoodies, mugs, magnets, stickers, ornaments, posters, canvas prints, jigsaw puzzles and a 2027 calendar, each traced from a real photograph of that aircraft and checked by hand, printed to order and shipped worldwide.");
   await page("product", "Aircraft gifts", '<h1>Aircraft gifts</h1><div class="ohs-product"></div>',
-    "Aircraft T-shirts, Mugs, Posters and More | Open Hangar", "Your aircraft on a T-shirt, hoodie, mug, magnet, sticker, poster or puzzle, as a blueprint, a line drawing or a badge. Printed to order and shipped worldwide.");
+    "Aircraft T-shirts, Mugs, Posters and More | Open Hangar", "Aircraft traced from real photographs on a T-shirt, hoodie, mug, magnet, sticker, poster or puzzle, as a blueprint, a line drawing or a badge. Printed to order and shipped worldwide.");
   await page("cart", "Your cart", '<h1>Your cart</h1><div class="ohs-cart"></div>', "Your Cart | Open Hangar", "Your hangar shop cart.");
   await page("order", "Your order", '<h1>Your order</h1><div class="ohs-order"></div>', "Your Order | Open Hangar", "Your Open Hangar order.");
   await page("shop-admin", "Shop orders", "<h1>Shop orders</h1><p>For the shop's moderators: every order, its payment and its progress at Printful. The moderator key stays in this browser tab.</p><div class=\"ohs-shop-admin\"></div>",

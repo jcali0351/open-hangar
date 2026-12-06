@@ -249,7 +249,7 @@
         $(".ohs-pd-facts", box).innerHTML = [["Kind", A.kind(b)], ["First flight", b.year || ""], ["Top speed", b.speed ? b.speed + " km/h (" + Math.round(b.speed / 1.609) + " mph)" : ""], ["Length", b.len ? b.len + " m (" + Math.round(b.len * 3.2808) + " ft)" : ""], ["Wingspan", b.span ? b.span + " m (" + Math.round(b.span * 3.2808) + " ft)" : ""], ["Maker", b.maker], ["Country", b.country]]
           .filter(function (f) { return f[1]; }).map(function (f) { return "<li><b>" + f[0] + "</b> " + esc(f[1]) + "</li>"; }).join("");
         var kindArt = p.kind === "mug" && p.dark ? "mugdark" : p.kind === "calendar" ? "cover" : shapeOf(p);
-        $(".ohs-pd-file", box).href = WALL + "/store/art/" + kindArt + "-" + st.s + (shapeOf(p) === "shirt" ? "-" + hex().replace("#", "").toLowerCase() : "") + "/" + encodeURIComponent(b.key) + ".svg?v=2";
+        $(".ohs-pd-file", box).href = WALL + "/store/art/" + kindArt + "-" + st.s + (shapeOf(p) === "shirt" ? "-" + hex().replace("#", "").toLowerCase() : "") + "/" + encodeURIComponent(b.key) + ".svg?v=3";
         var views = [mockup(A, b, p, st.s, { hex: hex(), frame: p.framed ? frameOf(v) : null })];
         if (p.kind === "mug") views.push(mockup(A, b, p, st.s, { back: true }));
         var d = designFor(A, b, p, st.s, hex(), p.kind === "calendar" ? "cover" : null);
