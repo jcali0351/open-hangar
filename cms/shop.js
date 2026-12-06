@@ -246,10 +246,10 @@
         sel.innerHTML = variants().map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === st.v ? " selected" : "") + ">" + esc(x[1]) + " · " + money2(x[2]) + "</option>"; }).join("");
         $(".ohs-pd-sizes", box).innerHTML = p.kind === "shirt" ? "Unisex fit, true to size. Chest width (flat): S 18″, M 20″, L 22″, XL 24″, 2XL 26″, 3XL 28″, 4XL 30″." : p.kind === "hoodie" ? "Unisex fit, roomy. Chest width (flat): S 20″, M 21″, L 23″, XL 25″, 2XL 27″." : "";
         $(".ohs-pd-blurb", box).innerHTML = "<p>" + esc(p.blurb) + "</p>";
-        $(".ohs-pd-facts", box).innerHTML = [["Kind", A.kind(b)], ["First flight", b.year || ""], ["Top speed", b.speed ? b.speed + " km/h (" + Math.round(b.speed / 1.609) + " mph)" : ""], ["Length", b.len ? b.len + " m (" + Math.round(b.len * 3.2808) + " ft)" : ""], ["Wingspan", b.span ? b.span + " m (" + Math.round(b.span * 3.2808) + " ft)" : ""], ["Maker", b.maker], ["Country", b.country]]
+        $(".ohs-pd-facts", box).innerHTML = [["Kind", A.kind(b)], ["First flight", b.year || ""], ["Top speed", b.speed ? Math.round(b.speed / 1.609344) + " mph" : ""], ["Length", b.len ? Math.round(b.len * 3.28084) + " ft" : ""], ["Wingspan", b.span ? Math.round(b.span * 3.28084) + " ft" : ""], ["Maker", b.maker], ["Country", b.country]]
           .filter(function (f) { return f[1]; }).map(function (f) { return "<li><b>" + f[0] + "</b> " + esc(f[1]) + "</li>"; }).join("");
         var kindArt = p.kind === "mug" && p.dark ? "mugdark" : p.kind === "calendar" ? "cover" : shapeOf(p);
-        $(".ohs-pd-file", box).href = WALL + "/store/art/" + kindArt + "-" + st.s + (shapeOf(p) === "shirt" ? "-" + hex().replace("#", "").toLowerCase() : "") + "/" + encodeURIComponent(b.key) + ".svg?v=5";
+        $(".ohs-pd-file", box).href = WALL + "/store/art/" + kindArt + "-" + st.s + (shapeOf(p) === "shirt" ? "-" + hex().replace("#", "").toLowerCase() : "") + "/" + encodeURIComponent(b.key) + ".svg?v=6";
         var views = [mockup(A, b, p, st.s, { hex: hex(), frame: p.framed ? frameOf(v) : null })];
         if (p.kind === "mug") views.push(mockup(A, b, p, st.s, { back: true }));
         var d = designFor(A, b, p, st.s, hex(), p.kind === "calendar" ? "cover" : null);

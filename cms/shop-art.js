@@ -606,14 +606,14 @@ function makeArt(FONT) {
   // ------------------------------------------------------------------ words about the aircraft
   function kind(b) { return b.role && b.role.length <= 26 ? b.role : LABEL[b.form] || "Aircraft"; }
   function placeText(b) { return [b.maker, b.country].filter(Boolean).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(", ").toUpperCase(); }
-  function kmh(b) { return b.speed ? b.speed + " KM/H" : ""; }
-  function meters(v) { return (Math.round(v * 10) / 10) + " M"; }
+  function kmh(b) { return b.speed ? Math.round(b.speed / 1.609344) + " MPH" : ""; }   // US units: miles per hour and feet
+  function meters(v) { return Math.round(v * 3.28084) + " FT"; }
   function hero(b) { return kmh(b) || (b.span ? "SPAN " + meters(b.span) : ""); }
   function builtBy(b) { return b.maker && placeText(b).indexOf(b.maker.toUpperCase()) < 0 ? "BUILT BY " + b.maker.toUpperCase() : ""; }
   function drawingNo(b) { return "OH-" + (hash(b.key || b.name) % 1679616).toString(36).toUpperCase().padStart(4, "0"); }
   function dimLabel(b) {
-    if (b.len) { var ft = b.len * 3.2808; return "LENGTH " + meters(b.len) + "  /  " + Math.floor(ft) + " FT " + Math.round((ft % 1) * 12) + " IN"; }
-    return b.speed ? "TOP SPEED " + b.speed + " KM/H  /  " + Math.round(b.speed / 1.852) + " KNOTS" : "GENERAL ARRANGEMENT, NOT TO SCALE";
+    if (b.len) { var ft = b.len * 3.2808; var fi = Math.floor(ft), inch = Math.round((ft - fi) * 12); if (inch === 12) { fi++; inch = 0; } return "LENGTH " + fi + " FT " + inch + " IN"; }
+    return b.speed ? "TOP SPEED " + Math.round(b.speed / 1.609344) + " MPH  /  " + Math.round(b.speed / 1.852) + " KNOTS" : "GENERAL ARRANGEMENT, NOT TO SCALE";
   }
   function cells(b) {
     var c = [["TYPE", kind(b).toUpperCase()], ["FIRST FLIGHT", b.year ? String(b.year) : "-"]];
