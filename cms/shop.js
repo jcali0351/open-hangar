@@ -27,6 +27,16 @@
   }
   var dataP = null;
   function data() { if (!dataP) dataP = Promise.all([getJSON("shop/catalog.json"), getJSON("shop/products.json"), art()]).then(function (a) { var by = {}; a[0].forEach(function (c) { by[c[0]] = c; }); return { cat: a[0], by: by, products: a[1], art: a[2] }; }); return dataP; }
+
+  // the photo line art of a design (tools/store/photo_trace.py), from the repository; previews wait for it
+  var TRACE = "https://raw.githubusercontent.com/jcali0351/open-hangar/main/data/site/store/trace/", trP = {};
+  function loadTrace(key) {
+    if (!key || key === "logo") return Promise.resolve(null);
+    if (!trP[key]) trP[key] = Promise.all([art(), fetch(TRACE + String(key).replace(/[^A-Za-z0-9_-]/g, "_") + ".json.gz").then(function (r) { return r.ok ? new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).json() : null; }).catch(function () { return null; })])
+      .then(function (a) { if (a[1]) a[0].traces[key] = a[1]; return a[1]; });
+    return trP[key];
+  }
+  function loadTraces(keys) { return Promise.all(keys.map(loadTrace)); }
   var cfgP = null;
   function config() { if (!cfgP) cfgP = fetch(WALL + "/store/config").then(function (r) { return r.json(); }).catch(function () { return { open: false }; }); return cfgP; }
 
@@ -137,11 +147,11 @@
   function shop(box) {
     var q = new URLSearchParams(location.search);
     var st = { p: q.get("p") || "tee", s: q.get("s") || "", g: q.get("type") || "", q: q.get("q") || "", n: 24 };
-    box.innerHTML = '<div class="ohs-sh-hero"><div><p class="ohs-lf-k">The hangar shop</p><h2>Wear the aircraft you love.</h2><p>T-shirts, hoodies, mugs, magnets, stickers, ornaments, posters, canvas prints and jigsaw puzzles of 1,980 aircraft, from the Sopwith Camel and the DC-3 to the 747, Concorde and the Blackbird, each drawn as a general-arrangement drawing from its own record: its shape, its engines, its first flight, its span and top speed. Printed to order and shipped to your door.</p>' +
-      '<ul class="ohs-sh-usp"><li>🖨 Printed when you order, nothing sits in a warehouse</li><li>🚚 Ships worldwide in about a week</li><li>📐 Three styles: blueprint, line drawing and badge</li></ul></div><div class="ohs-sh-hero-pic"></div></div>' +
+    box.innerHTML = '<div class="ohs-sh-hero"><div><p class="ohs-lf-k">The hangar shop</p><h2>Wear the aircraft you love.</h2><p>T-shirts, hoodies, mugs, magnets, stickers, ornaments, posters, canvas prints and jigsaw puzzles of 582 aircraft, from the F-117 and the SR-71 to the 707, the F-14 and the Ju 87, each traced in clean ink lines from a real photograph of that very aircraft, with the photographer credited on every piece. Printed to order and shipped to your door.</p>' +
+      '<ul class="ohs-sh-usp"><li>🖨 Printed when you order, nothing sits in a warehouse</li><li>🚚 Ships worldwide in about a week</li><li>📷 Traced from real photographs, in three styles</li></ul></div><div class="ohs-sh-hero-pic"></div></div>' +
       '<p class="ohs-sh-closed" hidden>🚧 The shop opens very soon. Browse and fill your cart; checkout switches on shortly.</p>' +
       '<div class="ohs-sh-bar"><div class="ohs-sh-tabs" role="tablist">' + Object.keys(KIND_LABEL).map(function (k) { return '<button type="button" role="tab" data-p="' + k + '" aria-selected="' + (k === st.p) + '">' + KIND_LABEL[k] + "</button>"; }).join("") + "</div>" +
-      '<div class="ohs-sh-f"><input type="search" class="ohs-cw-q ohs-sh-q" placeholder="Search 1,980 aircraft" value="' + esc(st.q) + '" aria-label="Search aircraft">' +
+      '<div class="ohs-sh-f"><input type="search" class="ohs-cw-q ohs-sh-q" placeholder="Search 582 aircraft" value="' + esc(st.q) + '" aria-label="Search aircraft">' +
       '<select class="ohs-sh-s" aria-label="Style"><option value="">Every style</option>' + Object.keys(STYLE_LABEL).map(function (s) { return '<option value="' + s + '"' + (s === st.s ? " selected" : "") + ">" + STYLE_LABEL[s] + "</option>"; }).join("") + "</select>" +
       '<select class="ohs-sh-g" aria-label="Kind of aircraft">' + FORM_GROUPS.map(function (g) { return '<option value="' + g[0] + '"' + (g[0] === st.g ? " selected" : "") + ">" + g[1] + "</option>"; }).join("") + "</select></div></div>" +
       '<p class="ohs-small ohs-sh-n"></p><div class="ohs-sh-grid"><p class="ohs-small">Loading the shop…</p></div><p class="ohs-sh-more-p"><button type="button" class="ohs-fan-cancel ohs-sh-more" hidden>Show more</button></p>' +
@@ -151,7 +161,7 @@
       "<dt>Who makes them?</dt><dd>Our print partner Printful prints, packs and ships every order from its own facilities in the U.S., Europe and elsewhere. Payments are handled by Stripe: we never see your card.</dd></dl></section>";
     config().then(function (c) { $(".ohs-sh-closed", box).hidden = !!c.open; });
     data().then(function (D) {
-      var hero = D.cat[0]; $(".ohs-sh-hero-pic", box).innerHTML = mockup(D.art, planeOf(hero), prod(D, "tee"), "badge", { hex: "#0c0c0c" });
+      var hero = D.cat[0]; loadTrace(hero[0]).then(function () { $(".ohs-sh-hero-pic", box).innerHTML = mockup(D.art, planeOf(hero), prod(D, "tee"), "badge", { hex: "#0c0c0c" }); });
       function list() {
         var words = st.q.toLowerCase().split(/\s+/).filter(Boolean);
         return D.cat.filter(function (c) { if (!inGroup(c, st.g)) return false; var t = (c[1] + " " + c[6] + " " + c[7] + " " + c[9]).toLowerCase(); return words.every(function (w) { return t.indexOf(w) >= 0; }); });
@@ -167,7 +177,7 @@
           var a = el("a", { "class": "ohs-sh-card", href: href }, '<div class="ohs-sh-pic"></div><b>' + esc(c[1]) + "</b><small>" + esc(where(c)) + "</small><span>" + money(fromPrice(p)) + "</span>");
           grid.appendChild(a);
           // draw as it scrolls into view
-          lazy($(".ohs-sh-pic", a), function (host) { host.innerHTML = mockup(D.art, planeOf(c), p, style, { hex: col && col.hex, frame: p.framed ? "Black" : null }); });
+          lazy($(".ohs-sh-pic", a), function (host) { loadTrace(c[0]).then(function () { host.innerHTML = mockup(D.art, planeOf(c), p, style, { hex: col && col.hex, frame: p.framed ? "Black" : null }); }); });
         });
         if (!rows.length) grid.innerHTML = '<p class="ohs-fan-empty"><b>No aircraft match.</b> Try another search or kind.</p>';
         $(".ohs-sh-more", box).hidden = st.n >= rows.length;
@@ -195,7 +205,7 @@
     var q = new URLSearchParams(location.search), key = q.get("b") || "";
     box.innerHTML = '<p class="ohs-small">Loading…</p>';
     data().then(function (D) {
-      return resolve(D, key).then(function (b) { return [D, b]; });
+      return resolve(D, key).then(function (b) { var cal = D.products.filter(function (p) { return p.calendar; })[0]; return loadTraces([b.key].concat(cal ? cal.calendar : [])).then(function () { if (b.key !== "logo" && !D.art.traces[b.key]) throw new Error("no photo"); return [D, b]; }); });
     }).then(function (a) {
       var D = a[0], b = a[1], st = { p: prod(D, q.get("p")) ? q.get("p") : "tee", s: STYLE_LABEL[q.get("s")] ? q.get("s") : "badge", c: q.get("c") || "", v: 0, qty: 1, view: 0 };
       document.title = b.name + " gifts: shirts, mugs, posters and more | Open Hangar";
@@ -208,9 +218,9 @@
         '<label class="ohs-pd-var"><span>Size</span><select></select></label><p class="ohs-small ohs-pd-sizes"></p>' +
         '<div class="ohs-pd-row"><label class="ohs-pd-qty">Quantity <input type="number" min="1" max="25" value="1"></label><button type="button" class="ohs-fan-post ohs-pd-add">Add to cart</button></div>' +
         '<p class="ohs-pd-msg" role="status"></p><div class="ohs-pd-blurb"></div>' +
-        '<ul class="ohs-pd-facts"></ul><p class="ohs-small"><a class="ohs-pd-file" target="_blank" rel="noopener">See the print file</a> · Drawn from public data by Open Hangar. Printed and shipped to order by Printful, usually within 2 to 7 working days.</p></div></div>' +
+        '<ul class="ohs-pd-facts"></ul><p class="ohs-small"><a class="ohs-pd-file" target="_blank" rel="noopener">See the print file</a> · Traced from a real photograph by Open Hangar. Printed and shipped to order by Printful, usually within 2 to 7 working days.</p></div></div>' +
         '<section><h2>More for the ' + esc(b.name) + '</h2><div class="ohs-sh-grid ohs-pd-more"></div></section>' +
-        '<section class="ohs-pd-other"><h2>Another aircraft?</h2><input type="search" class="ohs-cw-q ohs-pd-q" placeholder="Search 1,980 aircraft" aria-label="Search aircraft"><div class="ohs-pd-res"></div></section>';
+        '<section class="ohs-pd-other"><h2>Another aircraft?</h2><input type="search" class="ohs-cw-q ohs-pd-q" placeholder="Search 582 aircraft" aria-label="Search aircraft"><div class="ohs-pd-res"></div></section>';
       var A = D.art;
       function P() { return prod(D, st.p); }
       function variants() { var p = P(); if (p.colors) { var col = p.colors.filter(function (x) { return x.name === st.c; })[0] || p.colors[0]; st.c = col.name; return col.sizes; } return p.variants; }
@@ -239,7 +249,7 @@
         $(".ohs-pd-facts", box).innerHTML = [["Kind", A.kind(b)], ["First flight", b.year || ""], ["Top speed", b.speed ? b.speed + " km/h (" + Math.round(b.speed / 1.609) + " mph)" : ""], ["Length", b.len ? b.len + " m (" + Math.round(b.len * 3.2808) + " ft)" : ""], ["Wingspan", b.span ? b.span + " m (" + Math.round(b.span * 3.2808) + " ft)" : ""], ["Maker", b.maker], ["Country", b.country]]
           .filter(function (f) { return f[1]; }).map(function (f) { return "<li><b>" + f[0] + "</b> " + esc(f[1]) + "</li>"; }).join("");
         var kindArt = p.kind === "mug" && p.dark ? "mugdark" : p.kind === "calendar" ? "cover" : shapeOf(p);
-        $(".ohs-pd-file", box).href = WALL + "/store/art/" + kindArt + "-" + st.s + (shapeOf(p) === "shirt" ? "-" + hex().replace("#", "").toLowerCase() : "") + "/" + encodeURIComponent(b.key) + ".svg?v=1";
+        $(".ohs-pd-file", box).href = WALL + "/store/art/" + kindArt + "-" + st.s + (shapeOf(p) === "shirt" ? "-" + hex().replace("#", "").toLowerCase() : "") + "/" + encodeURIComponent(b.key) + ".svg?v=2";
         var views = [mockup(A, b, p, st.s, { hex: hex(), frame: p.framed ? frameOf(v) : null })];
         if (p.kind === "mug") views.push(mockup(A, b, p, st.s, { back: true }));
         var d = designFor(A, b, p, st.s, hex(), p.kind === "calendar" ? "cover" : null);
@@ -257,7 +267,7 @@
         D.products.filter(function (x) { return x.id !== st.p; }).forEach(function (x) {
           var a = el("a", { "class": "ohs-sh-card", href: "product.html?b=" + encodeURIComponent(b.key) + "&p=" + x.id + "&s=" + st.s }, '<div class="ohs-sh-pic"></div><b>' + esc(x.name) + "</b><small>" + STYLE_LABEL[st.s] + "</small><span>from " + money(fromPrice(x)) + "</span>");
           $(".ohs-pd-more", box).appendChild(a);
-          lazy($(".ohs-sh-pic", a), function (host) { host.innerHTML = mockup(A, b, x, st.s, { hex: x.colors ? x.colors[0].hex : null, frame: x.framed ? "Black" : null }); });
+          lazy($(".ohs-sh-pic", a), function (host) { loadTrace(b.key).then(function () { host.innerHTML = mockup(A, b, x, st.s, { hex: x.colors ? x.colors[0].hex : null, frame: x.framed ? "Black" : null }); }); });
         });
       }
       box.addEventListener("click", function (e) {
@@ -320,7 +330,7 @@
         return '<li data-i="' + i + '"><div class="ohs-ct-pic"></div><div><b>' + esc(x.name) + "</b><small>" + esc(x.pname + " · " + STYLE_LABEL[x.s]) + "</small><small>" + esc(x.label) + '</small><div class="ohs-ct-q"><button type="button" data-d="-1" aria-label="One fewer">−</button><span>' + x.q + '</span><button type="button" data-d="1" aria-label="One more">+</button><button type="button" class="ohs-ct-rm">Remove</button></div></div><span class="ohs-ct-price">' + money2(x.price * x.q) + "</span></li>";
       }).join("") + '</ol><p class="ohs-ct-sub">Subtotal <b>' + money2(c.reduce(function (s, x) { return s + x.price * x.q; }, 0)) + "</b></p>";
       data().then(function (D) {
-        c.forEach(function (x, i) { var p = prod(D, x.p), host2 = box.querySelector('[data-i="' + i + '"] .ohs-ct-pic'); if (p && host2 && x.train) host2.innerHTML = mockup(D.art, x.train, p, x.s, { hex: x.hex, frame: x.frame || null }); });
+        loadTraces(c.map(function (x) { return x.b; })).then(function () { c.forEach(function (x, i) { var p = prod(D, x.p), host2 = box.querySelector('[data-i="' + i + '"] .ohs-ct-pic'); if (p && host2 && x.train) host2.innerHTML = mockup(D.art, x.train, p, x.s, { hex: x.hex, frame: x.frame || null }); }); });
       });
     }
     function paintTotal() {

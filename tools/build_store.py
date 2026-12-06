@@ -31,7 +31,7 @@ SHIRT_SIZES = ["XS", "S", "M", "L", "XL", "2XL", "3XL", "4XL"]
 SHIRT_PRICE = {"XS": 2900, "S": 2900, "M": 2900, "L": 2900, "XL": 2900, "2XL": 3100, "3XL": 3300, "4XL": 3500}
 HOODIE_COLORS = ["Black", "Heather Navy", "Forest", "Maroon", "Athletic Heather", "White"]
 HOODIE_PRICE = {"S": 4900, "M": 4900, "L": 4900, "XL": 4900, "2XL": 5100}
-# the 2027 calendar: the customer's aircraft on the cover, then twelve famous aircraft of every kind, one a month
+# the 2027 calendar: the customer's aircraft on the cover, then twelve months drawn from real photographs, , one a month
 CALENDAR = ["Q607651", "Q190211", "Q29190", "Q185000", "Q677122", "Q1162019", "Q154106", "Q179", "Q6505", "Q190114", "Q100026", "Q5830"]
 PRODUCTS = [
     {"id": "tee", "name": "T-shirt", "pf": 71, "kind": "shirt", "blurb": "Bella + Canvas 3001: soft, lightweight 100% ring-spun cotton (heathers are blended), unisex fit, printed to order.", "file": "default"},
@@ -55,7 +55,7 @@ PRODUCTS = [
      "variants": [[5, "12″ × 16″", 4900], [7, "18″ × 24″", 6900], [19316, "24″ × 32″", 9900]]},
     {"id": "puzzle", "name": "Jigsaw puzzle", "pf": 534, "kind": "puzzle", "art": "wide", "blurb": "A glossy cardboard jigsaw puzzle that comes in a white box: a rainy-day project for the whole crew.", "file": "default",
      "variants": [[13431, "252 pieces", 3200], [13432, "520 pieces", 4200]]},
-    {"id": "calendar", "name": "2027 calendar", "pf": 1656, "kind": "calendar", "art": "wide", "calendar": CALENDAR, "blurb": "Aircraft of the World 2027: your aircraft on the cover, then twelve great aircraft, from the Sopwith Camel and the DC-3 to the 747, Concorde and the Blackbird, one a month. 10.8″ × 8.4″, semi-gloss, wire-bound to hang.", "file": "cover",
+    {"id": "calendar", "name": "2027 calendar", "pf": 1656, "kind": "calendar", "art": "wide", "calendar": CALENDAR, "blurb": "Aircraft of the World 2027: your aircraft on the cover, then twelve more, one a month, each drawn from a real photograph. 10.8″ × 8.4″, semi-gloss, wire-bound to hang.", "file": "cover",
      "variants": [[52390, "10.8″ × 8.4″ wall calendar", 2500]]},
 ]
 
@@ -317,11 +317,37 @@ def modules(font):
     open(os.path.join(ROOT, "tools", "shop-worker", "store-art.js"), "w", encoding="utf-8", newline="\n").write(head + src + "\nexport const ART = makeArt(" + fj + ");\n")
 
 
+# ---- photo line art (tools/store/photo_trace.py): the shop sells only designs traced from a real photograph
+def traced(key):
+    return key == "logo" or os.path.exists(os.path.join(ROOT, "data", "site", "store", "trace", re.sub(r"[^A-Za-z0-9_-]", "_", key) + ".json.gz"))
+
+
+def only_traced(cat):
+    out = [c for c in cat if traced(c[0])]
+    print("photo line art:", len(out), "of", len(cat))
+    return out
+
+
+def pick_calendar(cat, wanted):
+    """the calendar's twelve months: the wanted designs that have photo line art, then famous ones of other kinds"""
+    keys = {c[0] for c in cat}; forms = {c[0]: c[2] for c in cat}
+    cal = [k for k in wanted if k in keys]; used = {forms[k] for k in cal}
+    for c in cat:
+        if len(cal) >= 12: break
+        if c[0] != "logo" and c[0] not in cal and c[2] not in used: cal.append(c[0]); used.add(c[2])
+    for c in cat:
+        if len(cal) >= 12: break
+        if c[0] != "logo" and c[0] not in cal: cal.append(c[0])
+    return cal[:12]
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     font = fonts()
     print("font glyphs:", {k: len(v) for k, v in font.items()})
     cat = catalog()
+    cat = only_traced(cat)
+    CALENDAR[:] = pick_calendar(cat, CALENDAR)
     keys = {c[0] for c in cat}
     for q in CALENDAR:
         if q not in keys: raise SystemExit("calendar aircraft missing from the catalogue: " + q)

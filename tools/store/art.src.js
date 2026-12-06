@@ -547,6 +547,7 @@ function makeArt(FONT) {
   }
   // draws the aircraft fitted into box; returns where it went
   function drawPlane(pen, b, box, o) {
+    if (CUR) return drawTrace(pen, CUR, box, o);
     var G = layout(b), below = 0.06 * G.L + 0.3, s = Math.min(box.w / (G.L * 1.07), box.h / (G.H + below));
     var tot = (G.H + below) * s, gy = box.y + (box.h - tot) / 2 + G.H * s, ox = box.x + (box.w - G.L * s) / 2 + G.L * 0.02 * s;
     runway(pen, box.x, box.x + box.w, gy, s, o.w, o.c, o.detail);
@@ -557,6 +558,7 @@ function makeArt(FONT) {
 
   // ---- the front view (head-on), for the blueprint style
   function frontView(pen, b, box, o) {
+    if (CUR) return photoStamp(pen, kind(b), box, o.c, o.w);
     var G = layout(b), F = G.front, half = F.span / 2, Ht = G.H;
     var s = Math.min(box.w / (F.span * 1.06), box.h / (Ht + 0.8)), gy = box.y + (box.h + (Ht + 0.4) * s) / 2 - 0.4 * s, cx = box.x + box.w / 2, M = new Model(pen, cx, gy, s, o.w, o.c, o.fill);
     pen.line(box.x, gy, box.x + box.w, gy, o.w * 1.1, o.c);
@@ -622,6 +624,7 @@ function makeArt(FONT) {
     return lines.slice(0, 3);
   }
   function dimension(pen, x0, x1, y, size, c, w, label) {
+    if (CUR) return;
     pen.line(x0, y, x1, y, w * 0.6, c);
     pen.line(x0, y - size * 0.6, x0, y + size * 0.6, w * 0.6, c); pen.line(x1, y - size * 0.6, x1, y + size * 0.6, w * 0.6, c);
     pen.line(x0 - size * 0.3, y + size * 0.3, x0 + size * 0.3, y - size * 0.3, w * 0.8, c); pen.line(x1 - size * 0.3, y + size * 0.3, x1 + size * 0.3, y - size * 0.3, w * 0.8, c);
@@ -645,7 +648,7 @@ function makeArt(FONT) {
     pen.ring(cx, cy, R, inner, ink);
     pen.circle(cx, cy, R * 0.955, R * 0.008, knock); pen.circle(cx, cy, inner * 1.035, R * 0.006, knock);
     pen.arcText(clean(b.name).toUpperCase(), cx, cy, R * 0.835, R * 0.092, { track: 0.12, c: knock, maxAngle: PI * 0.8, w: R * 0.0095 });
-    pen.arcText(b.year ? "FIRST FLIGHT " + b.year : "OPEN HANGAR", cx, cy, R * 0.82, R * 0.07, { bottom: true, track: 0.22, c: knock, maxAngle: PI * 0.55, w: R * 0.01 });
+    pen.arcText(b.year ? "FIRST FLIGHT " + b.year : "OPEN HANGAR", cx, cy, R * 0.846, R * 0.07, { bottom: true, track: 0.22, c: knock, maxAngle: PI * 0.55, w: R * 0.01 });
     pen.star(cx - R * 0.89, cy + R * 0.01, R * 0.05, knock); pen.star(cx + R * 0.89, cy + R * 0.01, R * 0.05, knock);
     var hn = hero(b);
     if (hn) pen.text(hn, cx, cy - inner * 0.34, inner * 0.17, { anchor: "middle", track: 0.08, c: accent, max: inner * 1.15, w: R * 0.014 });
@@ -656,8 +659,38 @@ function makeArt(FONT) {
     pen.line(cx - inner * 0.35, cy + inner * 0.77, cx + inner * 0.35, cy + inner * 0.77, R * 0.006, accent);
   }
 
+
+  // ------------------------------------------------------------------ photo line art (tools/store/photo_trace.py)
+  // Each design is traced from a real photograph of the very thing it shows. TRACES[key] = { w, h, sil, ink, by, lic }:
+  // SVG paths in a w x h box; sil is filled with the paper colour, ink with the ink colour. CUR is the trace of the
+  // design being drawn (set by design()); while it is set every drawing of the subject is the traced photo.
+  var TRACES = {}, CUR = null;
+  function drawTrace(pen, tr, box, o) {
+    var s = Math.min(box.w / tr.w, box.h / tr.h), w = tr.w * s, h = tr.h * s, ox = box.x + (box.w - w) / 2, oy = box.y + (box.h - h) / 2;
+    var tf = function (d) { return d.replace(/(-?\d+(?:\.\d+)?) (-?\d+(?:\.\d+)?)/g, function (m, a, c) { return r1(ox + a * s) + " " + r1(oy + c * s); }); };
+    pen.path(tf(tr.sil), 0, "none", o.fill || "none", true);
+    pen.path(tf(tr.ink), 0, "none", o.c, true);
+    return { from: ox, to: ox + w, top: oy, bottom: oy + h, rail: oy + h, ground: oy + h, water: oy + h, s: s };
+  }
+  // the photo's credit, printed small along the bottom of every design drawn from it
+  function credit(pen, kind_, W, H, darkBg) {
+    if (!CUR) return;
+    var t = "LINE ART FROM A PHOTO BY " + clean(CUR.by, 60).toUpperCase() + "  ·  " + clean(CUR.lic, 30).toUpperCase() + "  ·  WIKIMEDIA COMMONS";
+    var y = { poster: H - 135, shirt: H - 30, mug: H - 22, magnet: H - 28, wide: H - 40, cover: H - 40 }[kind_] || H - 30, size = { poster: 34, shirt: 22, mug: 18, magnet: 20 }[kind_] || 26;
+    pen.text(t, kind_ === "mug" ? W * 0.78 : W / 2, y, size, { anchor: "middle", track: 0.12, c: darkBg ? "#D8D2C4" : "#5E574C", max: kind_ === "mug" ? W * 0.4 : W * 0.86 });
+  }
+  // a round stamp in place of a view the photo can't give (the blueprint's front or end view)
+  function photoStamp(pen, top, box, c, w) {
+    var cx = box.x + box.w / 2, cy = box.y + box.h / 2, R = Math.min(box.w, box.h) * 0.44;
+    pen.circle(cx, cy, R, w * 1.2, c); pen.circle(cx, cy, R * 0.8, w * 0.6, c);
+    pen.arcText(String(top).toUpperCase(), cx, cy, R * 0.86, R * 0.11, { track: 0.15, c: c, maxAngle: PI * 0.75, w: w * 0.9 });
+    pen.arcText("DRAWN FROM A PHOTO", cx, cy, R * 0.84, R * 0.09, { bottom: true, track: 0.2, c: c, maxAngle: PI * 0.6, w: w * 0.9 });
+    pen.text("OPEN HANGAR", cx, cy + R * 0.1, R * 0.26, { anchor: "middle", track: 0.1, c: c, max: R * 1.4, w: w * 1.4 });
+  }
+
   // ------------------------------------------------------------------ the designs
   function design(spec) {
+    CUR = TRACES[(spec.b || {}).key] || null;
     var b = spec.b || {}, kind_ = SIZE[spec.kind] ? spec.kind : "shirt", style = spec.style === "line" || spec.style === "badge" ? spec.style : "blueprint";
     var num = function (v, lo, hi) { v = +v || 0; return v >= lo && v <= hi ? Math.round(v * 10) / 10 : 0; };
     b = { key: b.key || "", name: clean(b.name, 60) || "An aircraft", form: FORM[b.form] ? b.form : "jetliner", year: (b.year | 0) > 1890 && (b.year | 0) < 2100 ? b.year | 0 : 0,
@@ -687,7 +720,7 @@ function makeArt(FONT) {
           pen.text("GENERAL ARRANGEMENT", 220, 290, 56, { track: 0.3, c: C.paleBlue });
           pen.text(drawingNo(b), W - 220, 290, 56, { anchor: "end", track: 0.2, c: C.paleBlue });
           frontView(pen, b, { x: 240, y: 380, w: 760, h: 800 }, { c: C.paleBlue, w: 7, fill: C.navy });
-          pen.text("FRONT VIEW", 620, 1250, 42, { anchor: "middle", track: 0.3, c: C.paleBlue });
+          pen.text(CUR ? "" : "FRONT VIEW", 620, 1250, 42, { anchor: "middle", track: 0.3, c: C.paleBlue });
           cells(b).forEach(function (cell, i) { var cx = 1140 + i * 640; pen.text(cell[0], cx, 640, 46, { track: 0.3, c: C.paleBlue }); pen.text(cell[1], cx, 820, 110, { track: 0.06, c: "#FFFFFF", max: 590, w: 12 }); });
           pen.line(1140, 960, 3000, 960, 4, C.paleBlue);
           var gw = T({ x: 240, y: 1320, w: 2760, h: 560 }, C.paleBlue, 8, 3, C.navy);
@@ -730,7 +763,7 @@ function makeArt(FONT) {
           pen.star(2420 - 260, wy0 + wl.length * 190 + 260, 26, C.amber); pen.star(2420, wy0 + wl.length * 190 + 260, 26, C.amber); pen.star(2420 + 260, wy0 + wl.length * 190 + 260, 26, C.amber);
         }
       }
-      return { svg: pen.svg(W, H, S[2], S[3], bg), w: W, h: H };
+      credit(pen, kind_, W, H, bg ? lum(bg) < 0.5 : dark); return { svg: pen.svg(W, H, S[2], S[3], bg), w: W, h: H };
     }
 
     if (style === "blueprint") {
@@ -744,7 +777,7 @@ function makeArt(FONT) {
         pen.text("GENERAL ARRANGEMENT", 300, 470, 64, { track: 0.3, c: L });
         pen.text(drawingNo(b), W - 300, 470, 64, { anchor: "end", track: 0.2, c: L });
         frontView(pen, b, { x: 280, y: 620, w: 1150, h: 1200 }, { c: L, w: 10, fill: C.navy });
-        pen.text("FRONT VIEW", 855, 1950, 50, { anchor: "middle", track: 0.3, c: L });
+        pen.text(CUR ? "" : "FRONT VIEW", 855, 1950, 50, { anchor: "middle", track: 0.3, c: L });
         specColumn(pen, b, 1580, 760, 420, 160, L, A, 1700);
         var gb = T({ x: 300, y: 2100, w: 3000, h: 680 }, L, 10, 3, C.navy);
         corners(pen, 260, 2060, 3080, gb.bottom - 2060 + 50, 90, L, 5);
@@ -761,7 +794,7 @@ function makeArt(FONT) {
         pen.text("GENERAL ARRANGEMENT", 100, 440, 42, { track: 0.3, c: L, max: 1000 });
         pen.text(drawingNo(b), 1700, 440, 46, { anchor: "end", track: 0.25, c: L });
         frontView(pen, b, { x: 90, y: 500, w: 640, h: 640 }, { c: L, w: 6, fill: PF });
-        specColumn(pen, b, 800, 620, 230, 92, L, A, 900);
+        specColumn(pen, b, 800, 600, 205, 88, L, A, 900);
         var gs = T({ x: 110, y: 1220, w: 1580, h: 400 }, L, 6, 2, PF);
         corners(pen, 80, 1190, 1640, gs.bottom - 1190 + 30, 55, L, 4);
         dimension(pen, gs.from, gs.to, gs.bottom + 110, 42, L, 6, dimLabel(b));
@@ -847,11 +880,11 @@ function makeArt(FONT) {
         badge(pen, 900, 900, 870, b, { ink: C.navy, knock: C.cream, accent: C.rust, disc: C.cream });
       }
     }
-    return { svg: pen.svg(W, H, S[2], S[3], bg), w: W, h: H };
+    credit(pen, kind_, W, H, bg ? lum(bg) < 0.5 : dark); return { svg: pen.svg(W, H, S[2], S[3], bg), w: W, h: H };
   }
 
   // a catalogue row [key, name, form, year, flags, speed, maker, country, page, role, category, length, span] as a design's aircraft
   function fromRow(c) { return { key: c[0], name: c[1], form: c[2], year: c[3], flags: c[4], speed: c[5], maker: c[6], country: c[7], page: c[8], role: c[9], cat: c[10], len: c[11], span: c[12] }; }
 
-  return { design: design, FORMS: Object.keys(FORM), STYLES: ["blueprint", "line", "badge"], label: function (f) { return LABEL[f] || "Aircraft"; }, kind: kind, SIZE: SIZE, lum: lum, clean: clean, fromRow: fromRow };
+  return { traces: TRACES, design: design, FORMS: Object.keys(FORM), STYLES: ["blueprint", "line", "badge"], label: function (f) { return LABEL[f] || "Aircraft"; }, kind: kind, SIZE: SIZE, lum: lum, clean: clean, fromRow: fromRow };
 }

@@ -28,7 +28,21 @@ const WALL = "https://openhangar-shop.jcali0351.workers.dev";
 const KINDS = { shirt: 1, mug: 1, mugdark: 1, magnet: 1, poster: 1, wide: 1, cover: 1 };
 const H = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const rand = (n) => [...crypto.getRandomValues(new Uint8Array(n))].map((b) => b.toString(16).padStart(2, "0")).join("");
-const ART_V = "1";   // bump when the artwork changes, so the year-long cache of print files starts afresh
+const ART_V = "2";   // bump when the artwork changes, so the year-long cache of print files starts afresh
+
+// the photo line art (tools/store/photo_trace.py): one JSON per design in the repository, read once and kept in memory.
+// Only designs with a trace are sold: every product is drawn from a real photograph of that very thing.
+const TRACE_BASE = "https://raw.githubusercontent.com/jcali0351/open-hangar/main/data/site/store/trace/";
+const TR = new Map();
+async function getTrace(key) {
+  if (key === "logo") return true;
+  if (TR.has(key)) return TR.get(key);
+  let j = null;
+  try { const r = await fetch(TRACE_BASE + String(key).replace(/[^A-Za-z0-9_-]/g, "_") + ".json.gz", { cf: { cacheTtl: 3600, cacheEverything: true } }); if (r.ok) j = await new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).json(); } catch (e) {}
+  if (TR.size > 400) TR.clear();
+  TR.set(key, j); if (j) ART.traces[key] = j;
+  return j;
+}
 const money = (c) => "$" + (c / 100).toFixed(2);
 
 let CAT = null;
@@ -120,6 +134,7 @@ async function lines(items) {
     if (!p || !v || !style) throw new Error("Something in your cart isn't sold any more. Remove it and try again.");
     const b = plane(it.b);
     if (!b) throw new Error("An aircraft in your cart couldn't be found.");
+    if (!(await getTrace(b.key))) throw new Error("Something in your cart isn't sold any more. Remove it and try again.");
     out.push({ p: p.id, v: v.id, s: style, q, b: b.key, price: v.price, title: b.name + " · " + p.name + " (" + style + ")", label: v.label, art: artUrl(p, v, style, b.key), files: printFiles(p, v, style, b.key) });
   }
   return out;
@@ -186,6 +201,7 @@ export async function store(req, env, url, path, h) {
     const kind = am[1], style = am[2], key = decodeURIComponent(am[4]);
     if (!KINDS[kind] || !ART.STYLES.includes(style)) return new Response("Unknown design", { status: 404 });
     const b = plane(key); if (!b) return new Response("Unknown aircraft", { status: 404 });
+    if (!(await getTrace(key))) return new Response("There is no photo line art for that design.", { status: 404 });
     const d = ART.design({ b, kind: kind === "mugdark" ? "mug" : kind, dark: kind === "mugdark", style, bg: am[3] ? "#" + am[3] : null });
     const res = new Response(d.svg, { headers: { "Content-Type": "image/svg+xml; charset=utf-8", "Cache-Control": "public, max-age=31536000, immutable", "Access-Control-Allow-Origin": "*", "X-Content-Type-Options": "nosniff", "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'" } });
     await cache.put(ck, res.clone());
